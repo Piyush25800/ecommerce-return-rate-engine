@@ -1,0 +1,1501 @@
+Order ID,Amount,Profit,Quantity,Category,Sub-Category,Order Date,CustomerName,State,City,Order Month,Order Quarter,Order Year,Price Bucket,Profit Margin %,Is Loss,Is Festive,Return Flag,Return Reason,City Tier
+B-25601,1275,-1148,7,Furniture,Bookcases,4/1/2024,Bharat,Gujarat,Ahmedabad,2024-04,Q2,2024,Above ₹1k,-90.04,1,0,0,,Tier 1
+B-25601,66,-12,5,Clothing,Stole,4/1/2024,Bharat,Gujarat,Ahmedabad,2024-04,Q2,2024,Under ₹200,-18.18,1,0,0,,Tier 1
+B-25601,8,-2,3,Clothing,Hankerchief,4/1/2024,Bharat,Gujarat,Ahmedabad,2024-04,Q2,2024,Under ₹200,-25,1,0,0,,Tier 1
+B-25601,80,-56,4,Electronics,Electronic Games,4/1/2024,Bharat,Gujarat,Ahmedabad,2024-04,Q2,2024,Under ₹200,-70,1,0,0,,Tier 1
+B-25602,168,-111,2,Electronics,Phones,4/1/2024,Pearl,Maharashtra,Pune,2024-04,Q2,2024,Under ₹200,-66.07,1,0,1,Poor product description,Tier 1
+B-25602,424,-272,5,Electronics,Phones,4/1/2024,Pearl,Maharashtra,Pune,2024-04,Q2,2024,₹200–500,-64.15,1,0,1,Poor product description,Tier 1
+B-25602,2617,1151,4,Electronics,Phones,4/1/2024,Pearl,Maharashtra,Pune,2024-04,Q2,2024,Above ₹1k,43.98,0,0,1,Wrong size,Tier 1
+B-25602,561,212,3,Clothing,Saree,4/1/2024,Pearl,Maharashtra,Pune,2024-04,Q2,2024,₹500–1k,37.79,0,0,0,,Tier 1
+B-25602,119,-5,8,Clothing,Saree,4/1/2024,Pearl,Maharashtra,Pune,2024-04,Q2,2024,Under ₹200,-4.2,1,0,0,,Tier 1
+B-25603,1355,-60,5,Clothing,Trousers,4/3/2024,Jahan,Madhya Pradesh,Bhopal,2024-04,Q2,2024,Above ₹1k,-4.43,1,0,0,,Tier 2
+B-25603,24,-30,1,Furniture,Chairs,4/3/2024,Jahan,Madhya Pradesh,Bhopal,2024-04,Q2,2024,Under ₹200,-125,1,0,1,Poor product description,Tier 2
+B-25603,193,-166,3,Clothing,Saree,4/3/2024,Jahan,Madhya Pradesh,Bhopal,2024-04,Q2,2024,Under ₹200,-86.01,1,0,0,,Tier 2
+B-25603,180,5,3,Clothing,Trousers,4/3/2024,Jahan,Madhya Pradesh,Bhopal,2024-04,Q2,2024,Under ₹200,2.78,0,0,0,,Tier 2
+B-25603,116,16,4,Clothing,Stole,4/3/2024,Jahan,Madhya Pradesh,Bhopal,2024-04,Q2,2024,Under ₹200,13.79,0,0,1,Wrong size,Tier 2
+B-25603,107,36,6,Clothing,Stole,4/3/2024,Jahan,Madhya Pradesh,Bhopal,2024-04,Q2,2024,Under ₹200,33.64,0,0,1,Wrong size,Tier 2
+B-25603,12,1,2,Clothing,Hankerchief,4/3/2024,Jahan,Madhya Pradesh,Bhopal,2024-04,Q2,2024,Under ₹200,8.33,0,0,1,Poor product description,Tier 2
+B-25603,38,18,1,Clothing,Kurti,4/3/2024,Jahan,Madhya Pradesh,Bhopal,2024-04,Q2,2024,Under ₹200,47.37,0,0,0,,Tier 2
+B-25604,65,17,2,Clothing,T-Shirt,4/3/2024,Divsha,Rajasthan,Jaipur,2024-04,Q2,2024,Under ₹200,26.15,0,0,0,,Tier 2
+B-25604,157,5,9,Clothing,Saree,4/3/2024,Divsha,Rajasthan,Jaipur,2024-04,Q2,2024,Under ₹200,3.18,0,0,0,,Tier 2
+B-25605,75,0,7,Clothing,Saree,4/5/2024,Kasheen,West Bengal,Kolkata,2024-04,Q2,2024,Under ₹200,0,0,0,0,,Tier 1
+B-25606,87,4,2,Clothing,Shirt,4/6/2024,Hazel,Karnataka,Bangalore,2024-04,Q2,2024,Under ₹200,4.6,0,0,0,,Tier 1
+B-25607,50,15,4,Clothing,Leggings,4/6/2024,Sonakshi,Jammu and Kashmir,Kashmir,2024-04,Q2,2024,Under ₹200,30,0,0,1,Defective product,Tier 3
+B-25608,1364,-1864,5,Furniture,Tables,4/8/2024,Aarushi,Tamil Nadu,Chennai,2024-04,Q2,2024,Above ₹1k,-136.66,1,0,0,,Tier 1
+B-25608,476,0,3,Furniture,Chairs,4/8/2024,Aarushi,Tamil Nadu,Chennai,2024-04,Q2,2024,₹200–500,0,0,0,0,,Tier 1
+B-25608,257,23,5,Clothing,Hankerchief,4/8/2024,Aarushi,Tamil Nadu,Chennai,2024-04,Q2,2024,₹200–500,8.95,0,0,0,,Tier 1
+B-25608,856,385,6,Electronics,Printers,4/8/2024,Aarushi,Tamil Nadu,Chennai,2024-04,Q2,2024,₹500–1k,44.98,0,0,0,,Tier 1
+B-25609,485,29,4,Electronics,Electronic Games,4/9/2024,Jitesh,Uttar Pradesh,Lucknow,2024-04,Q2,2024,₹200–500,5.98,0,0,1,Changed mind,Tier 2
+B-25609,25,-5,4,Clothing,Saree,4/9/2024,Jitesh,Uttar Pradesh,Lucknow,2024-04,Q2,2024,Under ₹200,-20,1,0,0,,Tier 2
+B-25610,1076,-38,4,Electronics,Printers,4/9/2024,Yogesh,Bihar,Patna,2024-04,Q2,2024,Above ₹1k,-3.53,1,0,0,,Tier 2
+B-25610,107,-54,4,Clothing,Stole,4/9/2024,Yogesh,Bihar,Patna,2024-04,Q2,2024,Under ₹200,-50.47,1,0,1,Changed mind,Tier 2
+B-25610,68,-55,5,Electronics,Accessories,4/9/2024,Yogesh,Bihar,Patna,2024-04,Q2,2024,Under ₹200,-80.88,1,0,0,,Tier 2
+B-25610,781,-594,6,Electronics,Printers,4/9/2024,Yogesh,Bihar,Patna,2024-04,Q2,2024,₹500–1k,-76.06,1,0,1,Damaged in transit,Tier 2
+B-25610,43,0,3,Clothing,Saree,4/9/2024,Yogesh,Bihar,Patna,2024-04,Q2,2024,Under ₹200,0,0,0,1,Poor product description,Tier 2
+B-25610,30,-5,2,Furniture,Furnishings,4/9/2024,Yogesh,Bihar,Patna,2024-04,Q2,2024,Under ₹200,-16.67,1,0,0,,Tier 2
+B-25611,160,-59,2,Clothing,Saree,4/11/2024,Anita,Kerala ,Thiruvananthapuram,2024-04,Q2,2024,Under ₹200,-36.88,1,0,0,,Tier 3
+B-25612,259,-55,2,Furniture,Chairs,4/12/2024,Shrichand,Punjab,Chandigarh,2024-04,Q2,2024,₹200–500,-21.24,1,0,0,,Tier 2
+B-25613,1603,0,9,Clothing,Saree,4/12/2024,Mukesh,Haryana,Chandigarh,2024-04,Q2,2024,Above ₹1k,0,0,0,0,,Tier 2
+B-25614,494,54,4,Furniture,Bookcases,4/13/2024,Vandana,Himachal Pradesh,Simla,2024-04,Q2,2024,₹200–500,10.93,0,0,0,,Tier 3
+B-25614,98,-12,2,Electronics,Electronic Games,4/13/2024,Vandana,Himachal Pradesh,Simla,2024-04,Q2,2024,Under ₹200,-12.24,1,0,0,,Tier 3
+B-25615,68,20,5,Clothing,Hankerchief,4/15/2024,Bhavna,Sikkim,Gangtok,2024-04,Q2,2024,Under ₹200,29.41,0,0,0,,Tier 3
+B-25616,42,12,5,Clothing,Hankerchief,4/15/2024,Kanak,Goa,Goa,2024-04,Q2,2024,Under ₹200,28.57,0,0,1,Late delivery,Tier 3
+B-25616,116,-56,5,Clothing,Stole,4/15/2024,Kanak,Goa,Goa,2024-04,Q2,2024,Under ₹200,-48.28,1,0,0,,Tier 3
+B-25616,22,-2,3,Clothing,Hankerchief,4/15/2024,Kanak,Goa,Goa,2024-04,Q2,2024,Under ₹200,-9.09,1,0,1,Wrong size,Tier 3
+B-25616,14,-2,3,Clothing,Hankerchief,4/15/2024,Kanak,Goa,Goa,2024-04,Q2,2024,Under ₹200,-14.29,1,0,0,,Tier 3
+B-25617,305,-270,5,Electronics,Electronic Games,4/17/2024,Sagar,Nagaland,Kohima,2024-04,Q2,2024,₹200–500,-88.52,1,0,1,Defective product,Tier 3
+B-25618,362,127,1,Furniture,Bookcases,4/18/2024,Manju,Andhra Pradesh,Hyderabad,2024-04,Q2,2024,₹200–500,35.08,0,0,0,,Tier 1
+B-25618,12,0,2,Clothing,Hankerchief,4/18/2024,Manju,Andhra Pradesh,Hyderabad,2024-04,Q2,2024,Under ₹200,0,0,0,0,,Tier 1
+B-25619,353,90,8,Clothing,Saree,4/18/2024,Ramesh,Gujarat,Ahmedabad,2024-04,Q2,2024,₹200–500,25.5,0,0,0,,Tier 1
+B-25620,193,46,1,Electronics,Printers,4/20/2024,Sarita,Maharashtra,Pune,2024-04,Q2,2024,Under ₹200,23.83,0,0,0,,Tier 1
+B-25621,233,-10,5,Electronics,Electronic Games,4/20/2024,Deepak,Madhya Pradesh,Bhopal,2024-04,Q2,2024,₹200–500,-4.29,1,0,1,Wrong size,Tier 2
+B-25621,228,63,3,Electronics,Electronic Games,4/20/2024,Deepak,Madhya Pradesh,Bhopal,2024-04,Q2,2024,₹200–500,27.63,0,0,0,,Tier 2
+B-25621,333,-15,3,Electronics,Phones,4/20/2024,Deepak,Madhya Pradesh,Bhopal,2024-04,Q2,2024,₹200–500,-4.5,1,0,0,,Tier 2
+B-25622,534,0,3,Clothing,Saree,4/22/2024,Monisha,Rajasthan,Jaipur,2024-04,Q2,2024,₹500–1k,0,0,0,0,,Tier 2
+B-25623,53,1,4,Clothing,Stole,4/22/2024,Atharv,West Bengal,Kolkata,2024-04,Q2,2024,Under ₹200,1.89,0,0,0,,Tier 1
+B-25623,158,69,3,Clothing,Stole,4/22/2024,Atharv,West Bengal,Kolkata,2024-04,Q2,2024,Under ₹200,43.67,0,0,0,,Tier 1
+B-25623,149,-87,4,Clothing,Saree,4/22/2024,Atharv,West Bengal,Kolkata,2024-04,Q2,2024,Under ₹200,-58.39,1,0,0,,Tier 1
+B-25623,105,20,2,Clothing,Stole,4/22/2024,Atharv,West Bengal,Kolkata,2024-04,Q2,2024,Under ₹200,19.05,0,0,1,Poor product description,Tier 1
+B-25624,26,12,3,Clothing,Hankerchief,4/22/2024,Vini,Karnataka,Bangalore,2024-04,Q2,2024,Under ₹200,46.15,0,0,1,Damaged in transit,Tier 1
+B-25625,97,29,2,Clothing,Hankerchief,4/23/2024,Pinky,Jammu and Kashmir,Kashmir,2024-04,Q2,2024,Under ₹200,29.9,0,0,1,Wrong size,Tier 3
+B-25625,59,30,3,Clothing,Leggings,4/23/2024,Pinky,Jammu and Kashmir,Kashmir,2024-04,Q2,2024,Under ₹200,50.85,0,0,0,,Tier 3
+B-25625,635,-349,5,Clothing,Saree,4/23/2024,Pinky,Jammu and Kashmir,Kashmir,2024-04,Q2,2024,₹500–1k,-54.96,1,0,0,,Tier 3
+B-25626,46,-14,1,Electronics,Phones,4/23/2024,Bhishm,Maharashtra,Mumbai,2024-04,Q2,2024,Under ₹200,-30.43,1,0,1,Late delivery,Tier 1
+B-25626,1103,-276,3,Furniture,Chairs,4/23/2024,Bhishm,Maharashtra,Mumbai,2024-04,Q2,2024,Above ₹1k,-25.02,1,0,0,,Tier 1
+B-25627,55,-39,4,Clothing,Stole,4/23/2024,Hitika,Madhya Pradesh,Indore,2024-04,Q2,2024,Under ₹200,-70.91,1,0,0,,Tier 2
+B-25628,45,13,4,Clothing,Skirt,4/24/2024,Pooja,Bihar,Patna,2024-04,Q2,2024,Under ₹200,28.89,0,0,0,,Tier 2
+B-25628,24,-9,4,Clothing,Saree,4/24/2024,Pooja,Bihar,Patna,2024-04,Q2,2024,Under ₹200,-37.5,1,0,0,,Tier 2
+B-25628,35,-8,2,Furniture,Furnishings,4/24/2024,Pooja,Bihar,Patna,2024-04,Q2,2024,Under ₹200,-22.86,1,0,1,Defective product,Tier 2
+B-25629,1560,421,3,Clothing,Trousers,4/24/2024,Hemant,Kerala ,Thiruvananthapuram,2024-04,Q2,2024,Above ₹1k,26.99,0,0,0,,Tier 3
+B-25630,133,12,5,Clothing,Stole,4/24/2024,Sahil,Punjab,Chandigarh,2024-04,Q2,2024,Under ₹200,9.02,0,0,1,Late delivery,Tier 2
+B-25630,114,-39,5,Clothing,Kurti,4/24/2024,Sahil,Punjab,Chandigarh,2024-04,Q2,2024,Under ₹200,-34.21,1,0,0,,Tier 2
+B-25630,143,-129,2,Electronics,Phones,4/24/2024,Sahil,Punjab,Chandigarh,2024-04,Q2,2024,Under ₹200,-90.21,1,0,0,,Tier 2
+B-25630,40,-7,3,Clothing,Stole,4/24/2024,Sahil,Punjab,Chandigarh,2024-04,Q2,2024,Under ₹200,-17.5,1,0,1,Wrong size,Tier 2
+B-25630,34,-22,4,Clothing,T-Shirt,4/24/2024,Sahil,Punjab,Chandigarh,2024-04,Q2,2024,Under ₹200,-64.71,1,0,1,Wrong size,Tier 2
+B-25630,42,-26,2,Clothing,Kurti,4/24/2024,Sahil,Punjab,Chandigarh,2024-04,Q2,2024,Under ₹200,-61.9,1,0,0,,Tier 2
+B-25631,89,-89,2,Furniture,Furnishings,4/24/2024,Ritu,Haryana,Chandigarh,2024-04,Q2,2024,Under ₹200,-100,1,0,0,,Tier 2
+B-25632,19,-2,2,Clothing,Leggings,4/25/2024,Manish,Himachal Pradesh,Simla,2024-04,Q2,2024,Under ₹200,-10.53,1,0,0,,Tier 3
+B-25633,249,-130,4,Electronics,Phones,4/26/2024,Amit,Sikkim,Gangtok,2024-04,Q2,2024,₹200–500,-52.21,1,0,0,,Tier 3
+B-25633,711,-8,4,Clothing,Saree,4/26/2024,Amit,Sikkim,Gangtok,2024-04,Q2,2024,₹500–1k,-1.13,1,0,1,Defective product,Tier 3
+B-25633,496,-79,2,Clothing,Trousers,4/26/2024,Amit,Sikkim,Gangtok,2024-04,Q2,2024,₹200–500,-15.93,1,0,0,,Tier 3
+B-25634,389,-83,3,Furniture,Chairs,4/26/2024,Sanjay,Goa,Goa,2024-04,Q2,2024,₹200–500,-21.34,1,0,1,Defective product,Tier 3
+B-25635,40,16,3,Clothing,Hankerchief,4/26/2024,Nidhi,Nagaland,Kohima,2024-04,Q2,2024,Under ₹200,40,0,0,0,,Tier 3
+B-25635,23,2,2,Clothing,Skirt,4/26/2024,Nidhi,Nagaland,Kohima,2024-04,Q2,2024,Under ₹200,8.7,0,0,0,,Tier 3
+B-25635,382,30,3,Clothing,Saree,4/26/2024,Nidhi,Nagaland,Kohima,2024-04,Q2,2024,₹200–500,7.85,0,0,0,,Tier 3
+B-25636,637,113,5,Clothing,Saree,4/26/2024,Nishi,Maharashtra,Mumbai,2024-04,Q2,2024,₹500–1k,17.74,0,0,1,Wrong size,Tier 1
+B-25637,117,14,3,Clothing,Shirt,4/26/2024,Ashmi,Madhya Pradesh,Indore,2024-04,Q2,2024,Under ₹200,11.97,0,0,0,,Tier 2
+B-25638,182,-11,3,Furniture,Bookcases,4/26/2024,Parth,Maharashtra,Pune,2024-04,Q2,2024,Under ₹200,-6.04,1,0,0,,Tier 1
+B-25638,880,97,8,Furniture,Furnishings,4/26/2024,Parth,Maharashtra,Pune,2024-04,Q2,2024,₹500–1k,11.02,0,0,0,,Tier 1
+B-25638,154,39,3,Clothing,Hankerchief,4/26/2024,Parth,Maharashtra,Pune,2024-04,Q2,2024,Under ₹200,25.32,0,0,0,,Tier 1
+B-25638,816,-96,3,Electronics,Printers,4/26/2024,Parth,Maharashtra,Pune,2024-04,Q2,2024,₹500–1k,-11.76,1,0,0,,Tier 1
+B-25639,1629,-153,3,Electronics,Phones,4/27/2024,Lisha,Madhya Pradesh,Bhopal,2024-04,Q2,2024,Above ₹1k,-9.39,1,0,0,,Tier 2
+B-25640,68,-62,2,Clothing,Trousers,4/27/2024,Paridhi,Rajasthan,Jaipur,2024-04,Q2,2024,Under ₹200,-91.18,1,0,1,Wrong size,Tier 2
+B-25640,314,-239,13,Clothing,Hankerchief,4/27/2024,Paridhi,Rajasthan,Jaipur,2024-04,Q2,2024,₹200–500,-76.11,1,0,0,,Tier 2
+B-25640,122,-47,4,Clothing,Saree,4/27/2024,Paridhi,Rajasthan,Jaipur,2024-04,Q2,2024,Under ₹200,-38.52,1,0,0,,Tier 2
+B-25641,22,-6,1,Furniture,Furnishings,4/27/2024,Parishi,West Bengal,Kolkata,2024-04,Q2,2024,Under ₹200,-27.27,1,0,0,,Tier 1
+B-25642,434,26,11,Clothing,Shirt,4/28/2024,Ajay,Karnataka,Bangalore,2024-04,Q2,2024,₹200–500,5.99,0,0,0,,Tier 1
+B-25643,1061,-36,8,Furniture,Bookcases,4/29/2024,Kirti,Jammu and Kashmir,Kashmir,2024-04,Q2,2024,Above ₹1k,-3.39,1,0,0,,Tier 3
+B-25643,50,-44,2,Clothing,Hankerchief,4/29/2024,Kirti,Jammu and Kashmir,Kashmir,2024-04,Q2,2024,Under ₹200,-88,1,0,0,,Tier 3
+B-25643,37,-23,4,Clothing,Shirt,4/29/2024,Kirti,Jammu and Kashmir,Kashmir,2024-04,Q2,2024,Under ₹200,-62.16,1,0,0,,Tier 3
+B-25643,263,-63,2,Electronics,Electronic Games,4/29/2024,Kirti,Jammu and Kashmir,Kashmir,2024-04,Q2,2024,₹200–500,-23.95,1,0,1,Damaged in transit,Tier 3
+B-25643,36,-7,1,Electronics,Electronic Games,4/29/2024,Kirti,Jammu and Kashmir,Kashmir,2024-04,Q2,2024,Under ₹200,-19.44,1,0,1,Poor product description,Tier 3
+B-25644,76,-92,8,Furniture,Furnishings,4/30/2024,Mayank,Maharashtra,Mumbai,2024-04,Q2,2024,Under ₹200,-121.05,1,0,1,Poor product description,Tier 1
+B-25645,273,-87,4,Electronics,Phones,5/1/2024,Yaanvi,Madhya Pradesh,Indore,2024-05,Q2,2024,₹200–500,-31.87,1,0,0,,Tier 2
+B-25645,86,0,4,Clothing,T-Shirt,5/1/2024,Yaanvi,Madhya Pradesh,Indore,2024-05,Q2,2024,Under ₹200,0,0,0,0,,Tier 2
+B-25645,133,-42,1,Electronics,Printers,5/1/2024,Yaanvi,Madhya Pradesh,Indore,2024-05,Q2,2024,Under ₹200,-31.58,1,0,0,,Tier 2
+B-25645,183,-66,5,Electronics,Phones,5/1/2024,Yaanvi,Madhya Pradesh,Indore,2024-05,Q2,2024,Under ₹200,-36.07,1,0,0,,Tier 2
+B-25646,20,-8,2,Clothing,Saree,5/1/2024,Sonal,Bihar,Patna,2024-05,Q2,2024,Under ₹200,-40,1,0,1,Poor product description,Tier 2
+B-25647,42,-6,4,Clothing,Saree,5/3/2024,Sharda,Kerala ,Thiruvananthapuram,2024-05,Q2,2024,Under ₹200,-14.29,1,0,0,,Tier 3
+B-25648,100,-23,1,Electronics,Phones,5/4/2024,Aditya,Punjab,Chandigarh,2024-05,Q2,2024,Under ₹200,-23,1,0,0,,Tier 2
+B-25648,30,13,1,Clothing,T-Shirt,5/4/2024,Aditya,Punjab,Chandigarh,2024-05,Q2,2024,Under ₹200,43.33,0,0,1,Poor product description,Tier 2
+B-25648,55,-26,4,Clothing,Saree,5/4/2024,Aditya,Punjab,Chandigarh,2024-05,Q2,2024,Under ₹200,-47.27,1,0,1,Wrong size,Tier 2
+B-25648,130,-41,4,Clothing,Saree,5/4/2024,Aditya,Punjab,Chandigarh,2024-05,Q2,2024,Under ₹200,-31.54,1,0,1,Defective product,Tier 2
+B-25649,27,-25,2,Clothing,Stole,5/5/2024,Rachna,Haryana,Chandigarh,2024-05,Q2,2024,Under ₹200,-92.59,1,0,1,Wrong size,Tier 2
+B-25650,245,-78,2,Electronics,Printers,5/6/2024,Chirag,Maharashtra,Mumbai,2024-05,Q2,2024,₹200–500,-31.84,1,0,0,,Tier 1
+B-25650,211,-105,2,Clothing,Saree,5/6/2024,Chirag,Maharashtra,Mumbai,2024-05,Q2,2024,₹200–500,-49.76,1,0,0,,Tier 1
+B-25650,31,-2,2,Clothing,Saree,5/6/2024,Chirag,Maharashtra,Mumbai,2024-05,Q2,2024,Under ₹200,-6.45,1,0,0,,Tier 1
+B-25650,28,-26,2,Clothing,Stole,5/6/2024,Chirag,Maharashtra,Mumbai,2024-05,Q2,2024,Under ₹200,-92.86,1,0,0,,Tier 1
+B-25650,512,-225,5,Clothing,Saree,5/6/2024,Chirag,Maharashtra,Mumbai,2024-05,Q2,2024,₹500–1k,-43.95,1,0,0,,Tier 1
+B-25650,925,-447,5,Electronics,Electronic Games,5/6/2024,Chirag,Maharashtra,Mumbai,2024-05,Q2,2024,₹500–1k,-48.32,1,0,1,Defective product,Tier 1
+B-25650,238,20,2,Clothing,Saree,5/6/2024,Chirag,Maharashtra,Mumbai,2024-05,Q2,2024,₹200–500,8.4,0,0,0,,Tier 1
+B-25650,351,-47,8,Electronics,Phones,5/6/2024,Chirag,Maharashtra,Mumbai,2024-05,Q2,2024,₹200–500,-13.39,1,0,0,,Tier 1
+B-25650,269,111,3,Clothing,Trousers,5/6/2024,Chirag,Maharashtra,Mumbai,2024-05,Q2,2024,₹200–500,41.26,0,0,0,,Tier 1
+B-25651,200,-60,4,Furniture,Bookcases,5/7/2024,Anurag,Madhya Pradesh,Indore,2024-05,Q2,2024,Under ₹200,-30,1,0,0,,Tier 2
+B-25651,44,-8,3,Clothing,Stole,5/7/2024,Anurag,Madhya Pradesh,Indore,2024-05,Q2,2024,Under ₹200,-18.18,1,0,1,Poor product description,Tier 2
+B-25651,7,0,1,Clothing,Leggings,5/7/2024,Anurag,Madhya Pradesh,Indore,2024-05,Q2,2024,Under ₹200,0,0,0,1,Wrong size,Tier 2
+B-25651,11,-4,2,Clothing,Skirt,5/7/2024,Anurag,Madhya Pradesh,Indore,2024-05,Q2,2024,Under ₹200,-36.36,1,0,1,Defective product,Tier 2
+B-25651,16,-10,2,Clothing,T-Shirt,5/7/2024,Anurag,Madhya Pradesh,Indore,2024-05,Q2,2024,Under ₹200,-62.5,1,0,0,,Tier 2
+B-25651,172,-103,3,Furniture,Chairs,5/7/2024,Anurag,Madhya Pradesh,Indore,2024-05,Q2,2024,Under ₹200,-59.88,1,0,0,,Tier 2
+B-25651,49,3,1,Clothing,Shirt,5/7/2024,Anurag,Madhya Pradesh,Indore,2024-05,Q2,2024,Under ₹200,6.12,0,0,0,,Tier 2
+B-25651,823,-18,7,Furniture,Chairs,5/7/2024,Anurag,Madhya Pradesh,Indore,2024-05,Q2,2024,₹500–1k,-2.19,1,0,1,Damaged in transit,Tier 2
+B-25651,23,4,1,Clothing,Saree,5/7/2024,Anurag,Madhya Pradesh,Indore,2024-05,Q2,2024,Under ₹200,17.39,0,0,0,,Tier 2
+B-25651,457,-41,4,Clothing,Saree,5/7/2024,Anurag,Madhya Pradesh,Indore,2024-05,Q2,2024,₹200–500,-8.97,1,0,0,,Tier 2
+B-25652,24,-21,7,Clothing,Skirt,5/8/2024,Tushina,Goa,Goa,2024-05,Q2,2024,Under ₹200,-87.5,1,0,1,Wrong size,Tier 3
+B-25652,25,-2,5,Clothing,Hankerchief,5/8/2024,Tushina,Goa,Goa,2024-05,Q2,2024,Under ₹200,-8,1,0,1,Poor product description,Tier 3
+B-25652,174,-70,3,Electronics,Accessories,5/8/2024,Tushina,Goa,Goa,2024-05,Q2,2024,Under ₹200,-40.23,1,0,0,,Tier 3
+B-25652,206,-206,3,Clothing,Saree,5/8/2024,Tushina,Goa,Goa,2024-05,Q2,2024,₹200–500,-100,1,0,0,,Tier 3
+B-25652,21,-13,3,Clothing,Leggings,5/8/2024,Tushina,Goa,Goa,2024-05,Q2,2024,Under ₹200,-61.9,1,0,1,Wrong size,Tier 3
+B-25652,34,-6,4,Clothing,Leggings,5/8/2024,Tushina,Goa,Goa,2024-05,Q2,2024,Under ₹200,-17.65,1,0,0,,Tier 3
+B-25652,9,-6,2,Clothing,Hankerchief,5/8/2024,Tushina,Goa,Goa,2024-05,Q2,2024,Under ₹200,-66.67,1,0,0,,Tier 3
+B-25653,1279,-640,8,Electronics,Printers,5/8/2024,Farah,Nagaland,Kohima,2024-05,Q2,2024,Above ₹1k,-50.04,1,0,0,,Tier 3
+B-25653,28,-3,2,Clothing,Saree,5/8/2024,Farah,Nagaland,Kohima,2024-05,Q2,2024,Under ₹200,-10.71,1,0,0,,Tier 3
+B-25653,427,-50,7,Electronics,Phones,5/8/2024,Farah,Nagaland,Kohima,2024-05,Q2,2024,₹200–500,-11.71,1,0,0,,Tier 3
+B-25653,168,-10,3,Electronics,Accessories,5/8/2024,Farah,Nagaland,Kohima,2024-05,Q2,2024,Under ₹200,-5.95,1,0,1,Late delivery,Tier 3
+B-25653,1327,318,8,Furniture,Chairs,5/8/2024,Farah,Nagaland,Kohima,2024-05,Q2,2024,Above ₹1k,23.96,0,0,0,,Tier 3
+B-25653,195,-117,5,Electronics,Phones,5/8/2024,Farah,Nagaland,Kohima,2024-05,Q2,2024,Under ₹200,-60,1,0,0,,Tier 3
+B-25653,115,25,1,Electronics,Accessories,5/8/2024,Farah,Nagaland,Kohima,2024-05,Q2,2024,Under ₹200,21.74,0,0,0,,Tier 3
+B-25653,668,-31,3,Electronics,Printers,5/8/2024,Farah,Nagaland,Kohima,2024-05,Q2,2024,₹500–1k,-4.64,1,0,1,Poor product description,Tier 3
+B-25653,227,102,8,Electronics,Accessories,5/8/2024,Farah,Nagaland,Kohima,2024-05,Q2,2024,₹200–500,44.93,0,0,0,,Tier 3
+B-25654,34,12,3,Clothing,Hankerchief,5/10/2024,Sabah,Maharashtra,Mumbai,2024-05,Q2,2024,Under ₹200,35.29,0,0,0,,Tier 1
+B-25654,229,-23,2,Clothing,Saree,5/10/2024,Sabah,Maharashtra,Mumbai,2024-05,Q2,2024,₹200–500,-10.04,1,0,1,Changed mind,Tier 1
+B-25654,54,-3,3,Clothing,Saree,5/10/2024,Sabah,Maharashtra,Mumbai,2024-05,Q2,2024,Under ₹200,-5.56,1,0,1,Poor product description,Tier 1
+B-25654,269,-86,2,Electronics,Electronic Games,5/10/2024,Sabah,Maharashtra,Mumbai,2024-05,Q2,2024,₹200–500,-31.97,1,0,0,,Tier 1
+B-25654,122,-21,3,Furniture,Furnishings,5/10/2024,Sabah,Maharashtra,Mumbai,2024-05,Q2,2024,Under ₹200,-17.21,1,0,0,,Tier 1
+B-25654,105,46,2,Clothing,Stole,5/10/2024,Sabah,Maharashtra,Mumbai,2024-05,Q2,2024,Under ₹200,43.81,0,0,1,Wrong size,Tier 1
+B-25654,450,-90,3,Electronics,Printers,5/10/2024,Sabah,Maharashtra,Mumbai,2024-05,Q2,2024,₹200–500,-20,1,0,0,,Tier 1
+B-25654,121,-17,3,Furniture,Furnishings,5/10/2024,Sabah,Maharashtra,Mumbai,2024-05,Q2,2024,Under ₹200,-14.05,1,0,0,,Tier 1
+B-25655,44,-26,3,Clothing,Hankerchief,5/11/2024,Nida,Madhya Pradesh,Indore,2024-05,Q2,2024,Under ₹200,-59.09,1,0,1,Poor product description,Tier 2
+B-25655,7,-4,3,Clothing,Hankerchief,5/11/2024,Nida,Madhya Pradesh,Indore,2024-05,Q2,2024,Under ₹200,-57.14,1,0,0,,Tier 2
+B-25655,396,-31,9,Clothing,Saree,5/11/2024,Nida,Madhya Pradesh,Indore,2024-05,Q2,2024,₹200–500,-7.83,1,0,0,,Tier 2
+B-25655,97,-62,2,Clothing,Trousers,5/11/2024,Nida,Madhya Pradesh,Indore,2024-05,Q2,2024,Under ₹200,-63.92,1,0,1,Late delivery,Tier 2
+B-25655,110,-68,4,Clothing,Saree,5/11/2024,Nida,Madhya Pradesh,Indore,2024-05,Q2,2024,Under ₹200,-61.82,1,0,0,,Tier 2
+B-25655,312,-312,7,Furniture,Chairs,5/11/2024,Nida,Madhya Pradesh,Indore,2024-05,Q2,2024,₹200–500,-100,1,0,0,,Tier 2
+B-25655,9,-6,2,Clothing,Skirt,5/11/2024,Nida,Madhya Pradesh,Indore,2024-05,Q2,2024,Under ₹200,-66.67,1,0,0,,Tier 2
+B-25655,6,-3,1,Clothing,Hankerchief,5/11/2024,Nida,Madhya Pradesh,Indore,2024-05,Q2,2024,Under ₹200,-50,1,0,0,,Tier 2
+B-25655,74,23,8,Clothing,Skirt,5/11/2024,Nida,Madhya Pradesh,Indore,2024-05,Q2,2024,Under ₹200,31.08,0,0,0,,Tier 2
+B-25656,534,0,3,Clothing,Saree,5/11/2024,Priyanka,Maharashtra,Pune,2024-05,Q2,2024,₹500–1k,0,0,0,1,Poor product description,Tier 1
+B-25656,30,-5,5,Clothing,Stole,5/11/2024,Priyanka,Maharashtra,Pune,2024-05,Q2,2024,Under ₹200,-16.67,1,0,0,,Tier 1
+B-25656,61,-23,2,Clothing,Saree,5/11/2024,Priyanka,Maharashtra,Pune,2024-05,Q2,2024,Under ₹200,-37.7,1,0,1,Changed mind,Tier 1
+B-25656,6,3,1,Clothing,Hankerchief,5/11/2024,Priyanka,Maharashtra,Pune,2024-05,Q2,2024,Under ₹200,50,0,0,1,Damaged in transit,Tier 1
+B-25656,24,-1,2,Clothing,Hankerchief,5/11/2024,Priyanka,Maharashtra,Pune,2024-05,Q2,2024,Under ₹200,-4.17,1,0,1,Wrong size,Tier 1
+B-25656,56,18,2,Clothing,Hankerchief,5/11/2024,Priyanka,Maharashtra,Pune,2024-05,Q2,2024,Under ₹200,32.14,0,0,0,,Tier 1
+B-25656,406,126,2,Clothing,Saree,5/11/2024,Priyanka,Maharashtra,Pune,2024-05,Q2,2024,₹200–500,31.03,0,0,0,,Tier 1
+B-25656,624,37,2,Electronics,Electronic Games,5/11/2024,Priyanka,Maharashtra,Pune,2024-05,Q2,2024,₹500–1k,5.93,0,0,1,Defective product,Tier 1
+B-25656,101,18,9,Clothing,Skirt,5/11/2024,Priyanka,Maharashtra,Pune,2024-05,Q2,2024,Under ₹200,17.82,0,0,0,,Tier 1
+B-25656,1389,680,7,Clothing,Saree,5/11/2024,Priyanka,Maharashtra,Pune,2024-05,Q2,2024,Above ₹1k,48.96,0,0,1,Poor product description,Tier 1
+B-25656,651,169,5,Electronics,Printers,5/11/2024,Priyanka,Maharashtra,Pune,2024-05,Q2,2024,₹500–1k,25.96,0,0,0,,Tier 1
+B-25656,13,-1,3,Clothing,Hankerchief,5/11/2024,Priyanka,Maharashtra,Pune,2024-05,Q2,2024,Under ₹200,-7.69,1,0,1,Defective product,Tier 1
+B-25657,1021,-48,4,Electronics,Electronic Games,5/13/2024,Tulika,Madhya Pradesh,Bhopal,2024-05,Q2,2024,Above ₹1k,-4.7,1,0,0,,Tier 2
+B-25657,32,-22,5,Clothing,Saree,5/13/2024,Tulika,Madhya Pradesh,Bhopal,2024-05,Q2,2024,Under ₹200,-68.75,1,0,0,,Tier 2
+B-25657,332,-43,6,Electronics,Phones,5/13/2024,Tulika,Madhya Pradesh,Bhopal,2024-05,Q2,2024,₹200–500,-12.95,1,0,0,,Tier 2
+B-25657,288,-180,4,Furniture,Chairs,5/13/2024,Tulika,Madhya Pradesh,Bhopal,2024-05,Q2,2024,₹200–500,-62.5,1,0,1,Damaged in transit,Tier 2
+B-25658,27,9,2,Clothing,T-Shirt,5/14/2024,Shefali,Rajasthan,Jaipur,2024-05,Q2,2024,Under ₹200,33.33,0,0,0,,Tier 2
+B-25659,148,72,7,Clothing,T-Shirt,5/15/2024,Sanskriti,West Bengal,Kolkata,2024-05,Q2,2024,Under ₹200,48.65,0,0,1,Damaged in transit,Tier 1
+B-25660,245,-78,3,Clothing,Saree,5/16/2024,Shruti,Karnataka,Bangalore,2024-05,Q2,2024,₹200–500,-31.84,1,0,0,,Tier 1
+B-25661,19,-15,3,Clothing,Hankerchief,5/17/2024,Subhashree,Jammu and Kashmir,Kashmir,2024-05,Q2,2024,Under ₹200,-78.95,1,0,0,,Tier 3
+B-25661,224,-81,3,Furniture,Chairs,5/17/2024,Subhashree,Jammu and Kashmir,Kashmir,2024-05,Q2,2024,₹200–500,-36.16,1,0,0,,Tier 3
+B-25661,58,-42,2,Furniture,Chairs,5/17/2024,Subhashree,Jammu and Kashmir,Kashmir,2024-05,Q2,2024,Under ₹200,-72.41,1,0,0,,Tier 3
+B-25661,145,-104,5,Furniture,Chairs,5/17/2024,Subhashree,Jammu and Kashmir,Kashmir,2024-05,Q2,2024,Under ₹200,-71.72,1,0,0,,Tier 3
+B-25661,55,-33,2,Furniture,Chairs,5/17/2024,Subhashree,Jammu and Kashmir,Kashmir,2024-05,Q2,2024,Under ₹200,-60,1,0,0,,Tier 3
+B-25661,7,-1,2,Clothing,Hankerchief,5/17/2024,Subhashree,Jammu and Kashmir,Kashmir,2024-05,Q2,2024,Under ₹200,-14.29,1,0,0,,Tier 3
+B-25662,24,-2,2,Clothing,T-Shirt,5/17/2024,Sweta,Maharashtra,Mumbai,2024-05,Q2,2024,Under ₹200,-8.33,1,0,1,Wrong size,Tier 1
+B-25662,86,-21,1,Electronics,Electronic Games,5/17/2024,Sweta,Maharashtra,Mumbai,2024-05,Q2,2024,Under ₹200,-24.42,1,0,1,Defective product,Tier 1
+B-25662,385,-77,11,Furniture,Furnishings,5/17/2024,Sweta,Maharashtra,Mumbai,2024-05,Q2,2024,₹200–500,-20,1,0,0,,Tier 1
+B-25663,294,138,2,Electronics,Printers,5/19/2024,Pournamasi,Madhya Pradesh,Indore,2024-05,Q2,2024,₹200–500,46.94,0,0,0,,Tier 2
+B-25664,444,-200,4,Electronics,Phones,5/20/2024,Pratyusmita,Bihar,Patna,2024-05,Q2,2024,₹200–500,-45.05,1,0,0,,Tier 2
+B-25664,785,52,2,Electronics,Phones,5/20/2024,Pratyusmita,Bihar,Patna,2024-05,Q2,2024,₹500–1k,6.62,0,0,0,,Tier 2
+B-25664,258,-27,2,Electronics,Phones,5/20/2024,Pratyusmita,Bihar,Patna,2024-05,Q2,2024,₹200–500,-10.47,1,0,0,,Tier 2
+B-25664,83,-48,1,Furniture,Bookcases,5/20/2024,Pratyusmita,Bihar,Patna,2024-05,Q2,2024,Under ₹200,-57.83,1,0,0,,Tier 2
+B-25665,166,-113,4,Electronics,Accessories,5/21/2024,Chayanika,Kerala ,Thiruvananthapuram,2024-05,Q2,2024,Under ₹200,-68.07,1,0,0,,Tier 3
+B-25666,934,-916,7,Electronics,Electronic Games,5/22/2024,Tanvi,Punjab,Chandigarh,2024-05,Q2,2024,₹500–1k,-98.07,1,0,0,,Tier 2
+B-25667,11,-2,4,Clothing,Hankerchief,5/23/2024,Anjali,Haryana,Chandigarh,2024-05,Q2,2024,Under ₹200,-18.18,1,0,0,,Tier 2
+B-25667,41,6,5,Clothing,Skirt,5/23/2024,Anjali,Haryana,Chandigarh,2024-05,Q2,2024,Under ₹200,14.63,0,0,0,,Tier 2
+B-25667,344,-34,3,Clothing,Saree,5/23/2024,Anjali,Haryana,Chandigarh,2024-05,Q2,2024,₹200–500,-9.88,1,0,1,Changed mind,Tier 2
+B-25667,1030,206,8,Electronics,Printers,5/23/2024,Anjali,Haryana,Chandigarh,2024-05,Q2,2024,Above ₹1k,20,0,0,1,Defective product,Tier 2
+B-25667,516,69,4,Furniture,Bookcases,5/23/2024,Anjali,Haryana,Chandigarh,2024-05,Q2,2024,₹500–1k,13.37,0,0,0,,Tier 2
+B-25668,123,17,3,Furniture,Furnishings,5/24/2024,Rhea,Himachal Pradesh,Simla,2024-05,Q2,2024,Under ₹200,13.82,0,0,0,,Tier 3
+B-25669,610,-66,2,Furniture,Tables,5/25/2024,Piyali,Sikkim,Gangtok,2024-05,Q2,2024,₹500–1k,-10.82,1,0,1,Damaged in transit,Tier 3
+B-25670,74,29,3,Clothing,Stole,5/25/2024,Charika,Goa,Goa,2024-05,Q2,2024,Under ₹200,39.19,0,0,1,Defective product,Tier 3
+B-25670,24,1,2,Clothing,Hankerchief,5/25/2024,Charika,Goa,Goa,2024-05,Q2,2024,Under ₹200,4.17,0,0,0,,Tier 3
+B-25670,14,2,1,Clothing,Hankerchief,5/25/2024,Charika,Goa,Goa,2024-05,Q2,2024,Under ₹200,14.29,0,0,1,Poor product description,Tier 3
+B-25670,656,-36,2,Furniture,Bookcases,5/25/2024,Charika,Goa,Goa,2024-05,Q2,2024,₹500–1k,-5.49,1,0,0,,Tier 3
+B-25671,832,0,3,Clothing,Trousers,5/27/2024,Mitali,Nagaland,Kohima,2024-05,Q2,2024,₹500–1k,0,0,0,0,,Tier 3
+B-25672,27,-15,1,Clothing,Stole,5/28/2024,Akanksha,Andhra Pradesh,Hyderabad,2024-05,Q2,2024,Under ₹200,-55.56,1,0,0,,Tier 1
+B-25673,143,-124,5,Clothing,Saree,5/28/2024,Arsheen,Gujarat,Ahmedabad,2024-05,Q2,2024,Under ₹200,-86.71,1,0,0,,Tier 1
+B-25673,44,-17,5,Clothing,Saree,5/28/2024,Arsheen,Gujarat,Ahmedabad,2024-05,Q2,2024,Under ₹200,-38.64,1,0,1,Wrong size,Tier 1
+B-25673,45,-2,4,Clothing,Shirt,5/28/2024,Arsheen,Gujarat,Ahmedabad,2024-05,Q2,2024,Under ₹200,-4.44,1,0,0,,Tier 1
+B-25673,16,-1,1,Clothing,Saree,5/28/2024,Arsheen,Gujarat,Ahmedabad,2024-05,Q2,2024,Under ₹200,-6.25,1,0,1,Poor product description,Tier 1
+B-25673,37,-5,3,Clothing,T-Shirt,5/28/2024,Arsheen,Gujarat,Ahmedabad,2024-05,Q2,2024,Under ₹200,-13.51,1,0,1,Defective product,Tier 1
+B-25674,17,-12,5,Clothing,Skirt,5/28/2024,Mahima,Maharashtra,Pune,2024-05,Q2,2024,Under ₹200,-70.59,1,0,0,,Tier 1
+B-25675,929,-93,9,Clothing,Saree,5/31/2024,Shreya,Madhya Pradesh,Bhopal,2024-05,Q2,2024,₹500–1k,-10.01,1,0,0,,Tier 2
+B-25676,342,-103,4,Electronics,Electronic Games,6/1/2024,Chandni,Rajasthan,Jaipur,2024-06,Q2,2024,₹200–500,-30.12,1,0,0,,Tier 2
+B-25676,1263,-56,5,Clothing,Trousers,6/1/2024,Chandni,Rajasthan,Jaipur,2024-06,Q2,2024,Above ₹1k,-4.43,1,0,0,,Tier 2
+B-25676,674,-187,2,Furniture,Tables,6/1/2024,Chandni,Rajasthan,Jaipur,2024-06,Q2,2024,₹500–1k,-27.74,1,0,0,,Tier 2
+B-25676,32,6,3,Clothing,Shirt,6/1/2024,Chandni,Rajasthan,Jaipur,2024-06,Q2,2024,Under ₹200,18.75,0,0,1,Poor product description,Tier 2
+B-25676,79,36,4,Clothing,Shirt,6/1/2024,Chandni,Rajasthan,Jaipur,2024-06,Q2,2024,Under ₹200,45.57,0,0,0,,Tier 2
+B-25677,20,-2,1,Electronics,Accessories,6/2/2024,Ekta,West Bengal,Kolkata,2024-06,Q2,2024,Under ₹200,-10,1,0,1,Defective product,Tier 1
+B-25678,64,-7,3,Clothing,Saree,6/3/2024,Bathina,Karnataka,Bangalore,2024-06,Q2,2024,Under ₹200,-10.94,1,0,1,Poor product description,Tier 1
+B-25678,7,-3,2,Clothing,Skirt,6/3/2024,Bathina,Karnataka,Bangalore,2024-06,Q2,2024,Under ₹200,-42.86,1,0,0,,Tier 1
+B-25678,327,-39,1,Electronics,Phones,6/3/2024,Bathina,Karnataka,Bangalore,2024-06,Q2,2024,₹200–500,-11.93,1,0,0,,Tier 1
+B-25678,27,-25,2,Clothing,Shirt,6/3/2024,Bathina,Karnataka,Bangalore,2024-06,Q2,2024,Under ₹200,-92.59,1,0,0,,Tier 1
+B-25679,76,-50,1,Clothing,Saree,6/4/2024,Avni,Maharashtra,Mumbai,2024-06,Q2,2024,Under ₹200,-65.79,1,0,0,,Tier 1
+B-25680,73,-25,3,Clothing,Saree,6/4/2024,Aayushi,Madhya Pradesh,Indore,2024-06,Q2,2024,Under ₹200,-34.25,1,0,0,,Tier 2
+B-25681,68,-27,3,Electronics,Accessories,6/4/2024,Bhawna,Madhya Pradesh,Indore,2024-06,Q2,2024,Under ₹200,-39.71,1,0,0,,Tier 2
+B-25681,523,204,7,Clothing,Trousers,6/4/2024,Bhawna,Madhya Pradesh,Indore,2024-06,Q2,2024,₹500–1k,39.01,0,0,0,,Tier 2
+B-25681,44,-3,1,Clothing,Saree,6/4/2024,Bhawna,Madhya Pradesh,Indore,2024-06,Q2,2024,Under ₹200,-6.82,1,0,0,,Tier 2
+B-25681,243,-14,2,Furniture,Chairs,6/4/2024,Bhawna,Madhya Pradesh,Indore,2024-06,Q2,2024,₹200–500,-5.76,1,0,0,,Tier 2
+B-25681,1625,-77,3,Electronics,Phones,6/4/2024,Bhawna,Madhya Pradesh,Indore,2024-06,Q2,2024,Above ₹1k,-4.74,1,0,0,,Tier 2
+B-25681,1096,-658,7,Electronics,Electronic Games,6/4/2024,Bhawna,Madhya Pradesh,Indore,2024-06,Q2,2024,Above ₹1k,-60.04,1,0,1,Damaged in transit,Tier 2
+B-25682,545,-73,11,Electronics,Phones,6/7/2024,Krutika,Bihar,Patna,2024-06,Q2,2024,₹500–1k,-13.39,1,0,1,Defective product,Tier 2
+B-25683,433,26,3,Electronics,Printers,6/8/2024,Shreya,Kerala ,Thiruvananthapuram,2024-06,Q2,2024,₹200–500,6,0,0,0,,Tier 3
+B-25683,245,-3,4,Electronics,Phones,6/8/2024,Shreya,Kerala ,Thiruvananthapuram,2024-06,Q2,2024,₹200–500,-1.22,1,0,1,Defective product,Tier 3
+B-25683,155,56,3,Furniture,Furnishings,6/8/2024,Shreya,Kerala ,Thiruvananthapuram,2024-06,Q2,2024,Under ₹200,36.13,0,0,0,,Tier 3
+B-25683,148,52,5,Clothing,Stole,6/8/2024,Shreya,Kerala ,Thiruvananthapuram,2024-06,Q2,2024,Under ₹200,35.14,0,0,0,,Tier 3
+B-25683,86,-55,6,Clothing,Saree,6/8/2024,Shreya,Kerala ,Thiruvananthapuram,2024-06,Q2,2024,Under ₹200,-63.95,1,0,0,,Tier 3
+B-25684,134,42,2,Furniture,Chairs,6/9/2024,Samiksha,Maharashtra,Mumbai,2024-06,Q2,2024,Under ₹200,31.34,0,0,0,,Tier 1
+B-25685,51,7,2,Furniture,Furnishings,6/10/2024,Sheetal,Madhya Pradesh,Indore,2024-06,Q2,2024,Under ₹200,13.73,0,0,1,Wrong size,Tier 2
+B-25685,529,137,3,Electronics,Phones,6/10/2024,Sheetal,Madhya Pradesh,Indore,2024-06,Q2,2024,₹500–1k,25.9,0,0,0,,Tier 2
+B-25685,264,-30,3,Furniture,Furnishings,6/10/2024,Sheetal,Madhya Pradesh,Indore,2024-06,Q2,2024,₹200–500,-11.36,1,0,0,,Tier 2
+B-25685,45,-2,4,Clothing,Shirt,6/10/2024,Sheetal,Madhya Pradesh,Indore,2024-06,Q2,2024,Under ₹200,-4.44,1,0,0,,Tier 2
+B-25686,381,-13,2,Clothing,Saree,6/11/2024,Pooja,Himachal Pradesh,Simla,2024-06,Q2,2024,₹200–500,-3.41,1,0,0,,Tier 3
+B-25686,332,-503,3,Electronics,Printers,6/11/2024,Pooja,Himachal Pradesh,Simla,2024-06,Q2,2024,₹200–500,-151.51,1,0,0,,Tier 3
+B-25686,1829,-56,6,Furniture,Tables,6/11/2024,Pooja,Himachal Pradesh,Simla,2024-06,Q2,2024,Above ₹1k,-3.06,1,0,0,,Tier 3
+B-25687,17,6,1,Clothing,Stole,6/11/2024,Sanjna,Maharashtra,Mumbai,2024-06,Q2,2024,Under ₹200,35.29,0,0,0,,Tier 1
+B-25687,357,139,2,Clothing,Saree,6/11/2024,Sanjna,Maharashtra,Mumbai,2024-06,Q2,2024,₹200–500,38.94,0,0,0,,Tier 1
+B-25687,51,21,3,Clothing,T-Shirt,6/11/2024,Sanjna,Maharashtra,Mumbai,2024-06,Q2,2024,Under ₹200,41.18,0,0,0,,Tier 1
+B-25687,387,-213,5,Clothing,Saree,6/11/2024,Sanjna,Maharashtra,Mumbai,2024-06,Q2,2024,₹200–500,-55.04,1,0,1,Poor product description,Tier 1
+B-25687,14,-1,4,Clothing,Kurti,6/11/2024,Sanjna,Maharashtra,Mumbai,2024-06,Q2,2024,Under ₹200,-7.14,1,0,0,,Tier 1
+B-25688,352,-345,5,Clothing,Saree,6/11/2024,Swetha,Madhya Pradesh,Indore,2024-06,Q2,2024,₹200–500,-98.01,1,0,0,,Tier 2
+B-25689,469,-459,3,Electronics,Electronic Games,6/14/2024,Bhaggyasree,Maharashtra,Mumbai,2024-06,Q2,2024,₹200–500,-97.87,1,0,0,,Tier 1
+B-25689,97,17,2,Clothing,Stole,6/14/2024,Bhaggyasree,Maharashtra,Mumbai,2024-06,Q2,2024,Under ₹200,17.53,0,0,0,,Tier 1
+B-25689,149,36,3,Clothing,Stole,6/14/2024,Bhaggyasree,Maharashtra,Mumbai,2024-06,Q2,2024,Under ₹200,24.16,0,0,1,Poor product description,Tier 1
+B-25690,31,10,3,Clothing,Skirt,6/15/2024,Gunjan,Madhya Pradesh,Indore,2024-06,Q2,2024,Under ₹200,32.26,0,0,0,,Tier 2
+B-25691,714,56,4,Clothing,Saree,6/16/2024,Akancha,Maharashtra,Mumbai,2024-06,Q2,2024,₹500–1k,7.84,0,0,0,,Tier 1
+B-25691,75,-25,3,Clothing,Stole,6/16/2024,Akancha,Maharashtra,Mumbai,2024-06,Q2,2024,Under ₹200,-33.33,1,0,1,Defective product,Tier 1
+B-25691,17,-9,3,Clothing,Stole,6/16/2024,Akancha,Maharashtra,Mumbai,2024-06,Q2,2024,Under ₹200,-52.94,1,0,0,,Tier 1
+B-25692,141,28,7,Furniture,Furnishings,6/17/2024,Rashmi,Madhya Pradesh,Indore,2024-06,Q2,2024,Under ₹200,19.86,0,0,0,,Tier 2
+B-25693,76,-72,9,Clothing,Hankerchief,6/18/2024,Parna,Madhya Pradesh,Bhopal,2024-06,Q2,2024,Under ₹200,-94.74,1,0,0,,Tier 2
+B-25693,632,-316,6,Clothing,Saree,6/18/2024,Parna,Madhya Pradesh,Bhopal,2024-06,Q2,2024,₹500–1k,-50,1,0,0,,Tier 2
+B-25693,32,-16,6,Clothing,Saree,6/18/2024,Parna,Madhya Pradesh,Bhopal,2024-06,Q2,2024,Under ₹200,-50,1,0,0,,Tier 2
+B-25693,68,-30,1,Electronics,Phones,6/18/2024,Parna,Madhya Pradesh,Bhopal,2024-06,Q2,2024,Under ₹200,-44.12,1,0,0,,Tier 2
+B-25693,82,-39,5,Clothing,T-Shirt,6/18/2024,Parna,Madhya Pradesh,Bhopal,2024-06,Q2,2024,Under ₹200,-47.56,1,0,1,Wrong size,Tier 2
+B-25693,72,-49,1,Electronics,Phones,6/18/2024,Parna,Madhya Pradesh,Bhopal,2024-06,Q2,2024,Under ₹200,-68.06,1,0,0,,Tier 2
+B-25693,13,-13,2,Clothing,Skirt,6/18/2024,Parna,Madhya Pradesh,Bhopal,2024-06,Q2,2024,Under ₹200,-100,1,0,0,,Tier 2
+B-25694,167,43,7,Clothing,T-Shirt,6/18/2024,Subhasmita,Rajasthan,Jaipur,2024-06,Q2,2024,Under ₹200,25.75,0,0,0,,Tier 2
+B-25695,171,14,9,Clothing,Shirt,6/18/2024,Suhani,West Bengal,Kolkata,2024-06,Q2,2024,Under ₹200,8.19,0,0,0,,Tier 1
+B-25696,117,-6,3,Electronics,Phones,6/21/2024,Noopur,Karnataka,Bangalore,2024-06,Q2,2024,Under ₹200,-5.13,1,0,0,,Tier 1
+B-25696,116,-4,1,Clothing,Saree,6/21/2024,Noopur,Karnataka,Bangalore,2024-06,Q2,2024,Under ₹200,-3.45,1,0,0,,Tier 1
+B-25696,887,80,3,Electronics,Printers,6/21/2024,Noopur,Karnataka,Bangalore,2024-06,Q2,2024,₹500–1k,9.02,0,0,0,,Tier 1
+B-25696,275,-275,4,Clothing,Saree,6/21/2024,Noopur,Karnataka,Bangalore,2024-06,Q2,2024,₹200–500,-100,1,0,0,,Tier 1
+B-25696,44,7,3,Clothing,Kurti,6/21/2024,Noopur,Karnataka,Bangalore,2024-06,Q2,2024,Under ₹200,15.91,0,0,0,,Tier 1
+B-25696,168,-9,3,Clothing,Saree,6/21/2024,Noopur,Karnataka,Bangalore,2024-06,Q2,2024,Under ₹200,-5.36,1,0,0,,Tier 1
+B-25697,114,8,3,Electronics,Accessories,6/22/2024,Vijay,Jammu and Kashmir,Kashmir,2024-06,Q2,2024,Under ₹200,7.02,0,0,0,,Tier 3
+B-25697,1300,-16,8,Electronics,Printers,6/22/2024,Vijay,Jammu and Kashmir,Kashmir,2024-06,Q2,2024,Above ₹1k,-1.23,1,0,0,,Tier 3
+B-25697,4,-3,1,Clothing,Skirt,6/22/2024,Vijay,Jammu and Kashmir,Kashmir,2024-06,Q2,2024,Under ₹200,-75,1,0,0,,Tier 3
+B-25697,73,-7,1,Electronics,Phones,6/22/2024,Vijay,Jammu and Kashmir,Kashmir,2024-06,Q2,2024,Under ₹200,-9.59,1,0,1,Defective product,Tier 3
+B-25697,67,-42,3,Clothing,Stole,6/22/2024,Vijay,Jammu and Kashmir,Kashmir,2024-06,Q2,2024,Under ₹200,-62.69,1,0,0,,Tier 3
+B-25697,322,-193,5,Electronics,Printers,6/22/2024,Vijay,Jammu and Kashmir,Kashmir,2024-06,Q2,2024,₹200–500,-59.94,1,0,1,Poor product description,Tier 3
+B-25697,115,-39,3,Clothing,Trousers,6/22/2024,Vijay,Jammu and Kashmir,Kashmir,2024-06,Q2,2024,Under ₹200,-33.91,1,0,0,,Tier 3
+B-25698,87,-83,5,Clothing,Kurti,6/23/2024,Amisha,Tamil Nadu,Chennai,2024-06,Q2,2024,Under ₹200,-95.4,1,0,0,,Tier 1
+B-25698,27,-6,4,Clothing,Hankerchief,6/23/2024,Amisha,Tamil Nadu,Chennai,2024-06,Q2,2024,Under ₹200,-22.22,1,0,1,Defective product,Tier 1
+B-25698,207,-153,3,Clothing,Saree,6/23/2024,Amisha,Tamil Nadu,Chennai,2024-06,Q2,2024,₹200–500,-73.91,1,0,0,,Tier 1
+B-25698,516,-392,8,Furniture,Chairs,6/23/2024,Amisha,Tamil Nadu,Chennai,2024-06,Q2,2024,₹500–1k,-75.97,1,0,1,Received wrong item,Tier 1
+B-25698,7,-2,1,Clothing,Hankerchief,6/23/2024,Amisha,Tamil Nadu,Chennai,2024-06,Q2,2024,Under ₹200,-28.57,1,0,1,Wrong size,Tier 1
+B-25698,65,-16,2,Electronics,Phones,6/23/2024,Amisha,Tamil Nadu,Chennai,2024-06,Q2,2024,Under ₹200,-24.62,1,0,0,,Tier 1
+B-25699,20,-22,1,Furniture,Furnishings,6/24/2024,Kritika,Uttar Pradesh,Lucknow,2024-06,Q2,2024,Under ₹200,-110,1,0,0,,Tier 2
+B-25699,49,-31,2,Clothing,Stole,6/24/2024,Kritika,Uttar Pradesh,Lucknow,2024-06,Q2,2024,Under ₹200,-63.27,1,0,1,Poor product description,Tier 2
+B-25699,34,-13,5,Clothing,Leggings,6/24/2024,Kritika,Uttar Pradesh,Lucknow,2024-06,Q2,2024,Under ₹200,-38.24,1,0,0,,Tier 2
+B-25699,21,-5,1,Electronics,Accessories,6/24/2024,Kritika,Uttar Pradesh,Lucknow,2024-06,Q2,2024,Under ₹200,-23.81,1,0,0,,Tier 2
+B-25700,129,-75,5,Clothing,Shirt,6/25/2024,Shubhi,Maharashtra,Mumbai,2024-06,Q2,2024,Under ₹200,-58.14,1,0,1,Defective product,Tier 1
+B-25700,44,-32,3,Clothing,Stole,6/25/2024,Shubhi,Maharashtra,Mumbai,2024-06,Q2,2024,Under ₹200,-72.73,1,0,0,,Tier 1
+B-25700,7,-3,2,Clothing,Hankerchief,6/25/2024,Shubhi,Maharashtra,Mumbai,2024-06,Q2,2024,Under ₹200,-42.86,1,0,1,Defective product,Tier 1
+B-25701,10,-8,2,Clothing,Skirt,6/26/2024,Maithilee,Madhya Pradesh,Indore,2024-06,Q2,2024,Under ₹200,-80,1,0,1,Poor product description,Tier 2
+B-25701,33,-29,3,Clothing,Shirt,6/26/2024,Maithilee,Madhya Pradesh,Indore,2024-06,Q2,2024,Under ₹200,-87.88,1,0,0,,Tier 2
+B-25701,98,-45,2,Furniture,Chairs,6/26/2024,Maithilee,Madhya Pradesh,Indore,2024-06,Q2,2024,Under ₹200,-45.92,1,0,0,,Tier 2
+B-25701,33,-12,5,Clothing,Hankerchief,6/26/2024,Maithilee,Madhya Pradesh,Indore,2024-06,Q2,2024,Under ₹200,-36.36,1,0,0,,Tier 2
+B-25702,75,0,3,Clothing,Shirt,6/27/2024,Shaily,Maharashtra,Mumbai,2024-06,Q2,2024,Under ₹200,0,0,0,0,,Tier 1
+B-25702,424,-17,9,Furniture,Chairs,6/27/2024,Shaily,Maharashtra,Mumbai,2024-06,Q2,2024,₹200–500,-4.01,1,0,0,,Tier 1
+B-25702,31,-3,4,Clothing,Saree,6/27/2024,Shaily,Maharashtra,Mumbai,2024-06,Q2,2024,Under ₹200,-9.68,1,0,0,,Tier 1
+B-25702,941,-203,3,Furniture,Tables,6/27/2024,Shaily,Maharashtra,Mumbai,2024-06,Q2,2024,₹500–1k,-21.57,1,0,0,,Tier 1
+B-25702,306,-147,3,Clothing,Saree,6/27/2024,Shaily,Maharashtra,Mumbai,2024-06,Q2,2024,₹200–500,-48.04,1,0,0,,Tier 1
+B-25703,42,-23,2,Furniture,Furnishings,6/28/2024,Ekta,Madhya Pradesh,Indore,2024-06,Q2,2024,Under ₹200,-54.76,1,0,0,,Tier 2
+B-25703,17,-3,2,Clothing,Stole,6/28/2024,Ekta,Madhya Pradesh,Indore,2024-06,Q2,2024,Under ₹200,-17.65,1,0,0,,Tier 2
+B-25703,32,-5,5,Clothing,Hankerchief,6/28/2024,Ekta,Madhya Pradesh,Indore,2024-06,Q2,2024,Under ₹200,-15.62,1,0,1,Poor product description,Tier 2
+B-25703,231,-190,9,Clothing,Hankerchief,6/28/2024,Ekta,Madhya Pradesh,Indore,2024-06,Q2,2024,₹200–500,-82.25,1,0,1,Received wrong item,Tier 2
+B-25703,22,-15,4,Clothing,Kurti,6/28/2024,Ekta,Madhya Pradesh,Indore,2024-06,Q2,2024,Under ₹200,-68.18,1,0,0,,Tier 2
+B-25703,97,-45,4,Clothing,Saree,6/28/2024,Ekta,Madhya Pradesh,Indore,2024-06,Q2,2024,Under ₹200,-46.39,1,0,0,,Tier 2
+B-25703,47,-27,4,Clothing,Saree,6/28/2024,Ekta,Madhya Pradesh,Indore,2024-06,Q2,2024,Under ₹200,-57.45,1,0,0,,Tier 2
+B-25703,186,-141,9,Clothing,Shirt,6/28/2024,Ekta,Madhya Pradesh,Indore,2024-06,Q2,2024,Under ₹200,-75.81,1,0,0,,Tier 2
+B-25704,126,-63,3,Electronics,Accessories,6/29/2024,Riya,Maharashtra,Mumbai,2024-06,Q2,2024,Under ₹200,-50,1,0,1,Defective product,Tier 1
+B-25704,102,0,3,Electronics,Phones,6/29/2024,Riya,Maharashtra,Mumbai,2024-06,Q2,2024,Under ₹200,0,0,0,1,Defective product,Tier 1
+B-25705,46,0,2,Electronics,Electronic Games,6/30/2024,Shweta,Madhya Pradesh,Indore,2024-06,Q2,2024,Under ₹200,0,0,0,0,,Tier 2
+B-25706,31,-11,4,Clothing,Stole,7/1/2024,Swetlana,Goa,Goa,2024-07,Q3,2024,Under ₹200,-35.48,1,0,0,,Tier 3
+B-25707,8,-6,1,Clothing,Stole,7/1/2024,Shivani,Maharashtra,Mumbai,2024-07,Q3,2024,Under ₹200,-75,1,0,0,,Tier 1
+B-25708,191,13,8,Furniture,Furnishings,7/1/2024,Kishwar,Madhya Pradesh,Indore,2024-07,Q3,2024,Under ₹200,6.81,0,0,0,,Tier 2
+B-25708,709,-100,5,Electronics,Phones,7/1/2024,Kishwar,Madhya Pradesh,Indore,2024-07,Q3,2024,₹500–1k,-14.1,1,0,1,Damaged in transit,Tier 2
+B-25708,81,-51,7,Clothing,Stole,7/1/2024,Kishwar,Madhya Pradesh,Indore,2024-07,Q3,2024,Under ₹200,-62.96,1,0,0,,Tier 2
+B-25708,32,-8,2,Clothing,Stole,7/1/2024,Kishwar,Madhya Pradesh,Indore,2024-07,Q3,2024,Under ₹200,-25,1,0,0,,Tier 2
+B-25709,33,-12,7,Clothing,Saree,7/1/2024,Aakanksha,Madhya Pradesh,Indore,2024-07,Q3,2024,Under ₹200,-36.36,1,0,0,,Tier 2
+B-25709,41,-6,1,Furniture,Chairs,7/1/2024,Aakanksha,Madhya Pradesh,Indore,2024-07,Q3,2024,Under ₹200,-14.63,1,0,0,,Tier 2
+B-25710,216,-38,6,Furniture,Furnishings,7/5/2024,Megha,Maharashtra,Pune,2024-07,Q3,2024,₹200–500,-17.59,1,0,0,,Tier 1
+B-25710,616,-69,7,Furniture,Furnishings,7/5/2024,Megha,Maharashtra,Pune,2024-07,Q3,2024,₹500–1k,-11.2,1,0,0,,Tier 1
+B-25710,10,-1,1,Clothing,Leggings,7/5/2024,Megha,Maharashtra,Pune,2024-07,Q3,2024,Under ₹200,-10,1,0,0,,Tier 1
+B-25710,25,0,4,Clothing,Skirt,7/5/2024,Megha,Maharashtra,Pune,2024-07,Q3,2024,Under ₹200,0,0,0,0,,Tier 1
+B-25710,53,-18,4,Clothing,T-Shirt,7/5/2024,Megha,Maharashtra,Pune,2024-07,Q3,2024,Under ₹200,-33.96,1,0,1,Poor product description,Tier 1
+B-25710,13,-8,1,Clothing,T-Shirt,7/5/2024,Megha,Maharashtra,Pune,2024-07,Q3,2024,Under ₹200,-61.54,1,0,1,Wrong size,Tier 1
+B-25711,100,-58,4,Clothing,Hankerchief,7/6/2024,Sakshi,Madhya Pradesh,Bhopal,2024-07,Q3,2024,Under ₹200,-58,1,0,1,Wrong size,Tier 2
+B-25712,193,-275,3,Electronics,Phones,7/7/2024,Adhvaita,Rajasthan,Jaipur,2024-07,Q3,2024,Under ₹200,-142.49,1,0,1,Defective product,Tier 2
+B-25713,158,-63,4,Furniture,Chairs,7/8/2024,Raksha,West Bengal,Kolkata,2024-07,Q3,2024,Under ₹200,-39.87,1,0,0,,Tier 1
+B-25714,11,-5,2,Clothing,Hankerchief,7/9/2024,Stuti,Karnataka,Bangalore,2024-07,Q3,2024,Under ₹200,-45.45,1,0,0,,Tier 1
+B-25714,340,20,7,Clothing,Shirt,7/9/2024,Stuti,Karnataka,Bangalore,2024-07,Q3,2024,₹200–500,5.88,0,0,0,,Tier 1
+B-25715,416,137,3,Electronics,Phones,7/10/2024,Srishti,Jammu and Kashmir,Kashmir,2024-07,Q3,2024,₹200–500,32.93,0,0,1,Damaged in transit,Tier 3
+B-25716,58,0,4,Clothing,Saree,7/11/2024,Surabhi,Tamil Nadu,Chennai,2024-07,Q3,2024,Under ₹200,0,0,0,0,,Tier 1
+B-25717,561,212,3,Clothing,Saree,7/12/2024,Manshul,Uttar Pradesh,Lucknow,2024-07,Q3,2024,₹500–1k,37.79,0,0,0,,Tier 2
+B-25717,138,-3,5,Clothing,Saree,7/12/2024,Manshul,Uttar Pradesh,Lucknow,2024-07,Q3,2024,Under ₹200,-2.17,1,0,1,Wrong size,Tier 2
+B-25717,90,17,3,Clothing,Shirt,7/12/2024,Manshul,Uttar Pradesh,Lucknow,2024-07,Q3,2024,Under ₹200,18.89,0,0,0,,Tier 2
+B-25717,55,-33,2,Furniture,Chairs,7/12/2024,Manshul,Uttar Pradesh,Lucknow,2024-07,Q3,2024,Under ₹200,-60,1,0,0,,Tier 2
+B-25718,371,115,1,Furniture,Bookcases,7/12/2024,Anjali,Maharashtra,Mumbai,2024-07,Q3,2024,₹200–500,31,0,0,0,,Tier 1
+B-25718,460,31,3,Furniture,Bookcases,7/12/2024,Anjali,Maharashtra,Mumbai,2024-07,Q3,2024,₹200–500,6.74,0,0,0,,Tier 1
+B-25719,29,10,2,Clothing,Stole,7/12/2024,Rashmi,Madhya Pradesh,Indore,2024-07,Q3,2024,Under ₹200,34.48,0,0,1,Wrong size,Tier 2
+B-25720,30,-35,1,Furniture,Chairs,7/15/2024,Namrata,Punjab,Chandigarh,2024-07,Q3,2024,Under ₹200,-116.67,1,0,0,,Tier 2
+B-25721,29,-18,7,Clothing,Skirt,7/16/2024,Anchal,Haryana,Chandigarh,2024-07,Q3,2024,Under ₹200,-62.07,1,0,0,,Tier 2
+B-25721,191,51,5,Clothing,Shirt,7/16/2024,Anchal,Haryana,Chandigarh,2024-07,Q3,2024,Under ₹200,26.7,0,0,0,,Tier 2
+B-25721,149,-40,2,Electronics,Phones,7/16/2024,Anchal,Haryana,Chandigarh,2024-07,Q3,2024,Under ₹200,-26.85,1,0,0,,Tier 2
+B-25722,48,-8,8,Clothing,Stole,7/17/2024,Inderpreet,Himachal Pradesh,Simla,2024-07,Q3,2024,Under ₹200,-16.67,1,0,0,,Tier 3
+B-25723,26,-24,1,Clothing,Stole,7/18/2024,Wale,Maharashtra,Mumbai,2024-07,Q3,2024,Under ₹200,-92.31,1,0,1,Wrong size,Tier 1
+B-25723,16,-12,2,Clothing,Stole,7/18/2024,Wale,Maharashtra,Mumbai,2024-07,Q3,2024,Under ₹200,-75,1,0,1,Wrong size,Tier 1
+B-25723,12,-7,2,Clothing,Leggings,7/18/2024,Wale,Maharashtra,Mumbai,2024-07,Q3,2024,Under ₹200,-58.33,1,0,0,,Tier 1
+B-25723,76,-54,3,Electronics,Electronic Games,7/18/2024,Wale,Maharashtra,Mumbai,2024-07,Q3,2024,Under ₹200,-71.05,1,0,1,Defective product,Tier 1
+B-25724,168,-51,2,Furniture,Bookcases,7/19/2024,Sheetal,Madhya Pradesh,Indore,2024-07,Q3,2024,Under ₹200,-30.36,1,0,0,,Tier 2
+B-25725,23,-5,7,Clothing,Hankerchief,7/20/2024,Anisha,Nagaland,Kohima,2024-07,Q3,2024,Under ₹200,-21.74,1,0,0,,Tier 3
+B-25725,26,-5,2,Clothing,Stole,7/20/2024,Anisha,Nagaland,Kohima,2024-07,Q3,2024,Under ₹200,-19.23,1,0,0,,Tier 3
+B-25725,144,-7,4,Electronics,Electronic Games,7/20/2024,Anisha,Nagaland,Kohima,2024-07,Q3,2024,Under ₹200,-4.86,1,0,0,,Tier 3
+B-25726,490,-128,8,Furniture,Bookcases,7/21/2024,Kiran,Maharashtra,Mumbai,2024-07,Q3,2024,₹200–500,-26.12,1,0,0,,Tier 1
+B-25727,57,-48,6,Clothing,Leggings,7/22/2024,Turumella,Madhya Pradesh,Indore,2024-07,Q3,2024,Under ₹200,-84.21,1,0,0,,Tier 2
+B-25727,327,114,4,Clothing,Trousers,7/22/2024,Turumella,Madhya Pradesh,Indore,2024-07,Q3,2024,₹200–500,34.86,0,0,0,,Tier 2
+B-25728,1055,264,4,Electronics,Printers,7/22/2024,Ameesha,Maharashtra,Pune,2024-07,Q3,2024,Above ₹1k,25.02,0,0,0,,Tier 1
+B-25728,771,-424,2,Electronics,Phones,7/22/2024,Ameesha,Maharashtra,Pune,2024-07,Q3,2024,₹500–1k,-54.99,1,0,0,,Tier 1
+B-25728,322,-113,4,Clothing,Saree,7/22/2024,Ameesha,Maharashtra,Pune,2024-07,Q3,2024,₹200–500,-35.09,1,0,0,,Tier 1
+B-25729,1549,-439,4,Electronics,Phones,7/22/2024,Madhulika,Madhya Pradesh,Bhopal,2024-07,Q3,2024,Above ₹1k,-28.34,1,0,0,,Tier 2
+B-25730,1145,-706,3,Electronics,Phones,7/22/2024,Rishabh,Rajasthan,Jaipur,2024-07,Q3,2024,Above ₹1k,-61.66,1,0,1,Poor product description,Tier 2
+B-25730,473,42,4,Furniture,Chairs,7/22/2024,Rishabh,Rajasthan,Jaipur,2024-07,Q3,2024,₹200–500,8.88,0,0,1,Defective product,Tier 2
+B-25730,96,22,5,Clothing,Stole,7/22/2024,Rishabh,Rajasthan,Jaipur,2024-07,Q3,2024,Under ₹200,22.92,0,0,1,Changed mind,Tier 2
+B-25730,18,8,2,Clothing,Hankerchief,7/22/2024,Rishabh,Rajasthan,Jaipur,2024-07,Q3,2024,Under ₹200,44.44,0,0,1,Wrong size,Tier 2
+B-25730,187,30,4,Electronics,Accessories,7/22/2024,Rishabh,Rajasthan,Jaipur,2024-07,Q3,2024,Under ₹200,16.04,0,0,1,Poor product description,Tier 2
+B-25730,83,-81,3,Furniture,Chairs,7/22/2024,Rishabh,Rajasthan,Jaipur,2024-07,Q3,2024,Under ₹200,-97.59,1,0,0,,Tier 2
+B-25731,131,-154,8,Furniture,Furnishings,7/26/2024,Akash,West Bengal,Kolkata,2024-07,Q3,2024,Under ₹200,-117.56,1,0,1,Damaged in transit,Tier 1
+B-25732,16,-5,2,Clothing,Stole,7/27/2024,Anubhaw,Karnataka,Bangalore,2024-07,Q3,2024,Under ₹200,-31.25,1,0,1,Poor product description,Tier 1
+B-25733,43,-43,7,Clothing,Stole,7/28/2024,Dhirajendu,Maharashtra,Mumbai,2024-07,Q3,2024,Under ₹200,-100,1,0,0,,Tier 1
+B-25733,30,-10,2,Clothing,Stole,7/28/2024,Dhirajendu,Maharashtra,Mumbai,2024-07,Q3,2024,Under ₹200,-33.33,1,0,1,Defective product,Tier 1
+B-25733,23,-6,4,Clothing,Hankerchief,7/28/2024,Dhirajendu,Maharashtra,Mumbai,2024-07,Q3,2024,Under ₹200,-26.09,1,0,0,,Tier 1
+B-25734,108,-19,3,Electronics,Electronic Games,7/29/2024,Pranav,Madhya Pradesh,Indore,2024-07,Q3,2024,Under ₹200,-17.59,1,0,1,Defective product,Tier 2
+B-25735,12,-2,3,Clothing,Hankerchief,7/30/2024,Arindam,Uttar Pradesh,Lucknow,2024-07,Q3,2024,Under ₹200,-16.67,1,0,1,Wrong size,Tier 2
+B-25735,7,-1,2,Clothing,Skirt,7/30/2024,Arindam,Uttar Pradesh,Lucknow,2024-07,Q3,2024,Under ₹200,-14.29,1,0,0,,Tier 2
+B-25735,15,-7,1,Clothing,Hankerchief,7/30/2024,Arindam,Uttar Pradesh,Lucknow,2024-07,Q3,2024,Under ₹200,-46.67,1,0,0,,Tier 2
+B-25736,31,-7,5,Clothing,Skirt,7/31/2024,Akshat,Maharashtra,Mumbai,2024-07,Q3,2024,Under ₹200,-22.58,1,0,0,,Tier 1
+B-25737,187,-15,3,Clothing,Trousers,8/1/2024,Shubham,Madhya Pradesh,Indore,2024-08,Q3,2024,Under ₹200,-8.02,1,0,0,,Tier 2
+B-25738,70,-14,2,Furniture,Furnishings,8/2/2024,Ayush,Punjab,Chandigarh,2024-08,Q3,2024,Under ₹200,-20,1,0,0,,Tier 2
+B-25738,72,-6,3,Clothing,Saree,8/2/2024,Ayush,Punjab,Chandigarh,2024-08,Q3,2024,Under ₹200,-8.33,1,0,1,Poor product description,Tier 2
+B-25738,1069,0,6,Clothing,Saree,8/2/2024,Ayush,Punjab,Chandigarh,2024-08,Q3,2024,Above ₹1k,0,0,0,1,Received wrong item,Tier 2
+B-25738,148,-91,2,Electronics,Phones,8/2/2024,Ayush,Punjab,Chandigarh,2024-08,Q3,2024,Under ₹200,-61.49,1,0,0,,Tier 2
+B-25739,133,-56,2,Furniture,Chairs,8/3/2024,Daksh,Haryana,Chandigarh,2024-08,Q3,2024,Under ₹200,-42.11,1,0,0,,Tier 2
+B-25740,40,-37,3,Clothing,Stole,8/3/2024,Rane,Maharashtra,Mumbai,2024-08,Q3,2024,Under ₹200,-92.5,1,0,0,,Tier 1
+B-25740,7,0,2,Clothing,Skirt,8/3/2024,Rane,Maharashtra,Mumbai,2024-08,Q3,2024,Under ₹200,0,0,0,0,,Tier 1
+B-25740,58,-8,2,Clothing,Saree,8/3/2024,Rane,Maharashtra,Mumbai,2024-08,Q3,2024,Under ₹200,-13.79,1,0,0,,Tier 1
+B-25741,482,-6,7,Electronics,Electronic Games,8/3/2024,Navdeep,Madhya Pradesh,Indore,2024-08,Q3,2024,₹200–500,-1.24,1,0,0,,Tier 2
+B-25742,11,-8,2,Clothing,Skirt,8/3/2024,Ashwin,Goa,Goa,2024-08,Q3,2024,Under ₹200,-72.73,1,0,1,Poor product description,Tier 3
+B-25743,143,-124,5,Clothing,Saree,8/7/2024,Aman,Nagaland,Kohima,2024-08,Q3,2024,Under ₹200,-86.71,1,0,0,,Tier 3
+B-25743,9,-5,1,Clothing,Saree,8/7/2024,Aman,Nagaland,Kohima,2024-08,Q3,2024,Under ₹200,-55.56,1,0,0,,Tier 3
+B-25743,503,-56,2,Clothing,Trousers,8/7/2024,Aman,Nagaland,Kohima,2024-08,Q3,2024,₹500–1k,-11.13,1,0,0,,Tier 3
+B-25743,74,-51,3,Clothing,Stole,8/7/2024,Aman,Nagaland,Kohima,2024-08,Q3,2024,Under ₹200,-68.92,1,0,0,,Tier 3
+B-25743,56,0,4,Clothing,Hankerchief,8/7/2024,Aman,Nagaland,Kohima,2024-08,Q3,2024,Under ₹200,0,0,0,0,,Tier 3
+B-25744,373,-254,6,Electronics,Printers,8/8/2024,Devendra,Andhra Pradesh,Hyderabad,2024-08,Q3,2024,₹200–500,-68.1,1,0,1,Poor product description,Tier 1
+B-25745,44,-8,3,Clothing,Stole,8/9/2024,Kartik,Gujarat,Ahmedabad,2024-08,Q3,2024,Under ₹200,-18.18,1,0,0,,Tier 1
+B-25745,296,-225,11,Clothing,Saree,8/9/2024,Kartik,Gujarat,Ahmedabad,2024-08,Q3,2024,₹200–500,-76.01,1,0,0,,Tier 1
+B-25745,670,15,5,Furniture,Bookcases,8/9/2024,Kartik,Gujarat,Ahmedabad,2024-08,Q3,2024,₹500–1k,2.24,0,0,0,,Tier 1
+B-25745,132,-79,5,Furniture,Furnishings,8/9/2024,Kartik,Gujarat,Ahmedabad,2024-08,Q3,2024,Under ₹200,-59.85,1,0,0,,Tier 1
+B-25746,87,16,2,Clothing,Saree,8/10/2024,Shivam,Maharashtra,Pune,2024-08,Q3,2024,Under ₹200,18.39,0,0,0,,Tier 1
+B-25747,877,395,2,Furniture,Bookcases,8/11/2024,Harsh,Madhya Pradesh,Bhopal,2024-08,Q3,2024,₹500–1k,45.04,0,0,0,,Tier 2
+B-25748,141,10,4,Clothing,Shirt,8/12/2024,Nitant,Rajasthan,Jaipur,2024-08,Q3,2024,Under ₹200,7.09,0,0,1,Poor product description,Tier 2
+B-25748,224,58,3,Electronics,Phones,8/12/2024,Nitant,Rajasthan,Jaipur,2024-08,Q3,2024,₹200–500,25.89,0,0,0,,Tier 2
+B-25748,8,-1,2,Clothing,Leggings,8/12/2024,Nitant,Rajasthan,Jaipur,2024-08,Q3,2024,Under ₹200,-12.5,1,0,1,Defective product,Tier 2
+B-25748,47,-21,2,Electronics,Electronic Games,8/12/2024,Nitant,Rajasthan,Jaipur,2024-08,Q3,2024,Under ₹200,-44.68,1,0,0,,Tier 2
+B-25749,1052,-82,3,Furniture,Bookcases,8/13/2024,Ayush,Maharashtra,Mumbai,2024-08,Q3,2024,Above ₹1k,-7.79,1,0,0,,Tier 1
+B-25750,212,-24,2,Furniture,Chairs,8/14/2024,Priyanshu,Madhya Pradesh,Indore,2024-08,Q3,2024,₹200–500,-11.32,1,0,0,,Tier 2
+B-25750,42,-15,12,Clothing,Skirt,8/14/2024,Priyanshu,Madhya Pradesh,Indore,2024-08,Q3,2024,Under ₹200,-35.71,1,0,0,,Tier 2
+B-25750,208,-25,2,Clothing,Saree,8/14/2024,Priyanshu,Madhya Pradesh,Indore,2024-08,Q3,2024,₹200–500,-12.02,1,0,0,,Tier 2
+B-25750,22,-12,3,Clothing,Stole,8/14/2024,Priyanshu,Madhya Pradesh,Indore,2024-08,Q3,2024,Under ₹200,-54.55,1,0,0,,Tier 2
+B-25750,539,-146,7,Furniture,Furnishings,8/14/2024,Priyanshu,Madhya Pradesh,Indore,2024-08,Q3,2024,₹500–1k,-27.09,1,0,0,,Tier 2
+B-25750,78,-6,2,Furniture,Furnishings,8/14/2024,Priyanshu,Madhya Pradesh,Indore,2024-08,Q3,2024,Under ₹200,-7.69,1,0,0,,Tier 2
+B-25750,20,-18,2,Clothing,Saree,8/14/2024,Priyanshu,Madhya Pradesh,Indore,2024-08,Q3,2024,Under ₹200,-90,1,0,0,,Tier 2
+B-25750,19,-1,1,Clothing,Shirt,8/14/2024,Priyanshu,Madhya Pradesh,Indore,2024-08,Q3,2024,Under ₹200,-5.26,1,0,0,,Tier 2
+B-25750,73,-31,1,Furniture,Bookcases,8/14/2024,Priyanshu,Madhya Pradesh,Indore,2024-08,Q3,2024,Under ₹200,-42.47,1,0,0,,Tier 2
+B-25751,10,-8,1,Clothing,Kurti,8/14/2024,Nishant,Maharashtra,Mumbai,2024-08,Q3,2024,Under ₹200,-80,1,0,0,,Tier 1
+B-25751,14,-3,2,Clothing,Leggings,8/14/2024,Nishant,Maharashtra,Mumbai,2024-08,Q3,2024,Under ₹200,-21.43,1,0,1,Wrong size,Tier 1
+B-25751,68,-56,2,Electronics,Phones,8/14/2024,Nishant,Maharashtra,Mumbai,2024-08,Q3,2024,Under ₹200,-82.35,1,0,0,,Tier 1
+B-25751,106,0,2,Electronics,Phones,8/14/2024,Nishant,Maharashtra,Mumbai,2024-08,Q3,2024,Under ₹200,0,0,0,1,Poor product description,Tier 1
+B-25751,43,-5,2,Clothing,Saree,8/14/2024,Nishant,Maharashtra,Mumbai,2024-08,Q3,2024,Under ₹200,-11.63,1,0,0,,Tier 1
+B-25751,43,21,3,Clothing,Shirt,8/14/2024,Nishant,Maharashtra,Mumbai,2024-08,Q3,2024,Under ₹200,48.84,0,0,0,,Tier 1
+B-25751,534,5,2,Electronics,Electronic Games,8/14/2024,Nishant,Maharashtra,Mumbai,2024-08,Q3,2024,₹500–1k,0.94,0,0,0,,Tier 1
+B-25751,32,7,3,Clothing,Hankerchief,8/14/2024,Nishant,Maharashtra,Mumbai,2024-08,Q3,2024,Under ₹200,21.88,0,0,0,,Tier 1
+B-25751,65,-4,6,Clothing,Hankerchief,8/14/2024,Nishant,Maharashtra,Mumbai,2024-08,Q3,2024,Under ₹200,-6.15,1,0,1,Late delivery,Tier 1
+B-25751,221,-15,2,Electronics,Electronic Games,8/14/2024,Nishant,Maharashtra,Mumbai,2024-08,Q3,2024,₹200–500,-6.79,1,0,1,Defective product,Tier 1
+B-25752,1361,197,9,Furniture,Bookcases,8/14/2024,Vaibhav,Madhya Pradesh,Indore,2024-08,Q3,2024,Above ₹1k,14.47,0,0,0,,Tier 2
+B-25752,761,266,9,Electronics,Electronic Games,8/14/2024,Vaibhav,Madhya Pradesh,Indore,2024-08,Q3,2024,₹500–1k,34.95,0,0,0,,Tier 2
+B-25752,76,27,5,Clothing,Stole,8/14/2024,Vaibhav,Madhya Pradesh,Indore,2024-08,Q3,2024,Under ₹200,35.53,0,0,1,Poor product description,Tier 2
+B-25752,91,15,6,Clothing,T-Shirt,8/14/2024,Vaibhav,Madhya Pradesh,Indore,2024-08,Q3,2024,Under ₹200,16.48,0,0,1,Wrong size,Tier 2
+B-25752,8,-2,2,Clothing,Hankerchief,8/14/2024,Vaibhav,Madhya Pradesh,Indore,2024-08,Q3,2024,Under ₹200,-25,1,0,0,,Tier 2
+B-25752,735,-235,6,Electronics,Printers,8/14/2024,Vaibhav,Madhya Pradesh,Indore,2024-08,Q3,2024,₹500–1k,-31.97,1,0,1,Poor product description,Tier 2
+B-25752,33,-27,1,Furniture,Chairs,8/14/2024,Vaibhav,Madhya Pradesh,Indore,2024-08,Q3,2024,Under ₹200,-81.82,1,0,0,,Tier 2
+B-25753,62,-56,5,Clothing,Kurti,8/17/2024,Shivam,Uttar Pradesh,Lucknow,2024-08,Q3,2024,Under ₹200,-90.32,1,0,0,,Tier 2
+B-25753,27,-20,2,Clothing,Hankerchief,8/17/2024,Shivam,Uttar Pradesh,Lucknow,2024-08,Q3,2024,Under ₹200,-74.07,1,0,1,Wrong size,Tier 2
+B-25753,65,-52,3,Electronics,Accessories,8/17/2024,Shivam,Uttar Pradesh,Lucknow,2024-08,Q3,2024,Under ₹200,-80,1,0,1,Poor product description,Tier 2
+B-25753,47,-114,5,Furniture,Furnishings,8/17/2024,Shivam,Uttar Pradesh,Lucknow,2024-08,Q3,2024,Under ₹200,-242.55,1,0,0,,Tier 2
+B-25753,341,-85,6,Clothing,Trousers,8/17/2024,Shivam,Uttar Pradesh,Lucknow,2024-08,Q3,2024,₹200–500,-24.93,1,0,0,,Tier 2
+B-25753,107,31,5,Clothing,T-Shirt,8/17/2024,Shivam,Uttar Pradesh,Lucknow,2024-08,Q3,2024,Under ₹200,28.97,0,0,0,,Tier 2
+B-25753,154,22,7,Clothing,T-Shirt,8/17/2024,Shivam,Uttar Pradesh,Lucknow,2024-08,Q3,2024,Under ₹200,14.29,0,0,0,,Tier 2
+B-25753,620,82,6,Electronics,Accessories,8/17/2024,Shivam,Uttar Pradesh,Lucknow,2024-08,Q3,2024,₹500–1k,13.23,0,0,0,,Tier 2
+B-25753,77,-43,8,Clothing,Stole,8/17/2024,Shivam,Uttar Pradesh,Lucknow,2024-08,Q3,2024,Under ₹200,-55.84,1,0,0,,Tier 2
+B-25754,72,-46,7,Clothing,Kurti,8/18/2024,Akshay,Bihar,Patna,2024-08,Q3,2024,Under ₹200,-63.89,1,0,0,,Tier 2
+B-25754,41,-14,5,Clothing,Leggings,8/18/2024,Akshay,Bihar,Patna,2024-08,Q3,2024,Under ₹200,-34.15,1,0,0,,Tier 2
+B-25754,30,-23,2,Clothing,Saree,8/18/2024,Akshay,Bihar,Patna,2024-08,Q3,2024,Under ₹200,-76.67,1,0,1,Changed mind,Tier 2
+B-25754,93,-65,4,Clothing,Stole,8/18/2024,Akshay,Bihar,Patna,2024-08,Q3,2024,Under ₹200,-69.89,1,0,0,,Tier 2
+B-25754,19,0,3,Clothing,Skirt,8/18/2024,Akshay,Bihar,Patna,2024-08,Q3,2024,Under ₹200,0,0,0,0,,Tier 2
+B-25754,9,-1,3,Clothing,Skirt,8/18/2024,Akshay,Bihar,Patna,2024-08,Q3,2024,Under ₹200,-11.11,1,0,0,,Tier 2
+B-25754,319,-312,5,Clothing,Saree,8/18/2024,Akshay,Bihar,Patna,2024-08,Q3,2024,₹200–500,-97.81,1,0,0,,Tier 2
+B-25754,262,-215,2,Electronics,Printers,8/18/2024,Akshay,Bihar,Patna,2024-08,Q3,2024,₹200–500,-82.06,1,0,1,Defective product,Tier 2
+B-25755,37,-53,3,Clothing,Saree,8/19/2024,Shourya,Kerala ,Thiruvananthapuram,2024-08,Q3,2024,Under ₹200,-143.24,1,0,0,,Tier 3
+B-25755,257,-3,2,Furniture,Bookcases,8/19/2024,Shourya,Kerala ,Thiruvananthapuram,2024-08,Q3,2024,₹200–500,-1.17,1,0,1,Changed mind,Tier 3
+B-25755,80,-19,5,Clothing,Stole,8/19/2024,Shourya,Kerala ,Thiruvananthapuram,2024-08,Q3,2024,Under ₹200,-23.75,1,0,0,,Tier 3
+B-25755,321,-315,5,Clothing,Saree,8/19/2024,Shourya,Kerala ,Thiruvananthapuram,2024-08,Q3,2024,₹200–500,-98.13,1,0,1,Changed mind,Tier 3
+B-25755,47,-3,2,Clothing,Stole,8/19/2024,Shourya,Kerala ,Thiruvananthapuram,2024-08,Q3,2024,Under ₹200,-6.38,1,0,1,Late delivery,Tier 3
+B-25755,593,213,4,Furniture,Bookcases,8/19/2024,Shourya,Kerala ,Thiruvananthapuram,2024-08,Q3,2024,₹500–1k,35.92,0,0,0,,Tier 3
+B-25755,134,-34,2,Furniture,Chairs,8/19/2024,Shourya,Kerala ,Thiruvananthapuram,2024-08,Q3,2024,Under ₹200,-25.37,1,0,0,,Tier 3
+B-25755,1709,564,3,Clothing,Trousers,8/19/2024,Shourya,Kerala ,Thiruvananthapuram,2024-08,Q3,2024,Above ₹1k,33,0,0,0,,Tier 3
+B-25755,27,4,2,Clothing,Saree,8/19/2024,Shourya,Kerala ,Thiruvananthapuram,2024-08,Q3,2024,Under ₹200,14.81,0,0,0,,Tier 3
+B-25756,465,-33,4,Electronics,Phones,8/20/2024,Mohan,Maharashtra,Mumbai,2024-08,Q3,2024,₹200–500,-7.1,1,0,0,,Tier 1
+B-25756,643,-45,2,Electronics,Printers,8/20/2024,Mohan,Maharashtra,Mumbai,2024-08,Q3,2024,₹500–1k,-7,1,0,0,,Tier 1
+B-25756,204,-276,3,Furniture,Bookcases,8/20/2024,Mohan,Maharashtra,Mumbai,2024-08,Q3,2024,₹200–500,-135.29,1,0,0,,Tier 1
+B-25756,729,-492,5,Furniture,Bookcases,8/20/2024,Mohan,Maharashtra,Mumbai,2024-08,Q3,2024,₹500–1k,-67.49,1,0,0,,Tier 1
+B-25756,29,-24,4,Clothing,Leggings,8/20/2024,Mohan,Maharashtra,Mumbai,2024-08,Q3,2024,Under ₹200,-82.76,1,0,1,Wrong size,Tier 1
+B-25757,17,-13,4,Clothing,Skirt,8/21/2024,Mohit,Madhya Pradesh,Indore,2024-08,Q3,2024,Under ₹200,-76.47,1,0,0,,Tier 2
+B-25757,34,-11,5,Clothing,T-Shirt,8/21/2024,Mohit,Madhya Pradesh,Indore,2024-08,Q3,2024,Under ₹200,-32.35,1,0,1,Wrong size,Tier 2
+B-25757,98,9,2,Furniture,Furnishings,8/21/2024,Mohit,Madhya Pradesh,Indore,2024-08,Q3,2024,Under ₹200,9.18,0,0,0,,Tier 2
+B-25757,3151,-35,7,Clothing,Trousers,8/21/2024,Mohit,Madhya Pradesh,Indore,2024-08,Q3,2024,Above ₹1k,-1.11,1,0,1,Wrong size,Tier 2
+B-25757,53,15,2,Clothing,Stole,8/21/2024,Mohit,Madhya Pradesh,Indore,2024-08,Q3,2024,Under ₹200,28.3,0,0,0,,Tier 2
+B-25757,165,30,3,Clothing,Stole,8/21/2024,Mohit,Madhya Pradesh,Indore,2024-08,Q3,2024,Under ₹200,18.18,0,0,0,,Tier 2
+B-25757,211,19,8,Clothing,Stole,8/21/2024,Mohit,Madhya Pradesh,Indore,2024-08,Q3,2024,₹200–500,9,0,0,0,,Tier 2
+B-25757,106,15,7,Clothing,Hankerchief,8/21/2024,Mohit,Madhya Pradesh,Indore,2024-08,Q3,2024,Under ₹200,14.15,0,0,1,Received wrong item,Tier 2
+B-25757,14,5,1,Clothing,Hankerchief,8/21/2024,Mohit,Madhya Pradesh,Indore,2024-08,Q3,2024,Under ₹200,35.71,0,0,0,,Tier 2
+B-25757,17,7,3,Clothing,Hankerchief,8/21/2024,Mohit,Madhya Pradesh,Indore,2024-08,Q3,2024,Under ₹200,41.18,0,0,0,,Tier 2
+B-25757,46,14,5,Clothing,Skirt,8/21/2024,Mohit,Madhya Pradesh,Indore,2024-08,Q3,2024,Under ₹200,30.43,0,0,0,,Tier 2
+B-25758,8,-2,1,Clothing,Stole,8/22/2024,Shubham,Himachal Pradesh,Simla,2024-08,Q3,2024,Under ₹200,-25,1,0,0,,Tier 3
+B-25759,20,-9,6,Clothing,Hankerchief,8/23/2024,Soumya,Sikkim,Gangtok,2024-08,Q3,2024,Under ₹200,-45,1,0,0,,Tier 3
+B-25760,322,-193,5,Electronics,Printers,8/24/2024,Pooja,Goa,Goa,2024-08,Q3,2024,₹200–500,-59.94,1,0,0,,Tier 3
+B-25761,2188,1050,5,Furniture,Bookcases,8/25/2024,Surabhi,Maharashtra,Mumbai,2024-08,Q3,2024,Above ₹1k,47.99,0,0,0,,Tier 1
+B-25761,328,-15,3,Electronics,Electronic Games,8/25/2024,Surabhi,Maharashtra,Mumbai,2024-08,Q3,2024,₹200–500,-4.57,1,0,0,,Tier 1
+B-25761,418,70,7,Electronics,Phones,8/25/2024,Surabhi,Maharashtra,Mumbai,2024-08,Q3,2024,₹200–500,16.75,0,0,0,,Tier 1
+B-25761,40,0,3,Clothing,Saree,8/25/2024,Surabhi,Maharashtra,Mumbai,2024-08,Q3,2024,Under ₹200,0,0,0,1,Late delivery,Tier 1
+B-25761,102,-90,1,Clothing,Saree,8/25/2024,Surabhi,Maharashtra,Mumbai,2024-08,Q3,2024,Under ₹200,-88.24,1,0,1,Defective product,Tier 1
+B-25761,263,-31,9,Electronics,Electronic Games,8/25/2024,Surabhi,Maharashtra,Mumbai,2024-08,Q3,2024,₹200–500,-11.79,1,0,0,,Tier 1
+B-25762,1316,-527,7,Electronics,Electronic Games,8/26/2024,Anudeep,Madhya Pradesh,Indore,2024-08,Q3,2024,Above ₹1k,-40.05,1,0,0,,Tier 2
+B-25762,27,4,3,Clothing,Skirt,8/26/2024,Anudeep,Madhya Pradesh,Indore,2024-08,Q3,2024,Under ₹200,14.81,0,0,0,,Tier 2
+B-25762,98,-5,2,Clothing,Saree,8/26/2024,Anudeep,Madhya Pradesh,Indore,2024-08,Q3,2024,Under ₹200,-5.1,1,0,0,,Tier 2
+B-25763,58,-52,3,Furniture,Chairs,8/27/2024,Noshiba,Gujarat,Ahmedabad,2024-08,Q3,2024,Under ₹200,-89.66,1,0,0,,Tier 1
+B-25764,119,43,5,Clothing,T-Shirt,8/28/2024,Sanjova,Maharashtra,Pune,2024-08,Q3,2024,Under ₹200,36.13,0,0,1,Changed mind,Tier 1
+B-25764,765,-153,2,Electronics,Phones,8/28/2024,Sanjova,Maharashtra,Pune,2024-08,Q3,2024,₹500–1k,-20,1,0,0,,Tier 1
+B-25764,26,0,2,Clothing,Kurti,8/28/2024,Sanjova,Maharashtra,Pune,2024-08,Q3,2024,Under ₹200,0,0,0,0,,Tier 1
+B-25764,24,-24,2,Clothing,Saree,8/28/2024,Sanjova,Maharashtra,Pune,2024-08,Q3,2024,Under ₹200,-100,1,0,0,,Tier 1
+B-25765,139,14,3,Clothing,Stole,8/29/2024,Meghana,Madhya Pradesh,Bhopal,2024-08,Q3,2024,Under ₹200,10.07,0,0,1,Defective product,Tier 2
+B-25766,220,-19,2,Clothing,Saree,8/30/2024,Surabhi,Rajasthan,Jaipur,2024-08,Q3,2024,₹200–500,-8.64,1,0,0,,Tier 2
+B-25767,299,-28,3,Electronics,Electronic Games,8/31/2024,Ashmeet,West Bengal,Kolkata,2024-08,Q3,2024,₹200–500,-9.36,1,0,0,,Tier 1
+B-25767,9,-9,2,Clothing,Kurti,8/31/2024,Ashmeet,West Bengal,Kolkata,2024-08,Q3,2024,Under ₹200,-100,1,0,0,,Tier 1
+B-25767,74,-59,2,Electronics,Accessories,8/31/2024,Ashmeet,West Bengal,Kolkata,2024-08,Q3,2024,Under ₹200,-79.73,1,0,0,,Tier 1
+B-25767,29,-3,3,Clothing,Saree,8/31/2024,Ashmeet,West Bengal,Kolkata,2024-08,Q3,2024,Under ₹200,-10.34,1,0,1,Poor product description,Tier 1
+B-25767,48,-22,2,Clothing,Saree,8/31/2024,Ashmeet,West Bengal,Kolkata,2024-08,Q3,2024,Under ₹200,-45.83,1,0,0,,Tier 1
+B-25768,1582,-443,6,Clothing,Trousers,9/1/2024,Shreyoshe,Karnataka,Bangalore,2024-09,Q3,2024,Above ₹1k,-28,1,0,0,,Tier 1
+B-25769,355,-4,2,Clothing,Saree,9/2/2024,Surbhi,Maharashtra,Mumbai,2024-09,Q3,2024,₹200–500,-1.13,1,0,1,Wrong size,Tier 1
+B-25770,375,180,3,Furniture,Bookcases,9/2/2024,Sakshi,Madhya Pradesh,Indore,2024-09,Q3,2024,₹200–500,48,0,0,0,,Tier 2
+B-25770,299,113,2,Furniture,Bookcases,9/2/2024,Sakshi,Madhya Pradesh,Indore,2024-09,Q3,2024,₹200–500,37.79,0,0,0,,Tier 2
+B-25770,287,-280,12,Furniture,Chairs,9/2/2024,Sakshi,Madhya Pradesh,Indore,2024-09,Q3,2024,₹200–500,-97.56,1,0,0,,Tier 2
+B-25770,110,35,1,Furniture,Furnishings,9/2/2024,Sakshi,Madhya Pradesh,Indore,2024-09,Q3,2024,Under ₹200,31.82,0,0,0,,Tier 2
+B-25771,148,59,3,Clothing,Hankerchief,9/2/2024,Vaibhavi,Uttar Pradesh,Lucknow,2024-09,Q3,2024,Under ₹200,39.86,0,0,0,,Tier 2
+B-25772,1183,106,4,Electronics,Printers,9/2/2024,Sanjana,Bihar,Patna,2024-09,Q3,2024,Above ₹1k,8.96,0,0,0,,Tier 2
+B-25773,248,-70,3,Furniture,Chairs,9/6/2024,Shreya,Kerala ,Thiruvananthapuram,2024-09,Q3,2024,₹200–500,-28.23,1,0,0,,Tier 3
+B-25773,85,-9,4,Clothing,Saree,9/6/2024,Shreya,Kerala ,Thiruvananthapuram,2024-09,Q3,2024,Under ₹200,-10.59,1,0,0,,Tier 3
+B-25773,24,-14,2,Clothing,Saree,9/6/2024,Shreya,Kerala ,Thiruvananthapuram,2024-09,Q3,2024,Under ₹200,-58.33,1,0,1,Changed mind,Tier 3
+B-25773,209,-21,2,Electronics,Electronic Games,9/6/2024,Shreya,Kerala ,Thiruvananthapuram,2024-09,Q3,2024,₹200–500,-10.05,1,0,1,Defective product,Tier 3
+B-25773,224,-143,3,Furniture,Chairs,9/6/2024,Shreya,Kerala ,Thiruvananthapuram,2024-09,Q3,2024,₹200–500,-63.84,1,0,0,,Tier 3
+B-25774,38,-6,2,Furniture,Furnishings,9/7/2024,Snehal,Punjab,Chandigarh,2024-09,Q3,2024,Under ₹200,-15.79,1,0,0,,Tier 2
+B-25775,50,-17,2,Clothing,Stole,9/8/2024,Duhita,Haryana,Chandigarh,2024-09,Q3,2024,Under ₹200,-34,1,0,0,,Tier 2
+B-25776,47,-20,2,Clothing,Kurti,9/9/2024,Mousam,Maharashtra,Mumbai,2024-09,Q3,2024,Under ₹200,-42.55,1,0,1,Changed mind,Tier 1
+B-25777,61,-25,4,Electronics,Accessories,9/10/2024,Aditi,Madhya Pradesh,Indore,2024-09,Q3,2024,Under ₹200,-40.98,1,0,0,,Tier 2
+B-25777,69,-67,4,Clothing,Kurti,9/10/2024,Aditi,Madhya Pradesh,Indore,2024-09,Q3,2024,Under ₹200,-97.1,1,0,0,,Tier 2
+B-25777,59,-46,7,Clothing,T-Shirt,9/10/2024,Aditi,Madhya Pradesh,Indore,2024-09,Q3,2024,Under ₹200,-77.97,1,0,0,,Tier 2
+B-25777,117,17,6,Clothing,Kurti,9/10/2024,Aditi,Madhya Pradesh,Indore,2024-09,Q3,2024,Under ₹200,14.53,0,0,0,,Tier 2
+B-25777,1076,-38,4,Electronics,Printers,9/10/2024,Aditi,Madhya Pradesh,Indore,2024-09,Q3,2024,Above ₹1k,-3.53,1,0,0,,Tier 2
+B-25778,1506,-266,6,Electronics,Printers,9/11/2024,Surabhi,Maharashtra,Mumbai,2024-09,Q3,2024,Above ₹1k,-17.66,1,0,0,,Tier 1
+B-25778,109,-6,6,Clothing,Saree,9/11/2024,Surabhi,Maharashtra,Mumbai,2024-09,Q3,2024,Under ₹200,-5.5,1,0,0,,Tier 1
+B-25778,933,166,5,Clothing,Saree,9/11/2024,Surabhi,Maharashtra,Mumbai,2024-09,Q3,2024,₹500–1k,17.79,0,0,0,,Tier 1
+B-25778,724,-447,4,Electronics,Electronic Games,9/11/2024,Surabhi,Maharashtra,Mumbai,2024-09,Q3,2024,₹500–1k,-61.74,1,0,1,Damaged in transit,Tier 1
+B-25779,1361,-980,3,Furniture,Tables,9/12/2024,Savi,Madhya Pradesh,Indore,2024-09,Q3,2024,Above ₹1k,-72.01,1,0,0,,Tier 2
+B-25780,137,-41,3,Electronics,Phones,9/13/2024,Teena,Andhra Pradesh,Hyderabad,2024-09,Q3,2024,Under ₹200,-29.93,1,0,0,,Tier 1
+B-25781,60,-49,8,Clothing,Hankerchief,9/14/2024,Rutuja,Gujarat,Ahmedabad,2024-09,Q3,2024,Under ₹200,-81.67,1,0,0,,Tier 1
+B-25781,30,-25,2,Clothing,T-Shirt,9/14/2024,Rutuja,Gujarat,Ahmedabad,2024-09,Q3,2024,Under ₹200,-83.33,1,0,0,,Tier 1
+B-25781,767,-353,5,Clothing,Trousers,9/14/2024,Rutuja,Gujarat,Ahmedabad,2024-09,Q3,2024,₹500–1k,-46.02,1,0,0,,Tier 1
+B-25781,45,-28,2,Clothing,Stole,9/14/2024,Rutuja,Gujarat,Ahmedabad,2024-09,Q3,2024,Under ₹200,-62.22,1,0,0,,Tier 1
+B-25781,25,-1,4,Clothing,Kurti,9/14/2024,Rutuja,Gujarat,Ahmedabad,2024-09,Q3,2024,Under ₹200,-4,1,0,0,,Tier 1
+B-25781,584,-444,7,Electronics,Printers,9/14/2024,Rutuja,Gujarat,Ahmedabad,2024-09,Q3,2024,₹500–1k,-76.03,1,0,0,,Tier 1
+B-25782,335,-22,7,Furniture,Chairs,9/15/2024,Aayushi,Maharashtra,Mumbai,2024-09,Q3,2024,₹200–500,-6.57,1,0,0,,Tier 1
+B-25783,25,-11,1,Clothing,Stole,9/15/2024,Shivangi,Madhya Pradesh,Indore,2024-09,Q3,2024,Under ₹200,-44,1,0,0,,Tier 2
+B-25783,30,-6,2,Clothing,Hankerchief,9/15/2024,Shivangi,Madhya Pradesh,Indore,2024-09,Q3,2024,Under ₹200,-20,1,0,1,Poor product description,Tier 2
+B-25783,33,-10,6,Clothing,Leggings,9/15/2024,Shivangi,Madhya Pradesh,Indore,2024-09,Q3,2024,Under ₹200,-30.3,1,0,0,,Tier 2
+B-25783,21,-17,3,Clothing,Shirt,9/15/2024,Shivangi,Madhya Pradesh,Indore,2024-09,Q3,2024,Under ₹200,-80.95,1,0,0,,Tier 2
+B-25783,26,2,2,Clothing,Hankerchief,9/15/2024,Shivangi,Madhya Pradesh,Indore,2024-09,Q3,2024,Under ₹200,7.69,0,0,1,Wrong size,Tier 2
+B-25784,15,4,1,Clothing,Hankerchief,9/15/2024,Rohit,Rajasthan,Jaipur,2024-09,Q3,2024,Under ₹200,26.67,0,0,0,,Tier 2
+B-25785,595,292,3,Clothing,Saree,9/15/2024,Ayush,West Bengal,Kolkata,2024-09,Q3,2024,₹500–1k,49.08,0,0,0,,Tier 1
+B-25785,45,0,2,Clothing,T-Shirt,9/15/2024,Ayush,West Bengal,Kolkata,2024-09,Q3,2024,Under ₹200,0,0,0,0,,Tier 1
+B-25785,192,-146,3,Clothing,Saree,9/15/2024,Ayush,West Bengal,Kolkata,2024-09,Q3,2024,Under ₹200,-76.04,1,0,1,Wrong size,Tier 1
+B-25785,26,-25,3,Clothing,Saree,9/15/2024,Ayush,West Bengal,Kolkata,2024-09,Q3,2024,Under ₹200,-96.15,1,0,0,,Tier 1
+B-25786,1854,433,5,Furniture,Bookcases,9/19/2024,Abhishek,Karnataka,Bangalore,2024-09,Q3,2024,Above ₹1k,23.35,0,0,0,,Tier 1
+B-25786,623,-192,3,Furniture,Tables,9/19/2024,Abhishek,Karnataka,Bangalore,2024-09,Q3,2024,₹500–1k,-30.82,1,0,0,,Tier 1
+B-25786,44,-34,3,Clothing,Stole,9/19/2024,Abhishek,Karnataka,Bangalore,2024-09,Q3,2024,Under ₹200,-77.27,1,0,0,,Tier 1
+B-25786,17,-11,3,Clothing,Skirt,9/19/2024,Abhishek,Karnataka,Bangalore,2024-09,Q3,2024,Under ₹200,-64.71,1,0,0,,Tier 1
+B-25787,556,-209,7,Clothing,Saree,9/20/2024,Asish,Jammu and Kashmir,Kashmir,2024-09,Q3,2024,₹500–1k,-37.59,1,0,0,,Tier 3
+B-25787,40,-12,3,Clothing,Shirt,9/20/2024,Asish,Jammu and Kashmir,Kashmir,2024-09,Q3,2024,Under ₹200,-30,1,0,0,,Tier 3
+B-25787,229,-41,8,Electronics,Accessories,9/20/2024,Asish,Jammu and Kashmir,Kashmir,2024-09,Q3,2024,₹200–500,-17.9,1,0,0,,Tier 3
+B-25787,140,-58,4,Furniture,Furnishings,9/20/2024,Asish,Jammu and Kashmir,Kashmir,2024-09,Q3,2024,Under ₹200,-41.43,1,0,0,,Tier 3
+B-25788,12,3,1,Clothing,Stole,9/21/2024,Dinesh,Tamil Nadu,Chennai,2024-09,Q3,2024,Under ₹200,25,0,0,1,Wrong size,Tier 1
+B-25789,30,0,1,Clothing,Kurti,9/22/2024,Akshay,Uttar Pradesh,Lucknow,2024-09,Q3,2024,Under ₹200,0,0,0,1,Wrong size,Tier 2
+B-25789,313,-13,5,Furniture,Bookcases,9/22/2024,Akshay,Uttar Pradesh,Lucknow,2024-09,Q3,2024,₹200–500,-4.15,1,0,0,,Tier 2
+B-25789,67,-86,9,Furniture,Furnishings,9/22/2024,Akshay,Uttar Pradesh,Lucknow,2024-09,Q3,2024,Under ₹200,-128.36,1,0,0,,Tier 2
+B-25790,42,-3,1,Electronics,Electronic Games,9/23/2024,Sajal,Bihar,Patna,2024-09,Q3,2024,Under ₹200,-7.14,1,0,0,,Tier 2
+B-25791,253,-63,2,Clothing,Saree,9/24/2024,Avish,Kerala ,Thiruvananthapuram,2024-09,Q3,2024,₹200–500,-24.9,1,0,1,Wrong size,Tier 3
+B-25791,565,66,7,Clothing,Saree,9/24/2024,Avish,Kerala ,Thiruvananthapuram,2024-09,Q3,2024,₹500–1k,11.68,0,0,1,Late delivery,Tier 3
+B-25791,175,77,3,Clothing,Saree,9/24/2024,Avish,Kerala ,Thiruvananthapuram,2024-09,Q3,2024,Under ₹200,44,0,0,1,Poor product description,Tier 3
+B-25792,74,-25,3,Clothing,Stole,9/24/2024,Abhishek,Maharashtra,Mumbai,2024-09,Q3,2024,Under ₹200,-33.78,1,0,0,,Tier 1
+B-25793,40,-33,5,Clothing,Hankerchief,9/24/2024,Siddharth,Madhya Pradesh,Indore,2024-09,Q3,2024,Under ₹200,-82.5,1,0,0,,Tier 2
+B-25793,63,-24,6,Clothing,Kurti,9/24/2024,Siddharth,Madhya Pradesh,Indore,2024-09,Q3,2024,Under ₹200,-38.1,1,0,0,,Tier 2
+B-25793,60,-12,4,Clothing,Hankerchief,9/24/2024,Siddharth,Madhya Pradesh,Indore,2024-09,Q3,2024,Under ₹200,-20,1,0,0,,Tier 2
+B-25793,257,-252,4,Clothing,Saree,9/24/2024,Siddharth,Madhya Pradesh,Indore,2024-09,Q3,2024,₹200–500,-98.05,1,0,0,,Tier 2
+B-25793,24,-1,4,Clothing,Skirt,9/24/2024,Siddharth,Madhya Pradesh,Indore,2024-09,Q3,2024,Under ₹200,-4.17,1,0,1,Wrong size,Tier 2
+B-25793,18,1,3,Clothing,Hankerchief,9/24/2024,Siddharth,Madhya Pradesh,Indore,2024-09,Q3,2024,Under ₹200,5.56,0,0,0,,Tier 2
+B-25793,1402,109,11,Clothing,Saree,9/24/2024,Siddharth,Madhya Pradesh,Indore,2024-09,Q3,2024,Above ₹1k,7.77,0,0,0,,Tier 2
+B-25794,176,37,6,Electronics,Accessories,9/24/2024,Aditya,Himachal Pradesh,Simla,2024-09,Q3,2024,Under ₹200,21.02,0,0,0,,Tier 3
+B-25795,276,-21,2,Electronics,Phones,9/24/2024,Sukant,Sikkim,Gangtok,2024-09,Q3,2024,₹200–500,-7.61,1,0,0,,Tier 3
+B-25796,37,-6,1,Clothing,Saree,9/24/2024,Sukrith,Maharashtra,Mumbai,2024-09,Q3,2024,Under ₹200,-16.22,1,0,0,,Tier 1
+B-25796,28,1,1,Electronics,Accessories,9/24/2024,Sukrith,Maharashtra,Mumbai,2024-09,Q3,2024,Under ₹200,3.57,0,0,0,,Tier 1
+B-25796,239,-162,5,Furniture,Chairs,9/24/2024,Sukrith,Maharashtra,Mumbai,2024-09,Q3,2024,₹200–500,-67.78,1,0,1,Poor product description,Tier 1
+B-25796,78,-64,7,Clothing,Stole,9/24/2024,Sukrith,Maharashtra,Mumbai,2024-09,Q3,2024,Under ₹200,-82.05,1,0,0,,Tier 1
+B-25796,632,-316,6,Clothing,Saree,9/24/2024,Sukrith,Maharashtra,Mumbai,2024-09,Q3,2024,₹500–1k,-50,1,0,0,,Tier 1
+B-25796,559,-19,2,Clothing,Trousers,9/24/2024,Sukrith,Maharashtra,Mumbai,2024-09,Q3,2024,₹500–1k,-3.4,1,0,1,Defective product,Tier 1
+B-25796,148,0,3,Clothing,Saree,9/24/2024,Sukrith,Maharashtra,Mumbai,2024-09,Q3,2024,Under ₹200,0,0,0,0,,Tier 1
+B-25797,976,293,4,Electronics,Accessories,9/30/2024,Sauptik,Madhya Pradesh,Indore,2024-09,Q3,2024,₹500–1k,30.02,0,0,0,,Tier 2
+B-25797,148,-101,2,Furniture,Bookcases,9/30/2024,Sauptik,Madhya Pradesh,Indore,2024-09,Q3,2024,Under ₹200,-68.24,1,0,0,,Tier 2
+B-25797,413,-314,9,Furniture,Chairs,9/30/2024,Sauptik,Madhya Pradesh,Indore,2024-09,Q3,2024,₹200–500,-76.03,1,0,0,,Tier 2
+B-25797,89,-4,5,Clothing,Saree,9/30/2024,Sauptik,Madhya Pradesh,Indore,2024-09,Q3,2024,Under ₹200,-4.49,1,0,0,,Tier 2
+B-25797,1630,-802,5,Furniture,Tables,9/30/2024,Sauptik,Madhya Pradesh,Indore,2024-09,Q3,2024,Above ₹1k,-49.2,1,0,0,,Tier 2
+B-25797,31,1,2,Clothing,Hankerchief,9/30/2024,Sauptik,Madhya Pradesh,Indore,2024-09,Q3,2024,Under ₹200,3.23,0,0,1,Poor product description,Tier 2
+B-25798,379,63,2,Clothing,Saree,10/1/2024,Shishu,Andhra Pradesh,Hyderabad,2024-10,Q4,2024,₹200–500,16.62,0,1,1,Defective product,Tier 1
+B-25798,448,148,2,Electronics,Printers,10/1/2024,Shishu,Andhra Pradesh,Hyderabad,2024-10,Q4,2024,₹200–500,33.04,0,1,1,Late delivery,Tier 1
+B-25798,2830,-1981,13,Furniture,Bookcases,10/1/2024,Shishu,Andhra Pradesh,Hyderabad,2024-10,Q4,2024,Above ₹1k,-70,1,1,1,Poor product description,Tier 1
+B-25798,47,-3,2,Clothing,Stole,10/1/2024,Shishu,Andhra Pradesh,Hyderabad,2024-10,Q4,2024,Under ₹200,-6.38,1,1,1,Received wrong item,Tier 1
+B-25798,38,-13,3,Clothing,Stole,10/1/2024,Shishu,Andhra Pradesh,Hyderabad,2024-10,Q4,2024,Under ₹200,-34.21,1,1,0,,Tier 1
+B-25798,61,-50,4,Clothing,Hankerchief,10/1/2024,Shishu,Andhra Pradesh,Hyderabad,2024-10,Q4,2024,Under ₹200,-81.97,1,1,1,Changed mind,Tier 1
+B-25799,205,-119,3,Clothing,Saree,10/1/2024,Divyansh,Gujarat,Ahmedabad,2024-10,Q4,2024,₹200–500,-58.05,1,1,1,Wrong size,Tier 1
+B-25799,47,-27,4,Clothing,Saree,10/1/2024,Divyansh,Gujarat,Ahmedabad,2024-10,Q4,2024,Under ₹200,-57.45,1,1,0,,Tier 1
+B-25799,45,-15,2,Furniture,Chairs,10/1/2024,Divyansh,Gujarat,Ahmedabad,2024-10,Q4,2024,Under ₹200,-33.33,1,1,0,,Tier 1
+B-25799,70,-64,5,Clothing,Stole,10/1/2024,Divyansh,Gujarat,Ahmedabad,2024-10,Q4,2024,Under ₹200,-91.43,1,1,0,,Tier 1
+B-25800,122,-66,9,Electronics,Accessories,10/1/2024,Ishit,Maharashtra,Pune,2024-10,Q4,2024,Under ₹200,-54.1,1,1,1,Late delivery,Tier 1
+B-25800,21,-6,3,Clothing,Leggings,10/1/2024,Ishit,Maharashtra,Pune,2024-10,Q4,2024,Under ₹200,-28.57,1,1,1,Wrong size,Tier 1
+B-25800,45,12,7,Clothing,Hankerchief,10/1/2024,Ishit,Maharashtra,Pune,2024-10,Q4,2024,Under ₹200,26.67,0,1,1,Changed mind,Tier 1
+B-25801,64,6,4,Clothing,Saree,10/1/2024,Aryan,Madhya Pradesh,Bhopal,2024-10,Q4,2024,Under ₹200,9.38,0,1,1,Wrong size,Tier 2
+B-25801,49,-31,2,Clothing,Stole,10/1/2024,Aryan,Madhya Pradesh,Bhopal,2024-10,Q4,2024,Under ₹200,-63.27,1,1,1,Damaged in transit,Tier 2
+B-25801,21,-10,4,Clothing,Leggings,10/1/2024,Aryan,Madhya Pradesh,Bhopal,2024-10,Q4,2024,Under ₹200,-47.62,1,1,1,Changed mind,Tier 2
+B-25801,15,-2,1,Clothing,T-Shirt,10/1/2024,Aryan,Madhya Pradesh,Bhopal,2024-10,Q4,2024,Under ₹200,-13.33,1,1,1,Changed mind,Tier 2
+B-25802,27,-7,5,Clothing,Saree,10/5/2024,Yash,Maharashtra,Mumbai,2024-10,Q4,2024,Under ₹200,-25.93,1,1,1,Changed mind,Tier 1
+B-25802,633,-633,11,Electronics,Accessories,10/5/2024,Yash,Maharashtra,Mumbai,2024-10,Q4,2024,₹500–1k,-100,1,1,0,,Tier 1
+B-25802,13,-9,2,Clothing,Skirt,10/5/2024,Yash,Maharashtra,Mumbai,2024-10,Q4,2024,Under ₹200,-69.23,1,1,1,Wrong size,Tier 1
+B-25802,23,-3,1,Clothing,Shirt,10/5/2024,Yash,Maharashtra,Mumbai,2024-10,Q4,2024,Under ₹200,-13.04,1,1,1,Wrong size,Tier 1
+B-25802,95,5,2,Clothing,Stole,10/5/2024,Yash,Maharashtra,Mumbai,2024-10,Q4,2024,Under ₹200,5.26,0,1,0,,Tier 1
+B-25803,106,12,3,Clothing,Trousers,10/5/2024,Shivanshu,Madhya Pradesh,Indore,2024-10,Q4,2024,Under ₹200,11.32,0,1,0,,Tier 2
+B-25803,269,91,1,Electronics,Electronic Games,10/5/2024,Shivanshu,Madhya Pradesh,Indore,2024-10,Q4,2024,₹200–500,33.83,0,1,1,Poor product description,Tier 2
+B-25803,536,91,1,Clothing,Trousers,10/5/2024,Shivanshu,Madhya Pradesh,Indore,2024-10,Q4,2024,₹500–1k,16.98,0,1,0,,Tier 2
+B-25803,137,5,5,Clothing,Shirt,10/5/2024,Shivanshu,Madhya Pradesh,Indore,2024-10,Q4,2024,Under ₹200,3.65,0,1,0,,Tier 2
+B-25803,757,371,2,Electronics,Printers,10/5/2024,Shivanshu,Madhya Pradesh,Indore,2024-10,Q4,2024,₹500–1k,49.01,0,1,1,Defective product,Tier 2
+B-25803,511,194,3,Furniture,Chairs,10/5/2024,Shivanshu,Madhya Pradesh,Indore,2024-10,Q4,2024,₹500–1k,37.96,0,1,0,,Tier 2
+B-25803,185,48,4,Clothing,Stole,10/5/2024,Shivanshu,Madhya Pradesh,Indore,2024-10,Q4,2024,Under ₹200,25.95,0,1,0,,Tier 2
+B-25803,765,8,6,Clothing,Saree,10/5/2024,Shivanshu,Madhya Pradesh,Indore,2024-10,Q4,2024,₹500–1k,1.05,0,1,1,Poor product description,Tier 2
+B-25804,156,36,5,Clothing,T-Shirt,10/5/2024,Sudheer,Karnataka,Bangalore,2024-10,Q4,2024,Under ₹200,23.08,0,1,1,Wrong size,Tier 1
+B-25804,321,26,3,Electronics,Printers,10/5/2024,Sudheer,Karnataka,Bangalore,2024-10,Q4,2024,₹200–500,8.1,0,1,0,,Tier 1
+B-25805,112,15,2,Furniture,Chairs,10/5/2024,Ankit,Maharashtra,Mumbai,2024-10,Q4,2024,Under ₹200,13.39,0,1,0,,Tier 1
+B-25806,632,-114,4,Furniture,Tables,10/6/2024,Dhanraj,Madhya Pradesh,Indore,2024-10,Q4,2024,₹500–1k,-18.04,1,1,0,,Tier 2
+B-25807,16,6,1,Clothing,Stole,10/7/2024,Vipul,Uttar Pradesh,Lucknow,2024-10,Q4,2024,Under ₹200,37.5,0,1,1,Received wrong item,Tier 2
+B-25808,63,17,6,Clothing,Leggings,10/8/2024,Apsingekar,Bihar,Patna,2024-10,Q4,2024,Under ₹200,26.98,0,1,0,,Tier 2
+B-25808,146,-63,3,Electronics,Electronic Games,10/8/2024,Apsingekar,Bihar,Patna,2024-10,Q4,2024,Under ₹200,-43.15,1,1,0,,Tier 2
+B-25808,59,21,2,Clothing,Stole,10/8/2024,Apsingekar,Bihar,Patna,2024-10,Q4,2024,Under ₹200,35.59,0,1,0,,Tier 2
+B-25808,210,50,4,Clothing,Hankerchief,10/8/2024,Apsingekar,Bihar,Patna,2024-10,Q4,2024,₹200–500,23.81,0,1,0,,Tier 2
+B-25809,154,54,3,Clothing,Hankerchief,10/9/2024,Suman,Kerala ,Thiruvananthapuram,2024-10,Q4,2024,Under ₹200,35.06,0,1,0,,Tier 3
+B-25809,53,24,1,Clothing,Hankerchief,10/9/2024,Suman,Kerala ,Thiruvananthapuram,2024-10,Q4,2024,Under ₹200,45.28,0,1,0,,Tier 3
+B-25810,26,10,4,Clothing,Hankerchief,10/10/2024,Nripraj,Punjab,Chandigarh,2024-10,Q4,2024,Under ₹200,38.46,0,1,1,Poor product description,Tier 2
+B-25810,1120,199,6,Clothing,Saree,10/10/2024,Nripraj,Punjab,Chandigarh,2024-10,Q4,2024,Above ₹1k,17.77,0,1,1,Changed mind,Tier 2
+B-25810,45,6,3,Clothing,Shirt,10/10/2024,Nripraj,Punjab,Chandigarh,2024-10,Q4,2024,Under ₹200,13.33,0,1,0,,Tier 2
+B-25810,307,74,3,Electronics,Accessories,10/10/2024,Nripraj,Punjab,Chandigarh,2024-10,Q4,2024,₹200–500,24.1,0,1,0,,Tier 2
+B-25810,92,42,2,Clothing,Stole,10/10/2024,Nripraj,Punjab,Chandigarh,2024-10,Q4,2024,Under ₹200,45.65,0,1,0,,Tier 2
+B-25810,29,8,5,Clothing,Hankerchief,10/10/2024,Nripraj,Punjab,Chandigarh,2024-10,Q4,2024,Under ₹200,27.59,0,1,0,,Tier 2
+B-25811,126,52,4,Clothing,Hankerchief,10/10/2024,Utsav,Maharashtra,Mumbai,2024-10,Q4,2024,Under ₹200,41.27,0,1,1,Wrong size,Tier 1
+B-25812,259,47,5,Clothing,Hankerchief,10/10/2024,Kshitij,Madhya Pradesh,Indore,2024-10,Q4,2024,₹200–500,18.15,0,1,0,,Tier 2
+B-25813,911,202,7,Furniture,Chairs,10/10/2024,Hrisheekesh,Maharashtra,Mumbai,2024-10,Q4,2024,₹500–1k,22.17,0,1,0,,Tier 1
+B-25814,118,35,7,Clothing,T-Shirt,10/10/2024,Swapnil,Madhya Pradesh,Indore,2024-10,Q4,2024,Under ₹200,29.66,0,1,1,Changed mind,Tier 2
+B-25814,462,169,4,Clothing,Saree,10/10/2024,Swapnil,Madhya Pradesh,Indore,2024-10,Q4,2024,₹200–500,36.58,0,1,1,Late delivery,Tier 2
+B-25815,35,14,2,Clothing,Stole,10/10/2024,Harsh,Nagaland,Kohima,2024-10,Q4,2024,Under ₹200,40,0,1,0,,Tier 3
+B-25816,391,113,8,Clothing,Stole,10/12/2024,Mane,Andhra Pradesh,Hyderabad,2024-10,Q4,2024,₹200–500,28.9,0,1,1,Defective product,Tier 1
+B-25817,743,89,5,Electronics,Printers,10/13/2024,Praneet,Maharashtra,Mumbai,2024-10,Q4,2024,₹500–1k,11.98,0,1,0,,Tier 1
+B-25818,75,28,9,Clothing,Hankerchief,10/14/2024,Sandeep,Madhya Pradesh,Indore,2024-10,Q4,2024,Under ₹200,37.33,0,1,1,Poor product description,Tier 2
+B-25818,36,0,4,Clothing,Kurti,10/14/2024,Sandeep,Madhya Pradesh,Indore,2024-10,Q4,2024,Under ₹200,0,0,1,0,,Tier 2
+B-25818,32,11,2,Clothing,Leggings,10/14/2024,Sandeep,Madhya Pradesh,Indore,2024-10,Q4,2024,Under ₹200,34.38,0,1,1,Changed mind,Tier 2
+B-25818,94,20,2,Furniture,Furnishings,10/14/2024,Sandeep,Madhya Pradesh,Indore,2024-10,Q4,2024,Under ₹200,21.28,0,1,0,,Tier 2
+B-25818,28,14,4,Clothing,Hankerchief,10/14/2024,Sandeep,Madhya Pradesh,Indore,2024-10,Q4,2024,Under ₹200,50,0,1,0,,Tier 2
+B-25819,417,49,3,Electronics,Electronic Games,10/15/2024,Ankur,Madhya Pradesh,Bhopal,2024-10,Q4,2024,₹200–500,11.75,0,1,0,,Tier 2
+B-25820,119,1,1,Furniture,Chairs,10/16/2024,Dheeraj,Rajasthan,Jaipur,2024-10,Q4,2024,Under ₹200,0.84,0,1,0,,Tier 2
+B-25821,60,21,4,Clothing,Stole,10/16/2024,Ajay,West Bengal,Kolkata,2024-10,Q4,2024,Under ₹200,35,0,1,0,,Tier 1
+B-25821,17,0,1,Clothing,Hankerchief,10/16/2024,Ajay,West Bengal,Kolkata,2024-10,Q4,2024,Under ₹200,0,0,1,1,Wrong size,Tier 1
+B-25821,125,0,3,Electronics,Accessories,10/16/2024,Ajay,West Bengal,Kolkata,2024-10,Q4,2024,Under ₹200,0,0,1,0,,Tier 1
+B-25822,34,13,2,Clothing,Saree,10/18/2024,Tejas,Karnataka,Bangalore,2024-10,Q4,2024,Under ₹200,38.24,0,1,0,,Tier 1
+B-25823,2103,322,8,Electronics,Electronic Games,10/18/2024,Rohan,Maharashtra,Mumbai,2024-10,Q4,2024,Above ₹1k,15.31,0,1,0,,Tier 1
+B-25823,104,2,2,Furniture,Furnishings,10/18/2024,Rohan,Maharashtra,Mumbai,2024-10,Q4,2024,Under ₹200,1.92,0,1,0,,Tier 1
+B-25823,59,6,1,Electronics,Accessories,10/18/2024,Rohan,Maharashtra,Mumbai,2024-10,Q4,2024,Under ₹200,10.17,0,1,1,Poor product description,Tier 1
+B-25823,103,50,2,Furniture,Furnishings,10/18/2024,Rohan,Maharashtra,Mumbai,2024-10,Q4,2024,Under ₹200,48.54,0,1,0,,Tier 1
+B-25824,101,38,2,Furniture,Furnishings,10/20/2024,Shyam,Madhya Pradesh,Indore,2024-10,Q4,2024,Under ₹200,37.62,0,1,0,,Tier 2
+B-25825,911,355,5,Electronics,Phones,10/21/2024,Kartik,Madhya Pradesh,Indore,2024-10,Q4,2024,₹500–1k,38.97,0,1,0,,Tier 2
+B-25825,115,25,6,Clothing,Stole,10/21/2024,Kartik,Madhya Pradesh,Indore,2024-10,Q4,2024,Under ₹200,21.74,0,1,0,,Tier 2
+B-25825,140,6,5,Clothing,Saree,10/21/2024,Kartik,Madhya Pradesh,Indore,2024-10,Q4,2024,Under ₹200,4.29,0,1,0,,Tier 2
+B-25826,637,261,2,Electronics,Printers,10/22/2024,Tanushree,Maharashtra,Mumbai,2024-10,Q4,2024,₹500–1k,40.97,0,1,0,,Tier 1
+B-25827,156,21,3,Furniture,Chairs,10/23/2024,Sheetal,Madhya Pradesh,Indore,2024-10,Q4,2024,Under ₹200,13.46,0,1,0,,Tier 2
+B-25828,537,107,3,Clothing,Saree,10/24/2024,Nikita,Punjab,Chandigarh,2024-10,Q4,2024,₹500–1k,19.93,0,1,1,Wrong size,Tier 2
+B-25828,15,2,1,Clothing,Leggings,10/24/2024,Nikita,Punjab,Chandigarh,2024-10,Q4,2024,Under ₹200,13.33,0,1,1,Wrong size,Tier 2
+B-25828,128,-3,3,Clothing,Saree,10/24/2024,Nikita,Punjab,Chandigarh,2024-10,Q4,2024,Under ₹200,-2.34,1,1,1,Wrong size,Tier 2
+B-25828,222,35,5,Clothing,Saree,10/24/2024,Nikita,Punjab,Chandigarh,2024-10,Q4,2024,₹200–500,15.77,0,1,1,Wrong size,Tier 2
+B-25829,345,38,7,Clothing,Hankerchief,10/25/2024,Apoorva,Haryana,Chandigarh,2024-10,Q4,2024,₹200–500,11.01,0,1,1,Wrong size,Tier 2
+B-25830,41,11,6,Clothing,Hankerchief,10/26/2024,Aastha,Himachal Pradesh,Simla,2024-10,Q4,2024,Under ₹200,26.83,0,1,1,Wrong size,Tier 3
+B-25830,54,1,2,Clothing,Saree,10/26/2024,Aastha,Himachal Pradesh,Simla,2024-10,Q4,2024,Under ₹200,1.85,0,1,1,Late delivery,Tier 3
+B-25830,71,0,8,Clothing,Skirt,10/26/2024,Aastha,Himachal Pradesh,Simla,2024-10,Q4,2024,Under ₹200,0,0,1,1,Defective product,Tier 3
+B-25830,93,15,2,Electronics,Accessories,10/26/2024,Aastha,Himachal Pradesh,Simla,2024-10,Q4,2024,Under ₹200,16.13,0,1,0,,Tier 3
+B-25830,1063,64,7,Electronics,Phones,10/26/2024,Aastha,Himachal Pradesh,Simla,2024-10,Q4,2024,Above ₹1k,6.02,0,1,1,Late delivery,Tier 3
+B-25830,1954,782,3,Electronics,Phones,10/26/2024,Aastha,Himachal Pradesh,Simla,2024-10,Q4,2024,Above ₹1k,40.02,0,1,0,,Tier 3
+B-25831,693,254,6,Clothing,Saree,10/27/2024,Mahima,Sikkim,Gangtok,2024-10,Q4,2024,₹500–1k,36.65,0,1,0,,Tier 3
+B-25832,504,116,3,Furniture,Bookcases,10/28/2024,Harshita,Maharashtra,Mumbai,2024-10,Q4,2024,₹500–1k,23.02,0,1,0,,Tier 1
+B-25833,64,27,5,Clothing,Hankerchief,10/29/2024,Krishna,Madhya Pradesh,Indore,2024-10,Q4,2024,Under ₹200,42.19,0,1,1,Defective product,Tier 2
+B-25833,36,4,9,Clothing,Hankerchief,10/29/2024,Krishna,Madhya Pradesh,Indore,2024-10,Q4,2024,Under ₹200,11.11,0,1,0,,Tier 2
+B-25833,45,16,3,Clothing,Stole,10/29/2024,Krishna,Madhya Pradesh,Indore,2024-10,Q4,2024,Under ₹200,35.56,0,1,0,,Tier 2
+B-25834,16,5,1,Clothing,Stole,10/29/2024,Ananya,Andhra Pradesh,Hyderabad,2024-10,Q4,2024,Under ₹200,31.25,0,1,0,,Tier 1
+B-25835,52,11,5,Clothing,Leggings,10/29/2024,Moumita,Gujarat,Ahmedabad,2024-10,Q4,2024,Under ₹200,21.15,0,1,0,,Tier 1
+B-25835,27,2,2,Clothing,Leggings,10/29/2024,Moumita,Gujarat,Ahmedabad,2024-10,Q4,2024,Under ₹200,7.41,0,1,1,Wrong size,Tier 1
+B-25835,155,26,3,Clothing,Stole,10/29/2024,Moumita,Gujarat,Ahmedabad,2024-10,Q4,2024,Under ₹200,16.77,0,1,1,Defective product,Tier 1
+B-25836,1298,65,9,Electronics,Printers,10/29/2024,Arti,Maharashtra,Pune,2024-10,Q4,2024,Above ₹1k,5.01,0,1,0,,Tier 1
+B-25837,263,50,5,Clothing,Stole,10/29/2024,Palak,Maharashtra,Mumbai,2024-10,Q4,2024,₹200–500,19.01,0,1,0,,Tier 1
+B-25838,70,26,5,Clothing,Hankerchief,10/29/2024,Sanjana,Madhya Pradesh,Indore,2024-10,Q4,2024,Under ₹200,37.14,0,1,0,,Tier 2
+B-25838,81,19,7,Clothing,Hankerchief,10/29/2024,Sanjana,Madhya Pradesh,Indore,2024-10,Q4,2024,Under ₹200,23.46,0,1,0,,Tier 2
+B-25838,955,305,3,Electronics,Printers,10/29/2024,Sanjana,Madhya Pradesh,Indore,2024-10,Q4,2024,₹500–1k,31.94,0,1,0,,Tier 2
+B-25838,161,40,3,Clothing,Stole,10/29/2024,Sanjana,Madhya Pradesh,Indore,2024-10,Q4,2024,Under ₹200,24.84,0,1,0,,Tier 2
+B-25839,1250,486,7,Clothing,Saree,10/30/2024,Pranjali,West Bengal,Kolkata,2024-10,Q4,2024,Above ₹1k,38.88,0,1,1,Defective product,Tier 1
+B-25840,246,61,2,Furniture,Bookcases,10/31/2024,Sneha,Karnataka,Bangalore,2024-10,Q4,2024,₹200–500,24.8,0,1,0,,Tier 1
+B-25840,298,74,2,Furniture,Bookcases,10/31/2024,Sneha,Karnataka,Bangalore,2024-10,Q4,2024,₹200–500,24.83,0,1,0,,Tier 1
+B-25840,262,64,6,Clothing,Saree,10/31/2024,Sneha,Karnataka,Bangalore,2024-10,Q4,2024,₹200–500,24.43,0,1,0,,Tier 1
+B-25841,22,11,2,Clothing,Skirt,11/1/2024,Ashvini,Maharashtra,Mumbai,2024-11,Q4,2024,Under ₹200,50,0,1,1,Wrong size,Tier 1
+B-25842,1543,370,8,Electronics,Printers,11/2/2024,Sheetal,Madhya Pradesh,Indore,2024-11,Q4,2024,Above ₹1k,23.98,0,1,1,Changed mind,Tier 2
+B-25843,50,7,6,Clothing,Skirt,11/3/2024,Mrunal,Maharashtra,Mumbai,2024-11,Q4,2024,Under ₹200,14,0,1,0,,Tier 1
+B-25843,214,30,3,Electronics,Accessories,11/3/2024,Mrunal,Maharashtra,Mumbai,2024-11,Q4,2024,₹200–500,14.02,0,1,0,,Tier 1
+B-25843,255,74,5,Clothing,Hankerchief,11/3/2024,Mrunal,Maharashtra,Mumbai,2024-11,Q4,2024,₹200–500,29.02,0,1,0,,Tier 1
+B-25843,18,6,3,Clothing,Hankerchief,11/3/2024,Mrunal,Maharashtra,Mumbai,2024-11,Q4,2024,Under ₹200,33.33,0,1,1,Wrong size,Tier 1
+B-25843,45,0,2,Clothing,Stole,11/3/2024,Mrunal,Maharashtra,Mumbai,2024-11,Q4,2024,Under ₹200,0,0,1,0,,Tier 1
+B-25844,86,8,2,Clothing,Saree,11/3/2024,Swati,Madhya Pradesh,Indore,2024-11,Q4,2024,Under ₹200,9.3,0,1,0,,Tier 2
+B-25845,274,-7,4,Electronics,Phones,11/3/2024,Snel,Kerala ,Thiruvananthapuram,2024-11,Q4,2024,₹200–500,-2.55,1,1,1,Changed mind,Tier 3
+B-25845,82,33,4,Clothing,Kurti,11/3/2024,Snel,Kerala ,Thiruvananthapuram,2024-11,Q4,2024,Under ₹200,40.24,0,1,0,,Tier 3
+B-25845,757,371,2,Electronics,Printers,11/3/2024,Snel,Kerala ,Thiruvananthapuram,2024-11,Q4,2024,₹500–1k,49.01,0,1,1,Changed mind,Tier 3
+B-25845,132,54,5,Clothing,Stole,11/3/2024,Snel,Kerala ,Thiruvananthapuram,2024-11,Q4,2024,Under ₹200,40.91,0,1,1,Wrong size,Tier 3
+B-25846,94,7,7,Clothing,Leggings,11/3/2024,Soodesh,Punjab,Chandigarh,2024-11,Q4,2024,Under ₹200,7.45,0,1,0,,Tier 2
+B-25847,643,225,2,Electronics,Printers,11/3/2024,Aniket,Haryana,Chandigarh,2024-11,Q4,2024,₹500–1k,34.99,0,1,0,,Tier 2
+B-25847,264,71,10,Furniture,Furnishings,11/3/2024,Aniket,Haryana,Chandigarh,2024-11,Q4,2024,₹200–500,26.89,0,1,0,,Tier 2
+B-25848,147,21,3,Furniture,Furnishings,11/3/2024,Rohan,Himachal Pradesh,Simla,2024-11,Q4,2024,Under ₹200,14.29,0,1,0,,Tier 3
+B-25848,16,8,2,Clothing,Hankerchief,11/3/2024,Rohan,Himachal Pradesh,Simla,2024-11,Q4,2024,Under ₹200,50,0,1,0,,Tier 3
+B-25848,648,50,6,Electronics,Electronic Games,11/3/2024,Rohan,Himachal Pradesh,Simla,2024-11,Q4,2024,₹500–1k,7.72,0,1,0,,Tier 3
+B-25849,336,123,3,Electronics,Phones,11/4/2024,K,Sikkim,Gangtok,2024-11,Q4,2024,₹200–500,36.61,0,1,0,,Tier 3
+B-25850,45,1,3,Clothing,T-Shirt,11/5/2024,Abhishek,Goa,Goa,2024-11,Q4,2024,Under ₹200,2.22,0,1,0,,Tier 3
+B-25850,93,-1,2,Clothing,Hankerchief,11/5/2024,Abhishek,Goa,Goa,2024-11,Q4,2024,Under ₹200,-1.08,1,1,0,,Tier 3
+B-25850,52,18,5,Clothing,Leggings,11/5/2024,Abhishek,Goa,Goa,2024-11,Q4,2024,Under ₹200,34.62,0,1,0,,Tier 3
+B-25850,148,24,3,Clothing,Stole,11/5/2024,Abhishek,Goa,Goa,2024-11,Q4,2024,Under ₹200,16.22,0,1,0,,Tier 3
+B-25850,24,1,4,Clothing,Hankerchief,11/5/2024,Abhishek,Goa,Goa,2024-11,Q4,2024,Under ₹200,4.17,0,1,0,,Tier 3
+B-25850,513,215,2,Electronics,Accessories,11/5/2024,Abhishek,Goa,Goa,2024-11,Q4,2024,₹500–1k,41.91,0,1,0,,Tier 3
+B-25850,117,36,2,Clothing,Trousers,11/5/2024,Abhishek,Goa,Goa,2024-11,Q4,2024,Under ₹200,30.77,0,1,1,Wrong size,Tier 3
+B-25850,916,192,11,Electronics,Phones,11/5/2024,Abhishek,Goa,Goa,2024-11,Q4,2024,₹500–1k,20.96,0,1,0,,Tier 3
+B-25850,485,199,4,Clothing,Saree,11/5/2024,Abhishek,Goa,Goa,2024-11,Q4,2024,₹200–500,41.03,0,1,0,,Tier 3
+B-25851,10,2,2,Clothing,Hankerchief,11/6/2024,Kushal,Nagaland,Kohima,2024-11,Q4,2024,Under ₹200,20,0,1,1,Changed mind,Tier 3
+B-25851,300,42,2,Electronics,Printers,11/6/2024,Kushal,Nagaland,Kohima,2024-11,Q4,2024,₹200–500,14,0,1,1,Poor product description,Tier 3
+B-25851,57,27,2,Clothing,T-Shirt,11/6/2024,Kushal,Nagaland,Kohima,2024-11,Q4,2024,Under ₹200,47.37,0,1,0,,Tier 3
+B-25851,103,46,2,Clothing,Saree,11/6/2024,Kushal,Nagaland,Kohima,2024-11,Q4,2024,Under ₹200,44.66,0,1,0,,Tier 3
+B-25851,336,71,3,Furniture,Bookcases,11/6/2024,Kushal,Nagaland,Kohima,2024-11,Q4,2024,₹200–500,21.13,0,1,0,,Tier 3
+B-25851,53,24,6,Clothing,Hankerchief,11/6/2024,Kushal,Nagaland,Kohima,2024-11,Q4,2024,Under ₹200,45.28,0,1,1,Wrong size,Tier 3
+B-25851,90,29,5,Clothing,T-Shirt,11/6/2024,Kushal,Nagaland,Kohima,2024-11,Q4,2024,Under ₹200,32.22,0,1,0,,Tier 3
+B-25851,62,1,3,Clothing,Saree,11/6/2024,Kushal,Nagaland,Kohima,2024-11,Q4,2024,Under ₹200,1.61,0,1,1,Received wrong item,Tier 3
+B-25851,135,54,5,Clothing,Kurti,11/6/2024,Kushal,Nagaland,Kohima,2024-11,Q4,2024,Under ₹200,40,0,1,1,Wrong size,Tier 3
+B-25851,237,47,9,Clothing,T-Shirt,11/6/2024,Kushal,Nagaland,Kohima,2024-11,Q4,2024,₹200–500,19.83,0,1,1,Poor product description,Tier 3
+B-25852,320,144,1,Electronics,Printers,11/7/2024,Soumyabrata,Andhra Pradesh,Hyderabad,2024-11,Q4,2024,₹200–500,45,0,1,0,,Tier 1
+B-25852,24,1,2,Clothing,Hankerchief,11/7/2024,Soumyabrata,Andhra Pradesh,Hyderabad,2024-11,Q4,2024,Under ₹200,4.17,0,1,0,,Tier 1
+B-25852,45,12,4,Clothing,Hankerchief,11/7/2024,Soumyabrata,Andhra Pradesh,Hyderabad,2024-11,Q4,2024,Under ₹200,26.67,0,1,0,,Tier 1
+B-25852,97,17,2,Clothing,Stole,11/7/2024,Soumyabrata,Andhra Pradesh,Hyderabad,2024-11,Q4,2024,Under ₹200,17.53,0,1,0,,Tier 1
+B-25852,50,16,1,Clothing,Stole,11/7/2024,Soumyabrata,Andhra Pradesh,Hyderabad,2024-11,Q4,2024,Under ₹200,32,0,1,0,,Tier 1
+B-25852,869,67,4,Furniture,Tables,11/7/2024,Soumyabrata,Andhra Pradesh,Hyderabad,2024-11,Q4,2024,₹500–1k,7.71,0,1,0,,Tier 1
+B-25852,105,33,5,Clothing,Kurti,11/7/2024,Soumyabrata,Andhra Pradesh,Hyderabad,2024-11,Q4,2024,Under ₹200,31.43,0,1,0,,Tier 1
+B-25853,39,16,6,Clothing,Skirt,11/8/2024,Gaurav,Gujarat,Ahmedabad,2024-11,Q4,2024,Under ₹200,41.03,0,1,0,,Tier 1
+B-25853,30,14,3,Clothing,Hankerchief,11/8/2024,Gaurav,Gujarat,Ahmedabad,2024-11,Q4,2024,Under ₹200,46.67,0,1,0,,Tier 1
+B-25853,26,11,2,Clothing,Hankerchief,11/8/2024,Gaurav,Gujarat,Ahmedabad,2024-11,Q4,2024,Under ₹200,42.31,0,1,0,,Tier 1
+B-25853,19,6,2,Clothing,Saree,11/8/2024,Gaurav,Gujarat,Ahmedabad,2024-11,Q4,2024,Under ₹200,31.58,0,1,0,,Tier 1
+B-25853,579,139,3,Electronics,Printers,11/8/2024,Gaurav,Gujarat,Ahmedabad,2024-11,Q4,2024,₹500–1k,24.01,0,1,0,,Tier 1
+B-25853,2093,721,5,Furniture,Chairs,11/8/2024,Gaurav,Gujarat,Ahmedabad,2024-11,Q4,2024,Above ₹1k,34.45,0,1,0,,Tier 1
+B-25853,95,11,4,Furniture,Furnishings,11/8/2024,Gaurav,Gujarat,Ahmedabad,2024-11,Q4,2024,Under ₹200,11.58,0,1,0,,Tier 1
+B-25853,128,4,3,Clothing,Saree,11/8/2024,Gaurav,Gujarat,Ahmedabad,2024-11,Q4,2024,Under ₹200,3.12,0,1,0,,Tier 1
+B-25853,199,48,4,Clothing,Stole,11/8/2024,Gaurav,Gujarat,Ahmedabad,2024-11,Q4,2024,Under ₹200,24.12,0,1,0,,Tier 1
+B-25854,149,48,6,Clothing,Stole,11/8/2024,Shubham,Maharashtra,Pune,2024-11,Q4,2024,Under ₹200,32.21,0,1,0,,Tier 1
+B-25854,436,131,9,Clothing,Hankerchief,11/8/2024,Shubham,Maharashtra,Pune,2024-11,Q4,2024,₹200–500,30.05,0,1,0,,Tier 1
+B-25854,76,19,3,Clothing,Hankerchief,11/8/2024,Shubham,Maharashtra,Pune,2024-11,Q4,2024,Under ₹200,25,0,1,0,,Tier 1
+B-25854,88,16,4,Clothing,Stole,11/8/2024,Shubham,Maharashtra,Pune,2024-11,Q4,2024,Under ₹200,18.18,0,1,1,Received wrong item,Tier 1
+B-25854,342,154,7,Furniture,Furnishings,11/8/2024,Shubham,Maharashtra,Pune,2024-11,Q4,2024,₹200–500,45.03,0,1,0,,Tier 1
+B-25854,40,16,3,Clothing,Hankerchief,11/8/2024,Shubham,Maharashtra,Pune,2024-11,Q4,2024,Under ₹200,40,0,1,0,,Tier 1
+B-25854,53,-2,3,Clothing,Saree,11/8/2024,Shubham,Maharashtra,Pune,2024-11,Q4,2024,Under ₹200,-3.77,1,1,1,Wrong size,Tier 1
+B-25854,381,144,2,Clothing,Saree,11/8/2024,Shubham,Maharashtra,Pune,2024-11,Q4,2024,₹200–500,37.8,0,1,1,Wrong size,Tier 1
+B-25855,829,19,4,Electronics,Printers,11/8/2024,Abhijeet,Madhya Pradesh,Bhopal,2024-11,Q4,2024,₹500–1k,2.29,0,1,0,,Tier 2
+B-25855,442,31,2,Electronics,Electronic Games,11/8/2024,Abhijeet,Madhya Pradesh,Bhopal,2024-11,Q4,2024,₹200–500,7.01,0,1,0,,Tier 2
+B-25855,90,17,3,Clothing,Hankerchief,11/8/2024,Abhijeet,Madhya Pradesh,Bhopal,2024-11,Q4,2024,Under ₹200,18.89,0,1,0,,Tier 2
+B-25855,98,12,2,Clothing,Hankerchief,11/8/2024,Abhijeet,Madhya Pradesh,Bhopal,2024-11,Q4,2024,Under ₹200,12.24,0,1,0,,Tier 2
+B-25855,61,30,2,Clothing,Hankerchief,11/8/2024,Abhijeet,Madhya Pradesh,Bhopal,2024-11,Q4,2024,Under ₹200,49.18,0,1,0,,Tier 2
+B-25855,1027,441,8,Clothing,Saree,11/8/2024,Abhijeet,Madhya Pradesh,Bhopal,2024-11,Q4,2024,Above ₹1k,42.94,0,1,1,Wrong size,Tier 2
+B-25855,1319,567,5,Electronics,Printers,11/8/2024,Abhijeet,Madhya Pradesh,Bhopal,2024-11,Q4,2024,Above ₹1k,42.99,0,1,0,,Tier 2
+B-25855,197,73,1,Furniture,Bookcases,11/8/2024,Abhijeet,Madhya Pradesh,Bhopal,2024-11,Q4,2024,Under ₹200,37.06,0,1,0,,Tier 2
+B-25855,550,242,5,Furniture,Furnishings,11/8/2024,Abhijeet,Madhya Pradesh,Bhopal,2024-11,Q4,2024,₹500–1k,44,0,1,0,,Tier 2
+B-25856,74,29,3,Clothing,Stole,11/10/2024,Abhijeet,Maharashtra,Mumbai,2024-11,Q4,2024,Under ₹200,39.19,0,1,1,Wrong size,Tier 1
+B-25856,10,2,2,Clothing,Skirt,11/10/2024,Abhijeet,Maharashtra,Mumbai,2024-11,Q4,2024,Under ₹200,20,0,1,0,,Tier 1
+B-25856,689,90,5,Clothing,Saree,11/10/2024,Abhijeet,Maharashtra,Mumbai,2024-11,Q4,2024,₹500–1k,13.06,0,1,0,,Tier 1
+B-25856,257,3,2,Clothing,Saree,11/10/2024,Abhijeet,Maharashtra,Mumbai,2024-11,Q4,2024,₹200–500,1.17,0,1,0,,Tier 1
+B-25856,48,6,1,Clothing,Saree,11/10/2024,Abhijeet,Maharashtra,Mumbai,2024-11,Q4,2024,Under ₹200,12.5,0,1,0,,Tier 1
+B-25857,324,39,8,Electronics,Accessories,11/10/2024,Anand,Madhya Pradesh,Indore,2024-11,Q4,2024,₹200–500,12.04,0,1,0,,Tier 2
+B-25857,598,166,4,Furniture,Bookcases,11/10/2024,Anand,Madhya Pradesh,Indore,2024-11,Q4,2024,₹500–1k,27.76,0,1,0,,Tier 2
+B-25857,227,59,2,Furniture,Furnishings,11/10/2024,Anand,Madhya Pradesh,Indore,2024-11,Q4,2024,₹200–500,25.99,0,1,0,,Tier 2
+B-25858,22,8,3,Clothing,Hankerchief,11/13/2024,Swapnil,Maharashtra,Mumbai,2024-11,Q4,2024,Under ₹200,36.36,0,1,1,Wrong size,Tier 1
+B-25858,29,11,4,Clothing,Skirt,11/13/2024,Swapnil,Maharashtra,Mumbai,2024-11,Q4,2024,Under ₹200,37.93,0,1,0,,Tier 1
+B-25858,27,5,2,Clothing,Skirt,11/13/2024,Swapnil,Maharashtra,Mumbai,2024-11,Q4,2024,Under ₹200,18.52,0,1,0,,Tier 1
+B-25858,82,13,2,Clothing,Shirt,11/13/2024,Swapnil,Maharashtra,Mumbai,2024-11,Q4,2024,Under ₹200,15.85,0,1,1,Poor product description,Tier 1
+B-25858,294,109,7,Electronics,Accessories,11/13/2024,Swapnil,Maharashtra,Mumbai,2024-11,Q4,2024,₹200–500,37.07,0,1,1,Defective product,Tier 1
+B-25858,16,0,1,Clothing,Saree,11/13/2024,Swapnil,Maharashtra,Mumbai,2024-11,Q4,2024,Under ₹200,0,0,1,0,,Tier 1
+B-25858,245,30,2,Clothing,Saree,11/13/2024,Swapnil,Maharashtra,Mumbai,2024-11,Q4,2024,₹200–500,12.24,0,1,0,,Tier 1
+B-25858,223,27,2,Furniture,Bookcases,11/13/2024,Swapnil,Maharashtra,Mumbai,2024-11,Q4,2024,₹200–500,12.11,0,1,0,,Tier 1
+B-25858,2457,665,11,Electronics,Electronic Games,11/13/2024,Swapnil,Maharashtra,Mumbai,2024-11,Q4,2024,Above ₹1k,27.07,0,1,0,,Tier 1
+B-25859,724,253,2,Furniture,Bookcases,11/14/2024,Chikku,Madhya Pradesh,Indore,2024-11,Q4,2024,₹500–1k,34.94,0,1,0,,Tier 2
+B-25860,112,24,3,Clothing,Kurti,11/15/2024,Akshay,Tamil Nadu,Chennai,2024-11,Q4,2024,Under ₹200,21.43,0,1,1,Defective product,Tier 1
+B-25861,128,4,3,Clothing,Saree,11/15/2024,Aayush,Uttar Pradesh,Lucknow,2024-11,Q4,2024,Under ₹200,3.12,0,1,0,,Tier 2
+B-25861,50,3,2,Clothing,Stole,11/15/2024,Aayush,Uttar Pradesh,Lucknow,2024-11,Q4,2024,Under ₹200,6,0,1,1,Received wrong item,Tier 2
+B-25861,62,6,5,Clothing,Hankerchief,11/15/2024,Aayush,Uttar Pradesh,Lucknow,2024-11,Q4,2024,Under ₹200,9.68,0,1,0,,Tier 2
+B-25861,44,14,3,Clothing,Hankerchief,11/15/2024,Aayush,Uttar Pradesh,Lucknow,2024-11,Q4,2024,Under ₹200,31.82,0,1,0,,Tier 2
+B-25861,56,18,2,Clothing,Hankerchief,11/15/2024,Aayush,Uttar Pradesh,Lucknow,2024-11,Q4,2024,Under ₹200,32.14,0,1,0,,Tier 2
+B-25861,216,-83,3,Electronics,Electronic Games,11/15/2024,Aayush,Uttar Pradesh,Lucknow,2024-11,Q4,2024,₹200–500,-38.43,1,1,0,,Tier 2
+B-25862,2061,701,5,Furniture,Bookcases,11/15/2024,Amol,Bihar,Patna,2024-11,Q4,2024,Above ₹1k,34.01,0,1,0,,Tier 2
+B-25862,121,41,4,Clothing,Stole,11/15/2024,Amol,Bihar,Patna,2024-11,Q4,2024,Under ₹200,33.88,0,1,1,Changed mind,Tier 2
+B-25862,80,3,3,Clothing,Stole,11/15/2024,Amol,Bihar,Patna,2024-11,Q4,2024,Under ₹200,3.75,0,1,0,,Tier 2
+B-25863,189,87,7,Clothing,Stole,11/15/2024,Manibalan,Kerala ,Thiruvananthapuram,2024-11,Q4,2024,Under ₹200,46.03,0,1,0,,Tier 3
+B-25864,100,6,4,Clothing,Stole,11/15/2024,Aromal,Maharashtra,Mumbai,2024-11,Q4,2024,Under ₹200,6,0,1,0,,Tier 1
+B-25864,17,5,1,Clothing,Hankerchief,11/15/2024,Aromal,Maharashtra,Mumbai,2024-11,Q4,2024,Under ₹200,29.41,0,1,1,Poor product description,Tier 1
+B-25864,22,8,2,Clothing,Leggings,11/15/2024,Aromal,Maharashtra,Mumbai,2024-11,Q4,2024,Under ₹200,36.36,0,1,0,,Tier 1
+B-25864,27,9,2,Clothing,Hankerchief,11/15/2024,Aromal,Maharashtra,Mumbai,2024-11,Q4,2024,Under ₹200,33.33,0,1,0,,Tier 1
+B-25865,85,-1,3,Clothing,Saree,11/15/2024,Arun,Madhya Pradesh,Indore,2024-11,Q4,2024,Under ₹200,-1.18,1,1,0,,Tier 2
+B-25866,51,14,2,Clothing,Stole,11/16/2024,Komal,Himachal Pradesh,Simla,2024-11,Q4,2024,Under ₹200,27.45,0,1,0,,Tier 3
+B-25867,31,14,3,Clothing,Stole,11/17/2024,Ankit,Sikkim,Gangtok,2024-11,Q4,2024,Under ₹200,45.16,0,1,0,,Tier 3
+B-25867,240,12,6,Clothing,Kurti,11/17/2024,Ankit,Sikkim,Gangtok,2024-11,Q4,2024,₹200–500,5,0,1,0,,Tier 3
+B-25867,163,26,4,Clothing,Shirt,11/17/2024,Ankit,Sikkim,Gangtok,2024-11,Q4,2024,Under ₹200,15.95,0,1,1,Wrong size,Tier 3
+B-25868,170,73,2,Electronics,Accessories,11/18/2024,Vikash,Goa,Goa,2024-11,Q4,2024,Under ₹200,42.94,0,1,0,,Tier 3
+B-25868,62,-1,1,Electronics,Phones,11/18/2024,Vikash,Goa,Goa,2024-11,Q4,2024,Under ₹200,-1.61,1,1,0,,Tier 3
+B-25868,1118,206,2,Furniture,Tables,11/18/2024,Vikash,Goa,Goa,2024-11,Q4,2024,Above ₹1k,18.43,0,1,0,,Tier 3
+B-25869,86,9,3,Clothing,Saree,11/19/2024,Parakh,Nagaland,Kohima,2024-11,Q4,2024,Under ₹200,10.47,0,1,0,,Tier 3
+B-25870,10,4,1,Clothing,Kurti,11/20/2024,Pranav,Andhra Pradesh,Hyderabad,2024-11,Q4,2024,Under ₹200,40,0,1,0,,Tier 1
+B-25870,845,84,7,Clothing,Saree,11/20/2024,Pranav,Andhra Pradesh,Hyderabad,2024-11,Q4,2024,₹500–1k,9.94,0,1,0,,Tier 1
+B-25870,57,7,3,Furniture,Furnishings,11/20/2024,Pranav,Andhra Pradesh,Hyderabad,2024-11,Q4,2024,Under ₹200,12.28,0,1,0,,Tier 1
+B-25870,473,113,9,Clothing,Hankerchief,11/20/2024,Pranav,Andhra Pradesh,Hyderabad,2024-11,Q4,2024,₹200–500,23.89,0,1,1,Poor product description,Tier 1
+B-25871,118,25,4,Clothing,Hankerchief,11/21/2024,Gunjal,Gujarat,Surat,2024-11,Q4,2024,Under ₹200,21.19,0,1,0,,Tier 2
+B-25872,57,27,2,Clothing,Shirt,11/22/2024,Saurabh,Maharashtra,Mumbai,2024-11,Q4,2024,Under ₹200,47.37,0,1,0,,Tier 1
+B-25873,66,12,3,Clothing,Stole,11/23/2024,Divyeta,Madhya Pradesh,Indore,2024-11,Q4,2024,Under ₹200,18.18,0,1,1,Defective product,Tier 2
+B-25873,367,73,3,Electronics,Electronic Games,11/23/2024,Divyeta,Madhya Pradesh,Indore,2024-11,Q4,2024,₹200–500,19.89,0,1,0,,Tier 2
+B-25873,7,1,1,Clothing,Hankerchief,11/23/2024,Divyeta,Madhya Pradesh,Indore,2024-11,Q4,2024,Under ₹200,14.29,0,1,0,,Tier 2
+B-25873,1275,357,2,Electronics,Phones,11/23/2024,Divyeta,Madhya Pradesh,Indore,2024-11,Q4,2024,Above ₹1k,28,0,1,0,,Tier 2
+B-25873,42,12,2,Clothing,Kurti,11/23/2024,Divyeta,Madhya Pradesh,Indore,2024-11,Q4,2024,Under ₹200,28.57,0,1,0,,Tier 2
+B-25874,124,54,5,Clothing,T-Shirt,11/24/2024,Megha,Rajasthan,Udaipur,2024-11,Q4,2024,Under ₹200,43.55,0,1,0,,Tier 3
+B-25875,248,8,2,Clothing,Saree,11/24/2024,Divyeshkumar,Uttar Pradesh,Allahabad,2024-11,Q4,2024,₹200–500,3.23,0,1,1,Defective product,Tier 3
+B-25876,282,14,4,Clothing,Trousers,11/24/2024,Bhosale,Punjab,Amritsar,2024-11,Q4,2024,₹200–500,4.96,0,1,0,,Tier 3
+B-25877,1137,568,2,Clothing,Trousers,11/24/2024,Dashyam,Gujarat,Surat,2024-11,Q4,2024,Above ₹1k,49.96,0,1,0,,Tier 2
+B-25877,269,33,5,Furniture,Chairs,11/24/2024,Dashyam,Gujarat,Surat,2024-11,Q4,2024,₹200–500,12.27,0,1,1,Defective product,Tier 2
+B-25877,24,8,2,Clothing,Skirt,11/24/2024,Dashyam,Gujarat,Surat,2024-11,Q4,2024,Under ₹200,33.33,0,1,0,,Tier 2
+B-25878,165,46,3,Furniture,Furnishings,11/24/2024,Mrinal,Maharashtra,Mumbai,2024-11,Q4,2024,Under ₹200,27.88,0,1,0,,Tier 1
+B-25878,46,0,4,Clothing,Leggings,11/24/2024,Mrinal,Maharashtra,Mumbai,2024-11,Q4,2024,Under ₹200,0,0,1,0,,Tier 1
+B-25878,84,41,3,Clothing,T-Shirt,11/24/2024,Mrinal,Maharashtra,Mumbai,2024-11,Q4,2024,Under ₹200,48.81,0,1,0,,Tier 1
+B-25878,140,15,5,Clothing,Stole,11/24/2024,Mrinal,Maharashtra,Mumbai,2024-11,Q4,2024,Under ₹200,10.71,0,1,0,,Tier 1
+B-25878,741,267,5,Furniture,Bookcases,11/24/2024,Mrinal,Maharashtra,Mumbai,2024-11,Q4,2024,₹500–1k,36.03,0,1,0,,Tier 1
+B-25878,719,303,6,Furniture,Chairs,11/24/2024,Mrinal,Maharashtra,Mumbai,2024-11,Q4,2024,₹500–1k,42.14,0,1,0,,Tier 1
+B-25879,57,28,2,Clothing,Kurti,11/24/2024,Siddharth,Madhya Pradesh,Indore,2024-11,Q4,2024,Under ₹200,49.12,0,1,0,,Tier 2
+B-25880,108,37,2,Clothing,Stole,11/24/2024,Apoorv,Rajasthan,Udaipur,2024-11,Q4,2024,Under ₹200,34.26,0,1,1,Damaged in transit,Tier 3
+B-25881,37,3,3,Clothing,Hankerchief,11/25/2024,Pooja,Uttar Pradesh,Allahabad,2024-11,Q4,2024,Under ₹200,8.11,0,1,0,,Tier 3
+B-25881,26,9,2,Clothing,Leggings,11/25/2024,Pooja,Uttar Pradesh,Allahabad,2024-11,Q4,2024,Under ₹200,34.62,0,1,1,Defective product,Tier 3
+B-25881,1351,111,6,Electronics,Electronic Games,11/25/2024,Pooja,Uttar Pradesh,Allahabad,2024-11,Q4,2024,Above ₹1k,8.22,0,1,1,Defective product,Tier 3
+B-25881,2244,247,4,Clothing,Trousers,11/25/2024,Pooja,Uttar Pradesh,Allahabad,2024-11,Q4,2024,Above ₹1k,11.01,0,1,0,,Tier 3
+B-25881,36,7,3,Clothing,Leggings,11/25/2024,Pooja,Uttar Pradesh,Allahabad,2024-11,Q4,2024,Under ₹200,19.44,0,1,0,,Tier 3
+B-25881,2115,23,5,Furniture,Chairs,11/25/2024,Pooja,Uttar Pradesh,Allahabad,2024-11,Q4,2024,Above ₹1k,1.09,0,1,0,,Tier 3
+B-25882,121,19,4,Clothing,Stole,11/26/2024,Masurkar,Punjab,Amritsar,2024-11,Q4,2024,Under ₹200,15.7,0,1,0,,Tier 3
+B-25883,146,42,5,Clothing,Hankerchief,11/27/2024,Saptadeep,Gujarat,Surat,2024-11,Q4,2024,Under ₹200,28.77,0,1,0,,Tier 2
+B-25883,105,26,8,Clothing,Leggings,11/27/2024,Saptadeep,Gujarat,Surat,2024-11,Q4,2024,Under ₹200,24.76,0,1,0,,Tier 2
+B-25883,127,29,3,Furniture,Furnishings,11/27/2024,Saptadeep,Gujarat,Surat,2024-11,Q4,2024,Under ₹200,22.83,0,1,1,Poor product description,Tier 2
+B-25883,16,-15,4,Clothing,Hankerchief,11/27/2024,Saptadeep,Gujarat,Surat,2024-11,Q4,2024,Under ₹200,-93.75,1,1,0,,Tier 2
+B-25883,10,-2,2,Clothing,Leggings,11/27/2024,Saptadeep,Gujarat,Surat,2024-11,Q4,2024,Under ₹200,-20,1,1,1,Defective product,Tier 2
+B-25884,24,2,4,Clothing,Hankerchief,11/28/2024,Sumeet,Maharashtra,Mumbai,2024-11,Q4,2024,Under ₹200,8.33,0,1,0,,Tier 1
+B-25885,94,27,2,Clothing,Shirt,11/28/2024,Shatayu,Madhya Pradesh,Indore,2024-11,Q4,2024,Under ₹200,28.72,0,1,1,Changed mind,Tier 2
+B-25885,394,146,2,Furniture,Bookcases,11/28/2024,Shatayu,Madhya Pradesh,Indore,2024-11,Q4,2024,₹200–500,37.06,0,1,0,,Tier 2
+B-25885,734,248,2,Furniture,Chairs,11/28/2024,Shatayu,Madhya Pradesh,Indore,2024-11,Q4,2024,₹500–1k,33.79,0,1,1,Damaged in transit,Tier 2
+B-25885,349,0,7,Clothing,Stole,11/28/2024,Shatayu,Madhya Pradesh,Indore,2024-11,Q4,2024,₹200–500,0,0,1,0,,Tier 2
+B-25886,89,17,2,Clothing,Stole,11/28/2024,Brijesh,Rajasthan,Udaipur,2024-11,Q4,2024,Under ₹200,19.1,0,1,0,,Tier 3
+B-25886,502,84,4,Electronics,Phones,11/28/2024,Brijesh,Rajasthan,Udaipur,2024-11,Q4,2024,₹500–1k,16.73,0,1,0,,Tier 3
+B-25886,63,1,4,Clothing,T-Shirt,11/28/2024,Brijesh,Rajasthan,Udaipur,2024-11,Q4,2024,Under ₹200,1.59,0,1,1,Changed mind,Tier 3
+B-25886,107,37,3,Clothing,Shirt,11/28/2024,Brijesh,Rajasthan,Udaipur,2024-11,Q4,2024,Under ₹200,34.58,0,1,0,,Tier 3
+B-25887,83,6,6,Clothing,Shirt,12/1/2024,Vedant,Uttar Pradesh,Allahabad,2024-12,Q4,2024,Under ₹200,7.23,0,0,1,Wrong size,Tier 3
+B-25887,2125,234,6,Electronics,Printers,12/1/2024,Vedant,Uttar Pradesh,Allahabad,2024-12,Q4,2024,Above ₹1k,11.01,0,0,0,,Tier 3
+B-25888,18,2,3,Clothing,Hankerchief,12/2/2024,Rohan,Punjab,Amritsar,2024-12,Q4,2024,Under ₹200,11.11,0,0,1,Defective product,Tier 3
+B-25888,223,4,3,Electronics,Phones,12/2/2024,Rohan,Punjab,Amritsar,2024-12,Q4,2024,₹200–500,1.79,0,0,1,Poor product description,Tier 3
+B-25888,646,213,3,Electronics,Electronic Games,12/2/2024,Rohan,Punjab,Amritsar,2024-12,Q4,2024,₹500–1k,32.97,0,0,1,Wrong size,Tier 3
+B-25889,31,10,1,Clothing,Kurti,12/3/2024,Abhishek,Gujarat,Surat,2024-12,Q4,2024,Under ₹200,32.26,0,0,0,,Tier 2
+B-25889,119,43,7,Clothing,Kurti,12/3/2024,Abhishek,Gujarat,Surat,2024-12,Q4,2024,Under ₹200,36.13,0,0,0,,Tier 2
+B-25889,114,11,4,Clothing,T-Shirt,12/3/2024,Abhishek,Gujarat,Surat,2024-12,Q4,2024,Under ₹200,9.65,0,0,1,Wrong size,Tier 2
+B-25890,465,207,9,Clothing,Saree,12/4/2024,Divyansha,Maharashtra,Mumbai,2024-12,Q4,2024,₹200–500,44.52,0,0,0,,Tier 1
+B-25891,25,2,2,Clothing,Hankerchief,12/4/2024,Shivani,Madhya Pradesh,Indore,2024-12,Q4,2024,Under ₹200,8,0,0,0,,Tier 2
+B-25891,97,36,7,Clothing,Hankerchief,12/4/2024,Shivani,Madhya Pradesh,Indore,2024-12,Q4,2024,Under ₹200,37.11,0,0,0,,Tier 2
+B-25891,121,41,4,Clothing,Stole,12/4/2024,Shivani,Madhya Pradesh,Indore,2024-12,Q4,2024,Under ₹200,33.88,0,0,0,,Tier 2
+B-25892,139,30,3,Clothing,Shirt,12/4/2024,Aditi,Rajasthan,Udaipur,2024-12,Q4,2024,Under ₹200,21.58,0,0,0,,Tier 3
+B-25893,355,114,7,Clothing,Stole,12/4/2024,Aashna,Uttar Pradesh,Allahabad,2024-12,Q4,2024,₹200–500,32.11,0,0,0,,Tier 3
+B-25893,61,11,3,Clothing,Kurti,12/4/2024,Aashna,Uttar Pradesh,Allahabad,2024-12,Q4,2024,Under ₹200,18.03,0,0,1,Changed mind,Tier 3
+B-25893,149,15,3,Clothing,Saree,12/4/2024,Aashna,Uttar Pradesh,Allahabad,2024-12,Q4,2024,Under ₹200,10.07,0,0,1,Wrong size,Tier 3
+B-25893,688,103,6,Electronics,Accessories,12/4/2024,Aashna,Uttar Pradesh,Allahabad,2024-12,Q4,2024,₹500–1k,14.97,0,0,0,,Tier 3
+B-25893,372,59,3,Electronics,Printers,12/4/2024,Aashna,Uttar Pradesh,Allahabad,2024-12,Q4,2024,₹200–500,15.86,0,0,0,,Tier 3
+B-25893,223,62,7,Clothing,Shirt,12/4/2024,Aashna,Uttar Pradesh,Allahabad,2024-12,Q4,2024,₹200–500,27.8,0,0,0,,Tier 3
+B-25893,83,12,3,Clothing,Stole,12/4/2024,Aashna,Uttar Pradesh,Allahabad,2024-12,Q4,2024,Under ₹200,14.46,0,0,0,,Tier 3
+B-25894,1246,62,3,Furniture,Bookcases,12/4/2024,Monu,Punjab,Amritsar,2024-12,Q4,2024,Above ₹1k,4.98,0,0,0,,Tier 3
+B-25895,388,93,2,Furniture,Bookcases,12/4/2024,Sathya,Gujarat,Surat,2024-12,Q4,2024,₹200–500,23.97,0,0,0,,Tier 2
+B-25896,31,11,3,Clothing,Skirt,12/5/2024,Aman,Maharashtra,Mumbai,2024-12,Q4,2024,Under ₹200,35.48,0,0,1,Defective product,Tier 1
+B-25896,42,7,2,Clothing,Kurti,12/5/2024,Aman,Maharashtra,Mumbai,2024-12,Q4,2024,Under ₹200,16.67,0,0,1,Wrong size,Tier 1
+B-25896,190,68,8,Clothing,T-Shirt,12/5/2024,Aman,Maharashtra,Mumbai,2024-12,Q4,2024,Under ₹200,35.79,0,0,0,,Tier 1
+B-25896,103,36,2,Clothing,Hankerchief,12/5/2024,Aman,Maharashtra,Mumbai,2024-12,Q4,2024,Under ₹200,34.95,0,0,0,,Tier 1
+B-25896,287,66,6,Clothing,Kurti,12/5/2024,Aman,Maharashtra,Mumbai,2024-12,Q4,2024,₹200–500,23,0,0,1,Wrong size,Tier 1
+B-25896,23,4,2,Clothing,Skirt,12/5/2024,Aman,Maharashtra,Mumbai,2024-12,Q4,2024,Under ₹200,17.39,0,0,1,Wrong size,Tier 1
+B-25896,79,-2,2,Furniture,Furnishings,12/5/2024,Aman,Maharashtra,Mumbai,2024-12,Q4,2024,Under ₹200,-2.53,1,0,0,,Tier 1
+B-25897,43,5,3,Clothing,Stole,12/6/2024,Rohan,Madhya Pradesh,Indore,2024-12,Q4,2024,Under ₹200,11.63,0,0,0,,Tier 2
+B-25897,33,10,3,Clothing,Hankerchief,12/6/2024,Rohan,Madhya Pradesh,Indore,2024-12,Q4,2024,Under ₹200,30.3,0,0,1,Received wrong item,Tier 2
+B-25897,24,11,5,Clothing,Hankerchief,12/6/2024,Rohan,Madhya Pradesh,Indore,2024-12,Q4,2024,Under ₹200,45.83,0,0,1,Changed mind,Tier 2
+B-25897,734,213,6,Electronics,Electronic Games,12/6/2024,Rohan,Madhya Pradesh,Indore,2024-12,Q4,2024,₹500–1k,29.02,0,0,0,,Tier 2
+B-25898,33,13,3,Clothing,Leggings,12/7/2024,Abhishek,Rajasthan,Udaipur,2024-12,Q4,2024,Under ₹200,39.39,0,0,1,Late delivery,Tier 3
+B-25898,499,33,4,Clothing,Saree,12/7/2024,Abhishek,Rajasthan,Udaipur,2024-12,Q4,2024,₹200–500,6.61,0,0,0,,Tier 3
+B-25898,147,73,3,Clothing,Stole,12/7/2024,Abhishek,Rajasthan,Udaipur,2024-12,Q4,2024,Under ₹200,49.66,0,0,1,Defective product,Tier 3
+B-25898,53,5,3,Clothing,T-Shirt,12/7/2024,Abhishek,Rajasthan,Udaipur,2024-12,Q4,2024,Under ₹200,9.43,0,0,1,Wrong size,Tier 3
+B-25898,171,2,2,Electronics,Electronic Games,12/7/2024,Abhishek,Rajasthan,Udaipur,2024-12,Q4,2024,Under ₹200,1.17,0,0,0,,Tier 3
+B-25898,915,-99,3,Furniture,Tables,12/7/2024,Abhishek,Rajasthan,Udaipur,2024-12,Q4,2024,₹500–1k,-10.82,1,0,0,,Tier 3
+B-25898,191,93,4,Clothing,Shirt,12/7/2024,Abhishek,Rajasthan,Udaipur,2024-12,Q4,2024,Under ₹200,48.69,0,0,0,,Tier 3
+B-25898,857,274,2,Furniture,Tables,12/7/2024,Abhishek,Rajasthan,Udaipur,2024-12,Q4,2024,₹500–1k,31.97,0,0,0,,Tier 3
+B-25899,22,9,2,Clothing,Leggings,12/8/2024,Aishwarya,Uttar Pradesh,Allahabad,2024-12,Q4,2024,Under ₹200,40.91,0,0,0,,Tier 3
+B-25899,28,6,4,Clothing,Skirt,12/8/2024,Aishwarya,Uttar Pradesh,Allahabad,2024-12,Q4,2024,Under ₹200,21.43,0,0,0,,Tier 3
+B-25899,43,17,1,Clothing,Saree,12/8/2024,Aishwarya,Uttar Pradesh,Allahabad,2024-12,Q4,2024,Under ₹200,39.53,0,0,1,Defective product,Tier 3
+B-25899,846,9,2,Furniture,Chairs,12/8/2024,Aishwarya,Uttar Pradesh,Allahabad,2024-12,Q4,2024,₹500–1k,1.06,0,0,0,,Tier 3
+B-25900,15,2,1,Clothing,Leggings,12/9/2024,Anand,Punjab,Amritsar,2024-12,Q4,2024,Under ₹200,13.33,0,0,0,,Tier 3
+B-25900,140,68,5,Clothing,T-Shirt,12/9/2024,Anand,Punjab,Amritsar,2024-12,Q4,2024,Under ₹200,48.57,0,0,1,Defective product,Tier 3
+B-25900,210,62,2,Electronics,Phones,12/9/2024,Anand,Punjab,Amritsar,2024-12,Q4,2024,₹200–500,29.52,0,0,1,Damaged in transit,Tier 3
+B-25901,158,38,3,Clothing,Hankerchief,12/10/2024,Suraj,Gujarat,Surat,2024-12,Q4,2024,Under ₹200,24.05,0,0,1,Wrong size,Tier 2
+B-25901,90,27,2,Clothing,T-Shirt,12/10/2024,Suraj,Gujarat,Surat,2024-12,Q4,2024,Under ₹200,30,0,0,1,Defective product,Tier 2
+B-25901,159,2,3,Furniture,Furnishings,12/10/2024,Suraj,Gujarat,Surat,2024-12,Q4,2024,Under ₹200,1.26,0,0,0,,Tier 2
+B-25901,61,28,2,Clothing,Hankerchief,12/10/2024,Suraj,Gujarat,Surat,2024-12,Q4,2024,Under ₹200,45.9,0,0,0,,Tier 2
+B-25902,79,6,7,Clothing,Saree,12/10/2024,Ishpreet,Maharashtra,Mumbai,2024-12,Q4,2024,Under ₹200,7.59,0,0,0,,Tier 1
+B-25902,268,6,2,Furniture,Bookcases,12/10/2024,Ishpreet,Maharashtra,Mumbai,2024-12,Q4,2024,₹200–500,2.24,0,0,0,,Tier 1
+B-25902,802,120,7,Electronics,Accessories,12/10/2024,Ishpreet,Maharashtra,Mumbai,2024-12,Q4,2024,₹500–1k,14.96,0,0,0,,Tier 1
+B-25902,1700,85,3,Clothing,Trousers,12/10/2024,Ishpreet,Maharashtra,Mumbai,2024-12,Q4,2024,Above ₹1k,5,0,0,0,,Tier 1
+B-25902,154,26,4,Electronics,Accessories,12/10/2024,Ishpreet,Maharashtra,Mumbai,2024-12,Q4,2024,Under ₹200,16.88,0,0,0,,Tier 1
+B-25903,455,77,8,Electronics,Accessories,12/10/2024,Amlan,Madhya Pradesh,Indore,2024-12,Q4,2024,₹200–500,16.92,0,0,0,,Tier 2
+B-25903,19,8,2,Clothing,Hankerchief,12/10/2024,Amlan,Madhya Pradesh,Indore,2024-12,Q4,2024,Under ₹200,42.11,0,0,0,,Tier 2
+B-25903,25,11,3,Clothing,Leggings,12/10/2024,Amlan,Madhya Pradesh,Indore,2024-12,Q4,2024,Under ₹200,44,0,0,1,Wrong size,Tier 2
+B-25903,37,17,3,Clothing,Hankerchief,12/10/2024,Amlan,Madhya Pradesh,Indore,2024-12,Q4,2024,Under ₹200,45.95,0,0,0,,Tier 2
+B-25903,60,-10,2,Furniture,Furnishings,12/10/2024,Amlan,Madhya Pradesh,Indore,2024-12,Q4,2024,Under ₹200,-16.67,1,0,0,,Tier 2
+B-25903,204,94,4,Clothing,Hankerchief,12/10/2024,Amlan,Madhya Pradesh,Indore,2024-12,Q4,2024,₹200–500,46.08,0,0,0,,Tier 2
+B-25903,74,33,2,Clothing,Shirt,12/10/2024,Amlan,Madhya Pradesh,Indore,2024-12,Q4,2024,Under ₹200,44.59,0,0,0,,Tier 2
+B-25903,336,57,2,Electronics,Phones,12/10/2024,Amlan,Madhya Pradesh,Indore,2024-12,Q4,2024,₹200–500,16.96,0,0,0,,Tier 2
+B-25904,871,131,2,Furniture,Bookcases,12/10/2024,Swapnil,Delhi,Delhi,2024-12,Q4,2024,₹500–1k,15.04,0,0,0,,Tier 1
+B-25904,83,12,2,Furniture,Chairs,12/10/2024,Swapnil,Delhi,Delhi,2024-12,Q4,2024,Under ₹200,14.46,0,0,0,,Tier 1
+B-25905,152,50,6,Clothing,Stole,12/11/2024,Bhargav,Madhya Pradesh,Delhi,2024-12,Q4,2024,Under ₹200,32.89,0,0,1,Wrong size,Tier 1
+B-25906,78,27,3,Clothing,Stole,12/11/2024,Abhijit,Delhi,Delhi,2024-12,Q4,2024,Under ₹200,34.62,0,0,0,,Tier 1
+B-25907,30,11,5,Clothing,Hankerchief,12/11/2024,Jaydeep,Madhya Pradesh,Bhopal,2024-12,Q4,2024,Under ₹200,36.67,0,0,0,,Tier 2
+B-25908,179,25,5,Clothing,Kurti,12/12/2024,Pradeep,Delhi,Delhi,2024-12,Q4,2024,Under ₹200,13.97,0,0,0,,Tier 1
+B-25909,168,56,3,Clothing,Saree,12/13/2024,Sujay,Madhya Pradesh,Delhi,2024-12,Q4,2024,Under ₹200,33.33,0,0,0,,Tier 1
+B-25909,108,22,3,Electronics,Accessories,12/13/2024,Sujay,Madhya Pradesh,Delhi,2024-12,Q4,2024,Under ₹200,20.37,0,0,0,,Tier 1
+B-25909,1622,248,3,Electronics,Phones,12/13/2024,Sujay,Madhya Pradesh,Delhi,2024-12,Q4,2024,Above ₹1k,15.29,0,0,1,Damaged in transit,Tier 1
+B-25909,323,122,5,Electronics,Phones,12/13/2024,Sujay,Madhya Pradesh,Delhi,2024-12,Q4,2024,₹200–500,37.77,0,0,0,,Tier 1
+B-25909,12,2,2,Clothing,Skirt,12/13/2024,Sujay,Madhya Pradesh,Delhi,2024-12,Q4,2024,Under ₹200,16.67,0,0,0,,Tier 1
+B-25910,125,15,5,Clothing,Shirt,12/14/2024,Jay,Delhi,Delhi,2024-12,Q4,2024,Under ₹200,12,0,0,0,,Tier 1
+B-25910,685,7,7,Clothing,Trousers,12/14/2024,Jay,Delhi,Delhi,2024-12,Q4,2024,₹500–1k,1.02,0,0,1,Defective product,Tier 1
+B-25910,850,289,5,Electronics,Electronic Games,12/14/2024,Jay,Delhi,Delhi,2024-12,Q4,2024,₹500–1k,34,0,0,1,Defective product,Tier 1
+B-25910,1622,-624,5,Furniture,Tables,12/14/2024,Jay,Delhi,Delhi,2024-12,Q4,2024,Above ₹1k,-38.47,1,0,0,,Tier 1
+B-25910,259,47,5,Clothing,Hankerchief,12/14/2024,Jay,Delhi,Delhi,2024-12,Q4,2024,₹200–500,18.15,0,0,0,,Tier 1
+B-25910,33,1,2,Clothing,Shirt,12/14/2024,Jay,Delhi,Delhi,2024-12,Q4,2024,Under ₹200,3.03,0,0,0,,Tier 1
+B-25911,40,15,1,Clothing,Kurti,12/15/2024,Phalguni,Madhya Pradesh,Bhopal,2024-12,Q4,2024,Under ₹200,37.5,0,0,1,Wrong size,Tier 2
+B-25912,102,11,6,Clothing,T-Shirt,12/16/2024,Preksha,Delhi,Delhi,2024-12,Q4,2024,Under ₹200,10.78,0,0,1,Defective product,Tier 1
+B-25913,103,21,7,Clothing,Stole,12/17/2024,Geetanjali,Madhya Pradesh,Delhi,2024-12,Q4,2024,Under ₹200,20.39,0,0,1,Changed mind,Tier 1
+B-25914,460,143,3,Furniture,Chairs,12/18/2024,Kajal,Delhi,Delhi,2024-12,Q4,2024,₹200–500,31.09,0,0,0,,Tier 1
+B-25914,125,22,3,Clothing,Stole,12/18/2024,Kajal,Delhi,Delhi,2024-12,Q4,2024,Under ₹200,17.6,0,0,1,Damaged in transit,Tier 1
+B-25915,277,3,1,Electronics,Electronic Games,12/19/2024,Sukruta,Punjab,Amritsar,2024-12,Q4,2024,₹200–500,1.08,0,0,0,,Tier 3
+B-25916,80,26,9,Clothing,Skirt,12/20/2024,Utkarsh,Gujarat,Surat,2024-12,Q4,2024,Under ₹200,32.5,0,0,1,Late delivery,Tier 2
+B-25917,100,12,2,Clothing,T-Shirt,12/21/2024,Sanjay,Maharashtra,Mumbai,2024-12,Q4,2024,Under ₹200,12,0,0,0,,Tier 1
+B-25918,244,122,5,Furniture,Furnishings,12/22/2024,Karandeep,Madhya Pradesh,Indore,2024-12,Q4,2024,₹200–500,50,0,0,0,,Tier 2
+B-25919,28,4,1,Clothing,T-Shirt,12/23/2024,Neha,Rajasthan,Udaipur,2024-12,Q4,2024,Under ₹200,14.29,0,0,0,,Tier 3
+B-25919,110,12,7,Clothing,Stole,12/23/2024,Neha,Rajasthan,Udaipur,2024-12,Q4,2024,Under ₹200,10.91,0,0,1,Changed mind,Tier 3
+B-25919,636,204,2,Electronics,Printers,12/23/2024,Neha,Rajasthan,Udaipur,2024-12,Q4,2024,₹500–1k,32.08,0,0,1,Defective product,Tier 3
+B-25919,1599,37,6,Electronics,Electronic Games,12/23/2024,Neha,Rajasthan,Udaipur,2024-12,Q4,2024,Above ₹1k,2.31,0,0,1,Changed mind,Tier 3
+B-25919,977,244,7,Electronics,Phones,12/23/2024,Neha,Rajasthan,Udaipur,2024-12,Q4,2024,₹500–1k,24.97,0,0,0,,Tier 3
+B-25920,100,7,2,Clothing,T-Shirt,12/24/2024,Jayanti,Uttar Pradesh,Allahabad,2024-12,Q4,2024,Under ₹200,7,0,0,0,,Tier 3
+B-25921,170,19,5,Clothing,T-Shirt,12/25/2024,Sandra,Punjab,Amritsar,2024-12,Q4,2024,Under ₹200,11.18,0,0,0,,Tier 3
+B-25921,84,-42,2,Electronics,Accessories,12/25/2024,Sandra,Punjab,Amritsar,2024-12,Q4,2024,Under ₹200,-50,1,0,0,,Tier 3
+B-25921,71,-44,5,Electronics,Accessories,12/25/2024,Sandra,Punjab,Amritsar,2024-12,Q4,2024,Under ₹200,-61.97,1,0,0,,Tier 3
+B-25922,52,18,2,Clothing,Stole,12/26/2024,Akshata,Gujarat,Surat,2024-12,Q4,2024,Under ₹200,34.62,0,0,1,Defective product,Tier 2
+B-25923,226,58,3,Electronics,Accessories,12/27/2024,Vishakha,Maharashtra,Mumbai,2024-12,Q4,2024,₹200–500,25.66,0,0,0,,Tier 1
+B-25923,484,28,3,Electronics,Printers,12/27/2024,Vishakha,Maharashtra,Mumbai,2024-12,Q4,2024,₹200–500,5.79,0,0,0,,Tier 1
+B-25923,253,-11,1,Clothing,Trousers,12/27/2024,Vishakha,Maharashtra,Mumbai,2024-12,Q4,2024,₹200–500,-4.35,1,0,0,,Tier 1
+B-25923,3873,891,6,Electronics,Phones,12/27/2024,Vishakha,Maharashtra,Mumbai,2024-12,Q4,2024,Above ₹1k,23.01,0,0,0,,Tier 1
+B-25924,148,54,2,Furniture,Chairs,12/28/2024,Prajakta,Karnataka,Bangalore,2024-12,Q4,2024,Under ₹200,36.49,0,0,1,Defective product,Tier 1
+B-25925,27,12,1,Clothing,Stole,12/29/2024,Shruti,Maharashtra,Mumbai,2024-12,Q4,2024,Under ₹200,44.44,0,0,1,Changed mind,Tier 1
+B-25925,314,-41,3,Electronics,Electronic Games,12/29/2024,Shruti,Maharashtra,Mumbai,2024-12,Q4,2024,₹200–500,-13.06,1,0,0,,Tier 1
+B-25925,1228,14,3,Furniture,Chairs,12/29/2024,Shruti,Maharashtra,Mumbai,2024-12,Q4,2024,Above ₹1k,1.14,0,0,0,,Tier 1
+B-25926,57,6,5,Clothing,Leggings,12/30/2024,Dipali,Madhya Pradesh,Indore,2024-12,Q4,2024,Under ₹200,10.53,0,0,0,,Tier 2
+B-25927,200,7,4,Electronics,Electronic Games,12/31/2024,Shreya,Uttar Pradesh,Lucknow,2024-12,Q4,2024,Under ₹200,3.5,0,0,0,,Tier 2
+B-25928,25,10,1,Furniture,Furnishings,1/1/2025,Smriti,Bihar,Patna,2025-01,Q1,2025,Under ₹200,40,0,0,0,,Tier 2
+B-25928,122,15,3,Electronics,Accessories,1/1/2025,Smriti,Bihar,Patna,2025-01,Q1,2025,Under ₹200,12.3,0,0,0,,Tier 2
+B-25929,1308,536,3,Furniture,Bookcases,1/2/2025,Girase,Kerala ,Thiruvananthapuram,2025-01,Q1,2025,Above ₹1k,40.98,0,0,0,,Tier 3
+B-25929,216,-135,3,Furniture,Chairs,1/2/2025,Girase,Kerala ,Thiruvananthapuram,2025-01,Q1,2025,₹200–500,-62.5,1,0,0,,Tier 3
+B-25929,154,-85,3,Furniture,Chairs,1/2/2025,Girase,Kerala ,Thiruvananthapuram,2025-01,Q1,2025,Under ₹200,-55.19,1,0,0,,Tier 3
+B-25930,40,13,3,Clothing,T-Shirt,1/3/2025,Monica,Punjab,Chandigarh,2025-01,Q1,2025,Under ₹200,32.5,0,0,0,,Tier 2
+B-25930,351,-94,5,Electronics,Electronic Games,1/3/2025,Monica,Punjab,Chandigarh,2025-01,Q1,2025,₹200–500,-26.78,1,0,0,,Tier 2
+B-25930,595,119,4,Furniture,Bookcases,1/3/2025,Monica,Punjab,Chandigarh,2025-01,Q1,2025,₹500–1k,20,0,0,0,,Tier 2
+B-25930,151,29,5,Clothing,Hankerchief,1/3/2025,Monica,Punjab,Chandigarh,2025-01,Q1,2025,Under ₹200,19.21,0,0,0,,Tier 2
+B-25930,58,17,2,Clothing,Hankerchief,1/3/2025,Monica,Punjab,Chandigarh,2025-01,Q1,2025,Under ₹200,29.31,0,0,0,,Tier 2
+B-25930,202,89,9,Clothing,T-Shirt,1/3/2025,Monica,Punjab,Chandigarh,2025-01,Q1,2025,₹200–500,44.06,0,0,1,Wrong size,Tier 2
+B-25931,73,-36,3,Furniture,Chairs,1/4/2025,Sidharth,Maharashtra,Mumbai,2025-01,Q1,2025,Under ₹200,-49.32,1,0,1,Damaged in transit,Tier 1
+B-25932,71,-14,4,Furniture,Furnishings,1/4/2025,Bhutekar,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,-19.72,1,0,0,,Tier 2
+B-25933,81,-44,3,Clothing,Stole,1/4/2025,Shikhar,Maharashtra,Mumbai,2025-01,Q1,2025,Under ₹200,-54.32,1,0,0,,Tier 1
+B-25933,412,-412,6,Clothing,Saree,1/4/2025,Shikhar,Maharashtra,Mumbai,2025-01,Q1,2025,₹200–500,-100,1,0,1,Defective product,Tier 1
+B-25933,207,-100,2,Clothing,Saree,1/4/2025,Shikhar,Maharashtra,Mumbai,2025-01,Q1,2025,₹200–500,-48.31,1,0,0,,Tier 1
+B-25934,105,33,6,Clothing,Saree,1/4/2025,Rahul,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,31.43,0,0,0,,Tier 2
+B-25935,162,20,3,Furniture,Chairs,1/4/2025,Sudhir,Nagaland,Kohima,2025-01,Q1,2025,Under ₹200,12.35,0,0,0,,Tier 3
+B-25935,150,32,3,Clothing,Hankerchief,1/4/2025,Sudhir,Nagaland,Kohima,2025-01,Q1,2025,Under ₹200,21.33,0,0,0,,Tier 3
+B-25935,1657,460,4,Furniture,Chairs,1/4/2025,Sudhir,Nagaland,Kohima,2025-01,Q1,2025,Above ₹1k,27.76,0,0,0,,Tier 3
+B-25936,61,25,4,Clothing,Saree,1/5/2025,Nikhil,Punjab,Chandigarh,2025-01,Q1,2025,Under ₹200,40.98,0,0,1,Poor product description,Tier 2
+B-25937,1101,352,3,Furniture,Bookcases,1/5/2025,Ankit,Haryana,Chandigarh,2025-01,Q1,2025,Above ₹1k,31.97,0,0,0,,Tier 2
+B-25938,61,1,2,Furniture,Furnishings,1/5/2025,Shikhar,Himachal Pradesh,Simla,2025-01,Q1,2025,Under ₹200,1.64,0,0,0,,Tier 3
+B-25938,59,25,3,Clothing,Stole,1/5/2025,Shikhar,Himachal Pradesh,Simla,2025-01,Q1,2025,Under ₹200,42.37,0,0,0,,Tier 3
+B-25939,61,18,2,Electronics,Accessories,1/5/2025,Vineet,Sikkim,Gangtok,2025-01,Q1,2025,Under ₹200,29.51,0,0,0,,Tier 3
+B-25939,136,41,3,Electronics,Accessories,1/5/2025,Vineet,Sikkim,Gangtok,2025-01,Q1,2025,Under ₹200,30.15,0,0,0,,Tier 3
+B-25939,469,33,4,Electronics,Electronic Games,1/5/2025,Vineet,Sikkim,Gangtok,2025-01,Q1,2025,₹200–500,7.04,0,0,0,,Tier 3
+B-25940,55,4,2,Clothing,Stole,1/6/2025,Vivek,Goa,Goa,2025-01,Q1,2025,Under ₹200,7.27,0,0,0,,Tier 3
+B-25940,13,3,2,Clothing,Hankerchief,1/6/2025,Vivek,Goa,Goa,2025-01,Q1,2025,Under ₹200,23.08,0,0,0,,Tier 3
+B-25940,46,0,4,Clothing,Leggings,1/6/2025,Vivek,Goa,Goa,2025-01,Q1,2025,Under ₹200,0,0,0,0,,Tier 3
+B-25941,177,41,4,Clothing,Shirt,1/7/2025,Jaideep,Nagaland,Kohima,2025-01,Q1,2025,Under ₹200,23.16,0,0,0,,Tier 3
+B-25942,646,-23,2,Electronics,Printers,1/8/2025,Ankur,Andhra Pradesh,Hyderabad,2025-01,Q1,2025,₹500–1k,-3.56,1,0,0,,Tier 1
+B-25943,48,20,4,Clothing,Stole,1/9/2025,Shardul,Gujarat,Ahmedabad,2025-01,Q1,2025,Under ₹200,41.67,0,0,1,Poor product description,Tier 1
+B-25943,26,7,4,Clothing,Hankerchief,1/9/2025,Shardul,Gujarat,Ahmedabad,2025-01,Q1,2025,Under ₹200,26.92,0,0,0,,Tier 1
+B-25943,149,15,3,Clothing,Saree,1/9/2025,Shardul,Gujarat,Ahmedabad,2025-01,Q1,2025,Under ₹200,10.07,0,0,1,Damaged in transit,Tier 1
+B-25943,1547,340,6,Electronics,Accessories,1/9/2025,Shardul,Gujarat,Ahmedabad,2025-01,Q1,2025,Above ₹1k,21.98,0,0,0,,Tier 1
+B-25943,137,38,5,Clothing,Hankerchief,1/9/2025,Shardul,Gujarat,Ahmedabad,2025-01,Q1,2025,Under ₹200,27.74,0,0,0,,Tier 1
+B-25944,169,38,3,Clothing,Saree,1/10/2025,Syed,Maharashtra,Pune,2025-01,Q1,2025,Under ₹200,22.49,0,0,1,Poor product description,Tier 1
+B-25945,245,10,2,Furniture,Bookcases,1/11/2025,Mhatre,Madhya Pradesh,Indore,2025-01,Q1,2025,₹200–500,4.08,0,0,0,,Tier 2
+B-25945,60,3,3,Clothing,Saree,1/11/2025,Mhatre,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,5,0,0,0,,Tier 2
+B-25945,63,14,2,Clothing,Shirt,1/11/2025,Mhatre,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,22.22,0,0,0,,Tier 2
+B-25945,765,-36,3,Electronics,Electronic Games,1/11/2025,Mhatre,Madhya Pradesh,Indore,2025-01,Q1,2025,₹500–1k,-4.71,1,0,0,,Tier 2
+B-25946,146,7,2,Electronics,Phones,1/12/2025,Saurabh,Andhra Pradesh,Hyderabad,2025-01,Q1,2025,Under ₹200,4.79,0,0,0,,Tier 1
+B-25947,290,35,6,Clothing,Hankerchief,1/13/2025,Chetan,Gujarat,Ahmedabad,2025-01,Q1,2025,₹200–500,12.07,0,0,0,,Tier 1
+B-25947,207,33,2,Electronics,Accessories,1/13/2025,Chetan,Gujarat,Ahmedabad,2025-01,Q1,2025,₹200–500,15.94,0,0,0,,Tier 1
+B-25948,152,23,3,Furniture,Furnishings,1/13/2025,Mukund,Maharashtra,Pune,2025-01,Q1,2025,Under ₹200,15.13,0,0,0,,Tier 1
+B-25949,24,11,3,Clothing,Hankerchief,1/13/2025,Shantanu,Maharashtra,Mumbai,2025-01,Q1,2025,Under ₹200,45.83,0,0,0,,Tier 1
+B-25949,140,57,2,Clothing,Trousers,1/13/2025,Shantanu,Maharashtra,Mumbai,2025-01,Q1,2025,Under ₹200,40.71,0,0,1,Poor product description,Tier 1
+B-25949,151,9,3,Clothing,Hankerchief,1/13/2025,Shantanu,Maharashtra,Mumbai,2025-01,Q1,2025,Under ₹200,5.96,0,0,0,,Tier 1
+B-25950,13,4,1,Clothing,Leggings,1/13/2025,Shruti,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,30.77,0,0,0,,Tier 2
+B-25950,54,27,2,Clothing,Stole,1/13/2025,Shruti,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,50,0,0,1,Wrong size,Tier 2
+B-25950,644,167,2,Electronics,Printers,1/13/2025,Shruti,Madhya Pradesh,Indore,2025-01,Q1,2025,₹500–1k,25.93,0,0,0,,Tier 2
+B-25950,261,13,6,Clothing,Shirt,1/13/2025,Shruti,Madhya Pradesh,Indore,2025-01,Q1,2025,₹200–500,4.98,0,0,0,,Tier 2
+B-25950,1622,95,5,Electronics,Printers,1/13/2025,Shruti,Madhya Pradesh,Indore,2025-01,Q1,2025,Above ₹1k,5.86,0,0,1,Poor product description,Tier 2
+B-25950,190,19,9,Furniture,Furnishings,1/13/2025,Shruti,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,10,0,0,0,,Tier 2
+B-25950,158,-29,10,Clothing,Hankerchief,1/13/2025,Shruti,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,-18.35,1,0,0,,Tier 2
+B-25950,136,-33,5,Clothing,Saree,1/13/2025,Shruti,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,-24.26,1,0,1,Wrong size,Tier 2
+B-25950,133,5,5,Clothing,Stole,1/13/2025,Shruti,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,3.76,0,0,0,,Tier 2
+B-25951,102,13,2,Clothing,Stole,1/13/2025,Jesal,West Bengal,Kolkata,2025-01,Q1,2025,Under ₹200,12.75,0,0,0,,Tier 1
+B-25951,50,14,1,Electronics,Electronic Games,1/13/2025,Jesal,West Bengal,Kolkata,2025-01,Q1,2025,Under ₹200,28,0,0,0,,Tier 1
+B-25951,111,11,9,Clothing,Hankerchief,1/13/2025,Jesal,West Bengal,Kolkata,2025-01,Q1,2025,Under ₹200,9.91,0,0,0,,Tier 1
+B-25951,120,23,5,Clothing,Stole,1/13/2025,Jesal,West Bengal,Kolkata,2025-01,Q1,2025,Under ₹200,19.17,0,0,0,,Tier 1
+B-25951,40,18,1,Electronics,Accessories,1/13/2025,Jesal,West Bengal,Kolkata,2025-01,Q1,2025,Under ₹200,45,0,0,0,,Tier 1
+B-25951,250,100,3,Clothing,Trousers,1/13/2025,Jesal,West Bengal,Kolkata,2025-01,Q1,2025,₹200–500,40,0,0,0,,Tier 1
+B-25951,89,29,2,Clothing,Stole,1/13/2025,Jesal,West Bengal,Kolkata,2025-01,Q1,2025,Under ₹200,32.58,0,0,0,,Tier 1
+B-25951,30,5,2,Clothing,Kurti,1/13/2025,Jesal,West Bengal,Kolkata,2025-01,Q1,2025,Under ₹200,16.67,0,0,0,,Tier 1
+B-25951,248,105,2,Electronics,Phones,1/13/2025,Jesal,West Bengal,Kolkata,2025-01,Q1,2025,₹200–500,42.34,0,0,0,,Tier 1
+B-25951,742,198,2,Furniture,Bookcases,1/13/2025,Jesal,West Bengal,Kolkata,2025-01,Q1,2025,₹500–1k,26.68,0,0,1,Damaged in transit,Tier 1
+B-25952,14,0,4,Clothing,Hankerchief,1/13/2025,Priyanka,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,0,0,0,0,,Tier 2
+B-25952,87,32,9,Clothing,Skirt,1/13/2025,Priyanka,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,36.78,0,0,1,Defective product,Tier 2
+B-25952,935,114,4,Electronics,Electronic Games,1/13/2025,Priyanka,Madhya Pradesh,Indore,2025-01,Q1,2025,₹500–1k,12.19,0,0,1,Changed mind,Tier 2
+B-25952,173,69,3,Furniture,Chairs,1/13/2025,Priyanka,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,39.88,0,0,0,,Tier 2
+B-25952,352,18,5,Clothing,Trousers,1/13/2025,Priyanka,Madhya Pradesh,Indore,2025-01,Q1,2025,₹200–500,5.11,0,0,0,,Tier 2
+B-25952,147,48,3,Clothing,Saree,1/13/2025,Priyanka,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,32.65,0,0,0,,Tier 2
+B-25952,44,14,3,Clothing,Hankerchief,1/13/2025,Priyanka,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,31.82,0,0,0,,Tier 2
+B-25953,22,-8,4,Clothing,Hankerchief,1/14/2025,Krutika,Andhra Pradesh,Hyderabad,2025-01,Q1,2025,Under ₹200,-36.36,1,0,1,Wrong size,Tier 1
+B-25953,188,-193,2,Electronics,Electronic Games,1/14/2025,Krutika,Andhra Pradesh,Hyderabad,2025-01,Q1,2025,Under ₹200,-102.66,1,0,0,,Tier 1
+B-25953,81,41,3,Clothing,Stole,1/14/2025,Krutika,Andhra Pradesh,Hyderabad,2025-01,Q1,2025,Under ₹200,50.62,0,0,0,,Tier 1
+B-25953,44,2,3,Clothing,Hankerchief,1/14/2025,Krutika,Andhra Pradesh,Hyderabad,2025-01,Q1,2025,Under ₹200,4.55,0,0,0,,Tier 1
+B-25953,116,22,1,Electronics,Accessories,1/14/2025,Krutika,Andhra Pradesh,Hyderabad,2025-01,Q1,2025,Under ₹200,18.97,0,0,0,,Tier 1
+B-25953,67,20,4,Clothing,T-Shirt,1/14/2025,Krutika,Andhra Pradesh,Hyderabad,2025-01,Q1,2025,Under ₹200,29.85,0,0,0,,Tier 1
+B-25953,744,119,6,Electronics,Printers,1/14/2025,Krutika,Andhra Pradesh,Hyderabad,2025-01,Q1,2025,₹500–1k,15.99,0,0,0,,Tier 1
+B-25953,1218,352,9,Furniture,Bookcases,1/14/2025,Krutika,Andhra Pradesh,Hyderabad,2025-01,Q1,2025,Above ₹1k,28.9,0,0,0,,Tier 1
+B-25953,87,36,5,Clothing,Stole,1/14/2025,Krutika,Andhra Pradesh,Hyderabad,2025-01,Q1,2025,Under ₹200,41.38,0,0,1,Wrong size,Tier 1
+B-25954,891,0,5,Clothing,Saree,1/14/2025,Trupti,Gujarat,Ahmedabad,2025-01,Q1,2025,₹500–1k,0,0,0,1,Poor product description,Tier 1
+B-25954,146,66,1,Electronics,Phones,1/14/2025,Trupti,Gujarat,Ahmedabad,2025-01,Q1,2025,Under ₹200,45.21,0,0,0,,Tier 1
+B-25954,44,10,3,Clothing,Stole,1/14/2025,Trupti,Gujarat,Ahmedabad,2025-01,Q1,2025,Under ₹200,22.73,0,0,1,Wrong size,Tier 1
+B-25954,27,0,2,Clothing,Leggings,1/14/2025,Trupti,Gujarat,Ahmedabad,2025-01,Q1,2025,Under ₹200,0,0,0,0,,Tier 1
+B-25954,48,11,2,Clothing,Shirt,1/14/2025,Trupti,Gujarat,Ahmedabad,2025-01,Q1,2025,Under ₹200,22.92,0,0,0,,Tier 1
+B-25954,189,60,4,Furniture,Furnishings,1/14/2025,Trupti,Gujarat,Ahmedabad,2025-01,Q1,2025,Under ₹200,31.75,0,0,0,,Tier 1
+B-25954,524,-25,2,Electronics,Electronic Games,1/14/2025,Trupti,Gujarat,Ahmedabad,2025-01,Q1,2025,₹500–1k,-4.77,1,0,0,,Tier 1
+B-25954,148,9,1,Electronics,Electronic Games,1/14/2025,Trupti,Gujarat,Ahmedabad,2025-01,Q1,2025,Under ₹200,6.08,0,0,0,,Tier 1
+B-25955,1716,309,7,Electronics,Accessories,1/16/2025,Soumya,Maharashtra,Pune,2025-01,Q1,2025,Above ₹1k,18.01,0,0,0,,Tier 1
+B-25955,45,8,4,Clothing,Skirt,1/16/2025,Soumya,Maharashtra,Pune,2025-01,Q1,2025,Under ₹200,17.78,0,0,0,,Tier 1
+B-25955,39,2,2,Clothing,Saree,1/16/2025,Soumya,Maharashtra,Pune,2025-01,Q1,2025,Under ₹200,5.13,0,0,0,,Tier 1
+B-25955,110,20,5,Clothing,Stole,1/16/2025,Soumya,Maharashtra,Pune,2025-01,Q1,2025,Under ₹200,18.18,0,0,0,,Tier 1
+B-25955,54,14,3,Clothing,T-Shirt,1/16/2025,Soumya,Maharashtra,Pune,2025-01,Q1,2025,Under ₹200,25.93,0,0,0,,Tier 1
+B-25955,954,95,3,Electronics,Printers,1/16/2025,Soumya,Maharashtra,Pune,2025-01,Q1,2025,₹500–1k,9.96,0,0,0,,Tier 1
+B-25955,2927,146,8,Furniture,Bookcases,1/16/2025,Soumya,Maharashtra,Pune,2025-01,Q1,2025,Above ₹1k,4.99,0,0,0,,Tier 1
+B-25955,294,62,9,Clothing,T-Shirt,1/16/2025,Soumya,Maharashtra,Pune,2025-01,Q1,2025,₹200–500,21.09,0,0,0,,Tier 1
+B-25955,200,13,5,Electronics,Phones,1/16/2025,Soumya,Maharashtra,Pune,2025-01,Q1,2025,Under ₹200,6.5,0,0,0,,Tier 1
+B-25956,89,-37,4,Clothing,Shirt,1/17/2025,Shreya,Maharashtra,Mumbai,2025-01,Q1,2025,Under ₹200,-41.57,1,0,0,,Tier 1
+B-25956,59,10,2,Clothing,Hankerchief,1/17/2025,Shreya,Maharashtra,Mumbai,2025-01,Q1,2025,Under ₹200,16.95,0,0,0,,Tier 1
+B-25956,33,10,3,Clothing,Hankerchief,1/17/2025,Shreya,Maharashtra,Mumbai,2025-01,Q1,2025,Under ₹200,30.3,0,0,1,Wrong size,Tier 1
+B-25956,474,56,4,Electronics,Phones,1/17/2025,Shreya,Maharashtra,Mumbai,2025-01,Q1,2025,₹200–500,11.81,0,0,1,Wrong size,Tier 1
+B-25956,140,28,2,Electronics,Phones,1/17/2025,Shreya,Maharashtra,Mumbai,2025-01,Q1,2025,Under ₹200,20,0,0,0,,Tier 1
+B-25957,147,73,3,Clothing,Stole,1/18/2025,Mahima,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,49.66,0,0,0,,Tier 2
+B-25957,16,2,1,Clothing,Saree,1/18/2025,Mahima,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,12.5,0,0,0,,Tier 2
+B-25957,1157,-13,9,Furniture,Bookcases,1/18/2025,Mahima,Madhya Pradesh,Indore,2025-01,Q1,2025,Above ₹1k,-1.12,1,0,0,,Tier 2
+B-25958,105,25,2,Clothing,Hankerchief,1/18/2025,Aparajita,West Bengal,Kolkata,2025-01,Q1,2025,Under ₹200,23.81,0,0,1,Late delivery,Tier 1
+B-25958,360,32,3,Clothing,Saree,1/18/2025,Aparajita,West Bengal,Kolkata,2025-01,Q1,2025,₹200–500,8.89,0,0,1,Poor product description,Tier 1
+B-25959,252,56,2,Electronics,Phones,1/18/2025,Muskan,Madhya Pradesh,Indore,2025-01,Q1,2025,₹200–500,22.22,0,0,0,,Tier 2
+B-25959,681,259,4,Furniture,Chairs,1/18/2025,Muskan,Madhya Pradesh,Indore,2025-01,Q1,2025,₹500–1k,38.03,0,0,0,,Tier 2
+B-25959,32,2,2,Clothing,Kurti,1/18/2025,Muskan,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,6.25,0,0,0,,Tier 2
+B-25959,132,49,3,Clothing,Shirt,1/18/2025,Muskan,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,37.12,0,0,0,,Tier 2
+B-25959,637,212,8,Electronics,Phones,1/18/2025,Muskan,Madhya Pradesh,Indore,2025-01,Q1,2025,₹500–1k,33.28,0,0,1,Defective product,Tier 2
+B-25959,429,17,3,Furniture,Chairs,1/18/2025,Muskan,Madhya Pradesh,Indore,2025-01,Q1,2025,₹200–500,3.96,0,0,0,,Tier 2
+B-25959,82,24,6,Clothing,Hankerchief,1/18/2025,Muskan,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,29.27,0,0,0,,Tier 2
+B-25959,23,8,2,Clothing,Hankerchief,1/18/2025,Muskan,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,34.78,0,0,1,Wrong size,Tier 2
+B-25960,171,-140,2,Furniture,Bookcases,1/18/2025,Shreya,Andhra Pradesh,Hyderabad,2025-01,Q1,2025,Under ₹200,-81.87,1,0,0,,Tier 1
+B-25961,34,-12,5,Clothing,Leggings,1/18/2025,Surbhi,Gujarat,Ahmedabad,2025-01,Q1,2025,Under ₹200,-35.29,1,0,0,,Tier 1
+B-25961,366,84,3,Furniture,Bookcases,1/18/2025,Surbhi,Gujarat,Ahmedabad,2025-01,Q1,2025,₹200–500,22.95,0,0,0,,Tier 1
+B-25961,26,3,3,Clothing,Skirt,1/18/2025,Surbhi,Gujarat,Ahmedabad,2025-01,Q1,2025,Under ₹200,11.54,0,0,0,,Tier 1
+B-25961,446,53,3,Electronics,Printers,1/18/2025,Surbhi,Gujarat,Ahmedabad,2025-01,Q1,2025,₹200–500,11.88,0,0,0,,Tier 1
+B-25961,48,16,3,Clothing,Shirt,1/18/2025,Surbhi,Gujarat,Ahmedabad,2025-01,Q1,2025,Under ₹200,33.33,0,0,1,Wrong size,Tier 1
+B-25961,34,10,3,Clothing,Skirt,1/18/2025,Surbhi,Gujarat,Ahmedabad,2025-01,Q1,2025,Under ₹200,29.41,0,0,0,,Tier 1
+B-25962,260,68,2,Electronics,Printers,1/19/2025,Tejeswini,Maharashtra,Pune,2025-01,Q1,2025,₹200–500,26.15,0,0,0,,Tier 1
+B-25962,312,62,1,Electronics,Electronic Games,1/19/2025,Tejeswini,Maharashtra,Pune,2025-01,Q1,2025,₹200–500,19.87,0,0,0,,Tier 1
+B-25962,544,-152,3,Furniture,Bookcases,1/19/2025,Tejeswini,Maharashtra,Pune,2025-01,Q1,2025,₹500–1k,-27.94,1,0,0,,Tier 1
+B-25963,53,8,3,Furniture,Furnishings,1/19/2025,Pratiksha,Maharashtra,Mumbai,2025-01,Q1,2025,Under ₹200,15.09,0,0,0,,Tier 1
+B-25964,199,0,4,Clothing,Stole,1/20/2025,Oshin,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,0,0,0,0,,Tier 2
+B-25964,89,6,5,Clothing,Saree,1/20/2025,Oshin,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,6.74,0,0,1,Changed mind,Tier 2
+B-25964,1270,546,11,Electronics,Electronic Games,1/20/2025,Oshin,Madhya Pradesh,Indore,2025-01,Q1,2025,Above ₹1k,42.99,0,0,1,Changed mind,Tier 2
+B-25964,346,108,3,Furniture,Chairs,1/20/2025,Oshin,Madhya Pradesh,Indore,2025-01,Q1,2025,₹200–500,31.21,0,0,0,,Tier 2
+B-25965,17,7,3,Clothing,Hankerchief,1/21/2025,Saloni,West Bengal,Kolkata,2025-01,Q1,2025,Under ₹200,41.18,0,0,1,Wrong size,Tier 1
+B-25966,510,234,6,Electronics,Electronic Games,1/21/2025,Soumya,Rajasthan,Udaipur,2025-01,Q1,2025,₹500–1k,45.88,0,0,0,,Tier 3
+B-25967,17,2,2,Clothing,Skirt,1/21/2025,Komal,Uttar Pradesh,Allahabad,2025-01,Q1,2025,Under ₹200,11.76,0,0,0,,Tier 3
+B-25967,119,-24,4,Furniture,Furnishings,1/21/2025,Komal,Uttar Pradesh,Allahabad,2025-01,Q1,2025,Under ₹200,-20.17,1,0,1,Defective product,Tier 3
+B-25967,229,59,9,Clothing,Saree,1/21/2025,Komal,Uttar Pradesh,Allahabad,2025-01,Q1,2025,₹200–500,25.76,0,0,0,,Tier 3
+B-25968,811,154,7,Electronics,Accessories,1/21/2025,Paromita,Punjab,Amritsar,2025-01,Q1,2025,₹500–1k,18.99,0,0,0,,Tier 3
+B-25969,720,43,2,Electronics,Printers,1/21/2025,Shreyshi,Gujarat,Surat,2025-01,Q1,2025,₹500–1k,5.97,0,0,0,,Tier 2
+B-25969,2452,191,7,Furniture,Bookcases,1/21/2025,Shreyshi,Gujarat,Surat,2025-01,Q1,2025,Above ₹1k,7.79,0,0,0,,Tier 2
+B-25969,171,17,6,Clothing,T-Shirt,1/21/2025,Shreyshi,Gujarat,Surat,2025-01,Q1,2025,Under ₹200,9.94,0,0,1,Wrong size,Tier 2
+B-25970,203,84,2,Electronics,Printers,1/22/2025,Rhea,Maharashtra,Mumbai,2025-01,Q1,2025,₹200–500,41.38,0,0,0,,Tier 1
+B-25970,742,198,2,Furniture,Bookcases,1/22/2025,Rhea,Maharashtra,Mumbai,2025-01,Q1,2025,₹500–1k,26.68,0,0,0,,Tier 1
+B-25970,111,9,4,Clothing,Stole,1/22/2025,Rhea,Maharashtra,Mumbai,2025-01,Q1,2025,Under ₹200,8.11,0,0,0,,Tier 1
+B-25970,365,107,3,Electronics,Phones,1/22/2025,Rhea,Maharashtra,Mumbai,2025-01,Q1,2025,₹200–500,29.32,0,0,1,Changed mind,Tier 1
+B-25971,244,83,2,Furniture,Bookcases,1/22/2025,Mitali,Madhya Pradesh,Indore,2025-01,Q1,2025,₹200–500,34.02,0,0,0,,Tier 2
+B-25972,115,47,2,Electronics,Accessories,1/23/2025,Jesslyn,Rajasthan,Udaipur,2025-01,Q1,2025,Under ₹200,40.87,0,0,0,,Tier 3
+B-25973,571,108,12,Clothing,Stole,1/24/2025,Seema,Uttar Pradesh,Allahabad,2025-01,Q1,2025,₹500–1k,18.91,0,0,1,Changed mind,Tier 3
+B-25973,398,111,8,Clothing,Hankerchief,1/24/2025,Seema,Uttar Pradesh,Allahabad,2025-01,Q1,2025,₹200–500,27.89,0,0,0,,Tier 3
+B-25973,79,39,2,Clothing,Shirt,1/24/2025,Seema,Uttar Pradesh,Allahabad,2025-01,Q1,2025,Under ₹200,49.37,0,0,0,,Tier 3
+B-25973,39,14,5,Clothing,Leggings,1/24/2025,Seema,Uttar Pradesh,Allahabad,2025-01,Q1,2025,Under ₹200,35.9,0,0,0,,Tier 3
+B-25973,4141,1698,13,Electronics,Printers,1/24/2025,Seema,Uttar Pradesh,Allahabad,2025-01,Q1,2025,Above ₹1k,41,0,0,1,Defective product,Tier 3
+B-25974,662,240,2,Furniture,Bookcases,1/25/2025,Manisha,Rajasthan,Udaipur,2025-01,Q1,2025,₹500–1k,36.25,0,0,0,,Tier 3
+B-25975,29,2,3,Clothing,Skirt,1/25/2025,Priyanka,Uttar Pradesh,Allahabad,2025-01,Q1,2025,Under ₹200,6.9,0,0,1,Wrong size,Tier 3
+B-25976,193,8,4,Clothing,T-Shirt,1/25/2025,Piyam,Punjab,Amritsar,2025-01,Q1,2025,Under ₹200,4.15,0,0,1,Wrong size,Tier 3
+B-25977,27,1,1,Clothing,Stole,1/27/2025,Aayushi,Gujarat,Surat,2025-01,Q1,2025,Under ₹200,3.7,0,0,0,,Tier 2
+B-25977,74,29,3,Clothing,Stole,1/27/2025,Aayushi,Gujarat,Surat,2025-01,Q1,2025,Under ₹200,39.19,0,0,0,,Tier 2
+B-25977,180,54,4,Clothing,T-Shirt,1/27/2025,Aayushi,Gujarat,Surat,2025-01,Q1,2025,Under ₹200,30,0,0,0,,Tier 2
+B-25978,1063,-175,4,Electronics,Electronic Games,1/27/2025,Parin,Maharashtra,Mumbai,2025-01,Q1,2025,Above ₹1k,-16.46,1,0,0,,Tier 1
+B-25978,341,160,7,Clothing,Stole,1/27/2025,Parin,Maharashtra,Mumbai,2025-01,Q1,2025,₹200–500,46.92,0,0,0,,Tier 1
+B-25979,560,44,3,Clothing,Saree,1/27/2025,Shivangi,Madhya Pradesh,Indore,2025-01,Q1,2025,₹500–1k,7.86,0,0,0,,Tier 2
+B-25979,57,27,2,Clothing,Shirt,1/27/2025,Shivangi,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,47.37,0,0,1,Late delivery,Tier 2
+B-25979,284,45,2,Furniture,Bookcases,1/27/2025,Shivangi,Madhya Pradesh,Indore,2025-01,Q1,2025,₹200–500,15.85,0,0,0,,Tier 2
+B-25979,12,1,2,Clothing,Hankerchief,1/27/2025,Shivangi,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,8.33,0,0,0,,Tier 2
+B-25979,82,27,3,Clothing,Kurti,1/27/2025,Shivangi,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,32.93,0,0,1,Wrong size,Tier 2
+B-25980,22,11,3,Clothing,Kurti,1/27/2025,Shweta,Rajasthan,Udaipur,2025-01,Q1,2025,Under ₹200,50,0,0,0,,Tier 3
+B-25981,42,13,3,Clothing,Leggings,1/28/2025,Amruta,Delhi,Delhi,2025-01,Q1,2025,Under ₹200,30.95,0,0,0,,Tier 1
+B-25981,54,12,3,Clothing,Saree,1/28/2025,Amruta,Delhi,Delhi,2025-01,Q1,2025,Under ₹200,22.22,0,0,1,Changed mind,Tier 1
+B-25981,62,8,2,Clothing,T-Shirt,1/28/2025,Amruta,Delhi,Delhi,2025-01,Q1,2025,Under ₹200,12.9,0,0,1,Poor product description,Tier 1
+B-25981,245,91,2,Furniture,Bookcases,1/28/2025,Amruta,Delhi,Delhi,2025-01,Q1,2025,₹200–500,37.14,0,0,0,,Tier 1
+B-25981,867,251,5,Electronics,Phones,1/28/2025,Amruta,Delhi,Delhi,2025-01,Q1,2025,₹500–1k,28.95,0,0,1,Defective product,Tier 1
+B-25981,48,2,3,Clothing,Stole,1/28/2025,Amruta,Delhi,Delhi,2025-01,Q1,2025,Under ₹200,4.17,0,0,0,,Tier 1
+B-25982,13,3,1,Clothing,Leggings,1/29/2025,Hemangi,Delhi,Delhi,2025-01,Q1,2025,Under ₹200,23.08,0,0,0,,Tier 1
+B-25983,230,5,2,Clothing,Saree,1/30/2025,Atul,Delhi,Delhi,2025-01,Q1,2025,₹200–500,2.17,0,0,0,,Tier 1
+B-25983,32,-12,1,Furniture,Chairs,1/30/2025,Atul,Delhi,Delhi,2025-01,Q1,2025,Under ₹200,-37.5,1,0,0,,Tier 1
+B-25983,161,-229,8,Furniture,Furnishings,1/30/2025,Atul,Delhi,Delhi,2025-01,Q1,2025,Under ₹200,-142.24,1,0,0,,Tier 1
+B-25983,50,-4,6,Clothing,T-Shirt,1/30/2025,Atul,Delhi,Delhi,2025-01,Q1,2025,Under ₹200,-8,1,0,1,Wrong size,Tier 1
+B-25983,561,118,5,Furniture,Bookcases,1/30/2025,Atul,Delhi,Delhi,2025-01,Q1,2025,₹500–1k,21.03,0,0,0,,Tier 1
+B-25984,304,97,6,Clothing,Stole,1/30/2025,Kajal,Delhi,Delhi,2025-01,Q1,2025,₹200–500,31.91,0,0,0,,Tier 1
+B-25985,197,20,4,Clothing,Kurti,1/31/2025,Ginny,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,10.15,0,0,1,Wrong size,Tier 2
+B-25985,108,26,4,Clothing,Shirt,1/31/2025,Ginny,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,24.07,0,0,0,,Tier 2
+B-25985,32,8,5,Clothing,Hankerchief,1/31/2025,Ginny,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,25,0,0,0,,Tier 2
+B-25985,44,11,4,Clothing,Stole,1/31/2025,Ginny,Madhya Pradesh,Indore,2025-01,Q1,2025,Under ₹200,25,0,0,0,,Tier 2
+B-25986,749,307,7,Furniture,Furnishings,1/31/2025,Shweta,Rajasthan,Udaipur,2025-01,Q1,2025,₹500–1k,40.99,0,0,0,,Tier 3
+B-25986,71,4,5,Clothing,Leggings,1/31/2025,Shweta,Rajasthan,Udaipur,2025-01,Q1,2025,Under ₹200,5.63,0,0,0,,Tier 3
+B-25986,487,-23,3,Electronics,Printers,1/31/2025,Shweta,Rajasthan,Udaipur,2025-01,Q1,2025,₹200–500,-4.72,1,0,0,,Tier 3
+B-25986,918,22,9,Electronics,Electronic Games,1/31/2025,Shweta,Rajasthan,Udaipur,2025-01,Q1,2025,₹500–1k,2.4,0,0,0,,Tier 3
+B-25987,299,0,6,Clothing,Stole,1/31/2025,Manjiri,Delhi,Delhi,2025-01,Q1,2025,₹200–500,0,0,0,0,,Tier 1
+B-25987,88,11,7,Clothing,Hankerchief,1/31/2025,Manjiri,Delhi,Delhi,2025-01,Q1,2025,Under ₹200,12.5,0,0,0,,Tier 1
+B-25988,79,24,9,Clothing,Skirt,1/31/2025,Nirja,Delhi,Delhi,2025-01,Q1,2025,Under ₹200,30.38,0,0,0,,Tier 1
+B-25989,44,14,3,Clothing,Hankerchief,2/1/2025,Anjali,Delhi,Delhi,2025-02,Q1,2025,Under ₹200,31.82,0,0,0,,Tier 1
+B-25989,10,5,1,Clothing,Stole,2/1/2025,Anjali,Delhi,Delhi,2025-02,Q1,2025,Under ₹200,50,0,0,1,Poor product description,Tier 1
+B-25989,42,15,1,Electronics,Accessories,2/1/2025,Anjali,Delhi,Delhi,2025-02,Q1,2025,Under ₹200,35.71,0,0,0,,Tier 1
+B-25989,330,81,1,Furniture,Bookcases,2/1/2025,Anjali,Delhi,Delhi,2025-02,Q1,2025,₹200–500,24.55,0,0,0,,Tier 1
+B-25989,338,41,7,Clothing,Hankerchief,2/1/2025,Anjali,Delhi,Delhi,2025-02,Q1,2025,₹200–500,12.13,0,0,1,Changed mind,Tier 1
+B-25990,71,32,3,Clothing,Saree,2/2/2025,Mugdha,Delhi,Delhi,2025-02,Q1,2025,Under ₹200,45.07,0,0,0,,Tier 1
+B-25991,188,13,7,Clothing,Shirt,2/3/2025,Mansi,Madhya Pradesh,Indore,2025-02,Q1,2025,Under ₹200,6.91,0,0,1,Poor product description,Tier 2
+B-25991,90,30,2,Furniture,Chairs,2/3/2025,Mansi,Madhya Pradesh,Indore,2025-02,Q1,2025,Under ₹200,33.33,0,0,0,,Tier 2
+B-25991,13,5,2,Clothing,Hankerchief,2/3/2025,Mansi,Madhya Pradesh,Indore,2025-02,Q1,2025,Under ₹200,38.46,0,0,0,,Tier 2
+B-25992,141,41,3,Clothing,Shirt,2/3/2025,Gaurav,Rajasthan,Udaipur,2025-02,Q1,2025,Under ₹200,29.08,0,0,1,Defective product,Tier 3
+B-25993,44,8,2,Clothing,Stole,2/3/2025,Harshal,Delhi,Delhi,2025-02,Q1,2025,Under ₹200,18.18,0,0,0,,Tier 1
+B-25993,610,208,3,Electronics,Printers,2/3/2025,Harshal,Delhi,Delhi,2025-02,Q1,2025,₹500–1k,34.1,0,0,0,,Tier 1
+B-25993,4363,305,5,Furniture,Tables,2/3/2025,Harshal,Delhi,Delhi,2025-02,Q1,2025,Above ₹1k,6.99,0,0,0,,Tier 1
+B-25993,414,199,3,Electronics,Phones,2/3/2025,Harshal,Delhi,Delhi,2025-02,Q1,2025,₹200–500,48.07,0,0,1,Wrong size,Tier 1
+B-25993,221,26,7,Furniture,Furnishings,2/3/2025,Harshal,Delhi,Delhi,2025-02,Q1,2025,₹200–500,11.76,0,0,0,,Tier 1
+B-25993,201,32,4,Furniture,Furnishings,2/3/2025,Harshal,Delhi,Delhi,2025-02,Q1,2025,₹200–500,15.92,0,0,0,,Tier 1
+B-25993,173,86,1,Electronics,Printers,2/3/2025,Harshal,Delhi,Delhi,2025-02,Q1,2025,Under ₹200,49.71,0,0,0,,Tier 1
+B-25994,196,-7,5,Electronics,Phones,2/3/2025,Omkar,Delhi,Delhi,2025-02,Q1,2025,Under ₹200,-3.57,1,0,0,,Tier 1
+B-25995,1314,342,3,Furniture,Bookcases,2/4/2025,Yohann,Delhi,Delhi,2025-02,Q1,2025,Above ₹1k,26.03,0,0,0,,Tier 1
+B-25996,62,6,6,Clothing,Skirt,2/4/2025,Prashant,Delhi,Delhi,2025-02,Q1,2025,Under ₹200,9.68,0,0,0,,Tier 1
+B-25996,31,2,2,Clothing,Hankerchief,2/4/2025,Prashant,Delhi,Delhi,2025-02,Q1,2025,Under ₹200,6.45,0,0,0,,Tier 1
+B-25996,217,72,2,Furniture,Furnishings,2/4/2025,Prashant,Delhi,Delhi,2025-02,Q1,2025,₹200–500,33.18,0,0,0,,Tier 1
+B-25996,286,140,6,Clothing,Shirt,2/4/2025,Prashant,Delhi,Delhi,2025-02,Q1,2025,₹200–500,48.95,0,0,1,Late delivery,Tier 1
+B-25996,333,50,2,Electronics,Phones,2/4/2025,Prashant,Delhi,Delhi,2025-02,Q1,2025,₹200–500,15.02,0,0,0,,Tier 1
+B-25996,47,1,2,Clothing,Stole,2/4/2025,Prashant,Delhi,Delhi,2025-02,Q1,2025,Under ₹200,2.13,0,0,0,,Tier 1
+B-25996,18,4,1,Clothing,Saree,2/4/2025,Prashant,Delhi,Delhi,2025-02,Q1,2025,Under ₹200,22.22,0,0,0,,Tier 1
+B-25997,16,6,3,Clothing,Hankerchief,2/4/2025,Yogesh,Madhya Pradesh,Indore,2025-02,Q1,2025,Under ₹200,37.5,0,0,0,,Tier 2
+B-25997,231,99,2,Electronics,Electronic Games,2/4/2025,Yogesh,Madhya Pradesh,Indore,2025-02,Q1,2025,₹200–500,42.86,0,0,0,,Tier 2
+B-25997,2292,127,7,Furniture,Bookcases,2/4/2025,Yogesh,Madhya Pradesh,Indore,2025-02,Q1,2025,Above ₹1k,5.54,0,0,0,,Tier 2
+B-25997,48,15,1,Clothing,Hankerchief,2/4/2025,Yogesh,Madhya Pradesh,Indore,2025-02,Q1,2025,Under ₹200,31.25,0,0,1,Changed mind,Tier 2
+B-25998,50,-28,5,Furniture,Furnishings,2/4/2025,Anmol,Rajasthan,Udaipur,2025-02,Q1,2025,Under ₹200,-56,1,0,0,,Tier 3
+B-25999,26,-17,1,Clothing,Stole,2/5/2025,Diwakar,Delhi,Delhi,2025-02,Q1,2025,Under ₹200,-65.38,1,0,0,,Tier 1
+B-25999,93,-65,4,Clothing,Stole,2/5/2025,Diwakar,Delhi,Delhi,2025-02,Q1,2025,Under ₹200,-69.89,1,0,1,Wrong size,Tier 1
+B-25999,152,-3,5,Clothing,Saree,2/5/2025,Diwakar,Delhi,Delhi,2025-02,Q1,2025,Under ₹200,-1.97,1,0,1,Received wrong item,Tier 1
+B-25999,51,-49,2,Electronics,Electronic Games,2/5/2025,Diwakar,Delhi,Delhi,2025-02,Q1,2025,Under ₹200,-96.08,1,0,0,,Tier 1
+B-25999,352,74,8,Clothing,Stole,2/5/2025,Diwakar,Delhi,Delhi,2025-02,Q1,2025,₹200–500,21.02,0,0,1,Poor product description,Tier 1
+B-25999,129,11,2,Electronics,Phones,2/5/2025,Diwakar,Delhi,Delhi,2025-02,Q1,2025,Under ₹200,8.53,0,0,0,,Tier 1
+B-25999,223,62,7,Clothing,Shirt,2/5/2025,Diwakar,Delhi,Delhi,2025-02,Q1,2025,₹200–500,27.8,0,0,0,,Tier 1
+B-25999,770,323,3,Electronics,Accessories,2/5/2025,Diwakar,Delhi,Delhi,2025-02,Q1,2025,₹500–1k,41.95,0,0,0,,Tier 1
+B-25999,222,74,5,Clothing,Hankerchief,2/5/2025,Diwakar,Delhi,Delhi,2025-02,Q1,2025,₹200–500,33.33,0,0,1,Poor product description,Tier 1
+B-25999,215,-30,2,Clothing,Saree,2/5/2025,Diwakar,Delhi,Delhi,2025-02,Q1,2025,₹200–500,-13.95,1,0,0,,Tier 1
+B-25999,109,40,1,Furniture,Furnishings,2/5/2025,Diwakar,Delhi,Delhi,2025-02,Q1,2025,Under ₹200,36.7,0,0,0,,Tier 1
+B-26000,43,9,4,Clothing,Skirt,2/6/2025,Shubham,Delhi,Delhi,2025-02,Q1,2025,Under ₹200,20.93,0,0,0,,Tier 1
+B-26000,676,151,3,Electronics,Printers,2/6/2025,Shubham,Delhi,Delhi,2025-02,Q1,2025,₹500–1k,22.34,0,0,0,,Tier 1
+B-26000,597,93,4,Furniture,Chairs,2/6/2025,Shubham,Delhi,Delhi,2025-02,Q1,2025,₹500–1k,15.58,0,0,0,,Tier 1
+B-26001,13,0,2,Clothing,Hankerchief,2/7/2025,Patil,Delhi,Delhi,2025-02,Q1,2025,Under ₹200,0,0,0,0,,Tier 1
+B-26001,149,17,4,Furniture,Furnishings,2/7/2025,Patil,Delhi,Delhi,2025-02,Q1,2025,Under ₹200,11.41,0,0,1,Damaged in transit,Tier 1
+B-26001,8,2,2,Clothing,Skirt,2/7/2025,Patil,Delhi,Delhi,2025-02,Q1,2025,Under ₹200,25,0,0,1,Changed mind,Tier 1
+B-26001,50,9,6,Clothing,Skirt,2/7/2025,Patil,Delhi,Delhi,2025-02,Q1,2025,Under ₹200,18,0,0,0,,Tier 1
+B-26002,80,22,3,Clothing,Stole,2/8/2025,Harsh,Delhi,Delhi,2025-02,Q1,2025,Under ₹200,27.5,0,0,0,,Tier 1
+B-26002,276,52,5,Clothing,Saree,2/8/2025,Harsh,Delhi,Delhi,2025-02,Q1,2025,₹200–500,18.84,0,0,0,,Tier 1
+B-26002,71,19,3,Clothing,T-Shirt,2/8/2025,Harsh,Delhi,Delhi,2025-02,Q1,2025,Under ₹200,26.76,0,0,0,,Tier 1
+B-26002,141,7,7,Clothing,Saree,2/8/2025,Harsh,Delhi,Delhi,2025-02,Q1,2025,Under ₹200,4.96,0,0,0,,Tier 1
+B-26002,113,28,2,Clothing,Saree,2/8/2025,Harsh,Delhi,Delhi,2025-02,Q1,2025,Under ₹200,24.78,0,0,0,,Tier 1
+B-26003,315,-8,3,Furniture,Chairs,2/8/2025,Hitesh,Madhya Pradesh,Bhopal,2025-02,Q1,2025,₹200–500,-2.54,1,0,0,,Tier 2
+B-26003,128,47,4,Clothing,Hankerchief,2/8/2025,Hitesh,Madhya Pradesh,Bhopal,2025-02,Q1,2025,Under ₹200,36.72,0,0,0,,Tier 2
+B-26003,652,13,6,Furniture,Furnishings,2/8/2025,Hitesh,Madhya Pradesh,Bhopal,2025-02,Q1,2025,₹500–1k,1.99,0,0,0,,Tier 2
+B-26003,114,41,6,Furniture,Furnishings,2/8/2025,Hitesh,Madhya Pradesh,Bhopal,2025-02,Q1,2025,Under ₹200,35.96,0,0,0,,Tier 2
+B-26003,79,16,3,Clothing,T-Shirt,2/8/2025,Hitesh,Madhya Pradesh,Bhopal,2025-02,Q1,2025,Under ₹200,20.25,0,0,0,,Tier 2
+B-26003,498,-116,4,Clothing,Saree,2/8/2025,Hitesh,Madhya Pradesh,Bhopal,2025-02,Q1,2025,₹200–500,-23.29,1,0,0,,Tier 2
+B-26003,1745,122,2,Furniture,Tables,2/8/2025,Hitesh,Madhya Pradesh,Bhopal,2025-02,Q1,2025,Above ₹1k,6.99,0,0,0,,Tier 2
+B-26003,17,2,2,Clothing,Skirt,2/8/2025,Hitesh,Madhya Pradesh,Bhopal,2025-02,Q1,2025,Under ₹200,11.76,0,0,1,Poor product description,Tier 2
+B-26004,147,44,3,Clothing,Saree,2/8/2025,Nandita,Rajasthan,Jaipur,2025-02,Q1,2025,Under ₹200,29.93,0,0,0,,Tier 2
+B-26004,162,73,2,Electronics,Electronic Games,2/8/2025,Nandita,Rajasthan,Jaipur,2025-02,Q1,2025,Under ₹200,45.06,0,0,0,,Tier 2
+B-26005,87,10,3,Clothing,Stole,2/8/2025,Parnavi,West Bengal,Kolkata,2025-02,Q1,2025,Under ₹200,11.49,0,0,0,,Tier 1
+B-26006,1301,573,5,Electronics,Accessories,2/9/2025,Arpita,Karnataka,Bangalore,2025-02,Q1,2025,Above ₹1k,44.04,0,0,0,,Tier 1
+B-26007,311,72,2,Furniture,Bookcases,2/9/2025,Shubham,Jammu and Kashmir,Kashmir,2025-02,Q1,2025,₹200–500,23.15,0,0,0,,Tier 3
+B-26008,22,4,1,Clothing,Stole,2/9/2025,Kalyani,Tamil Nadu,Chennai,2025-02,Q1,2025,Under ₹200,18.18,0,0,0,,Tier 1
+B-26008,206,51,4,Clothing,Hankerchief,2/9/2025,Kalyani,Tamil Nadu,Chennai,2025-02,Q1,2025,₹200–500,24.76,0,0,0,,Tier 1
+B-26008,57,24,5,Clothing,Leggings,2/9/2025,Kalyani,Tamil Nadu,Chennai,2025-02,Q1,2025,Under ₹200,42.11,0,0,0,,Tier 1
+B-26008,10,-1,1,Clothing,Saree,2/9/2025,Kalyani,Tamil Nadu,Chennai,2025-02,Q1,2025,Under ₹200,-10,1,0,0,,Tier 1
+B-26009,285,128,2,Electronics,Printers,2/10/2025,Komal,Uttar Pradesh,Lucknow,2025-02,Q1,2025,₹200–500,44.91,0,0,0,,Tier 2
+B-26009,195,12,9,Clothing,Shirt,2/10/2025,Komal,Uttar Pradesh,Lucknow,2025-02,Q1,2025,Under ₹200,6.15,0,0,1,Wrong size,Tier 2
+B-26010,527,26,3,Electronics,Electronic Games,2/11/2025,Kartikay,Bihar,Patna,2025-02,Q1,2025,₹500–1k,4.93,0,0,0,,Tier 2
+B-26010,29,3,2,Clothing,Stole,2/11/2025,Kartikay,Bihar,Patna,2025-02,Q1,2025,Under ₹200,10.34,0,0,0,,Tier 2
+B-26010,85,13,2,Clothing,Shirt,2/11/2025,Kartikay,Bihar,Patna,2025-02,Q1,2025,Under ₹200,15.29,0,0,0,,Tier 2
+B-26010,18,2,3,Clothing,Hankerchief,2/11/2025,Kartikay,Bihar,Patna,2025-02,Q1,2025,Under ₹200,11.11,0,0,1,Wrong size,Tier 2
+B-26010,176,-13,5,Furniture,Furnishings,2/11/2025,Kartikay,Bihar,Patna,2025-02,Q1,2025,Under ₹200,-7.39,1,0,0,,Tier 2
+B-26010,55,3,3,Clothing,T-Shirt,2/11/2025,Kartikay,Bihar,Patna,2025-02,Q1,2025,Under ₹200,5.45,0,0,1,Late delivery,Tier 2
+B-26011,93,44,2,Clothing,Stole,2/12/2025,Bharat,Gujarat,Ahmedabad,2025-02,Q1,2025,Under ₹200,47.31,0,0,0,,Tier 1
+B-26012,21,8,2,Clothing,Saree,2/13/2025,Pearl,Maharashtra,Pune,2025-02,Q1,2025,Under ₹200,38.1,0,0,0,,Tier 1
+B-26013,29,10,3,Clothing,Skirt,2/13/2025,Jahan,Madhya Pradesh,Bhopal,2025-02,Q1,2025,Under ₹200,34.48,0,0,0,,Tier 2
+B-26014,406,97,7,Furniture,Chairs,2/13/2025,Divsha,Rajasthan,Jaipur,2025-02,Q1,2025,₹200–500,23.89,0,0,0,,Tier 2
+B-26014,278,39,5,Furniture,Chairs,2/13/2025,Divsha,Rajasthan,Jaipur,2025-02,Q1,2025,₹200–500,14.03,0,0,0,,Tier 2
+B-26015,128,55,1,Clothing,Saree,2/14/2025,Kasheen,West Bengal,Kolkata,2025-02,Q1,2025,Under ₹200,42.97,0,0,1,Wrong size,Tier 1
+B-26016,74,9,3,Clothing,Shirt,2/14/2025,Hazel,Karnataka,Bangalore,2025-02,Q1,2025,Under ₹200,12.16,0,0,0,,Tier 1
+B-26016,202,4,4,Clothing,Hankerchief,2/14/2025,Hazel,Karnataka,Bangalore,2025-02,Q1,2025,₹200–500,1.98,0,0,0,,Tier 1
+B-26016,429,61,3,Electronics,Electronic Games,2/14/2025,Hazel,Karnataka,Bangalore,2025-02,Q1,2025,₹200–500,14.22,0,0,0,,Tier 1
+B-26016,134,-13,3,Electronics,Electronic Games,2/14/2025,Hazel,Karnataka,Bangalore,2025-02,Q1,2025,Under ₹200,-9.7,1,0,0,,Tier 1
+B-26017,78,7,1,Furniture,Chairs,2/14/2025,Sonakshi,Jammu and Kashmir,Kashmir,2025-02,Q1,2025,Under ₹200,8.97,0,0,0,,Tier 3
+B-26018,326,107,3,Furniture,Furnishings,2/14/2025,Aarushi,Tamil Nadu,Chennai,2025-02,Q1,2025,₹200–500,32.82,0,0,0,,Tier 1
+B-26018,61,8,4,Clothing,Hankerchief,2/14/2025,Aarushi,Tamil Nadu,Chennai,2025-02,Q1,2025,Under ₹200,13.11,0,0,1,Wrong size,Tier 1
+B-26019,585,175,13,Clothing,T-Shirt,2/15/2025,Jitesh,Uttar Pradesh,Lucknow,2025-02,Q1,2025,₹500–1k,29.91,0,0,1,Defective product,Tier 2
+B-26020,319,102,6,Electronics,Accessories,2/16/2025,Yogesh,Bihar,Patna,2025-02,Q1,2025,₹200–500,31.97,0,0,0,,Tier 2
+B-26021,122,59,7,Furniture,Furnishings,2/17/2025,Anita,Kerala ,Thiruvananthapuram,2025-02,Q1,2025,Under ₹200,48.36,0,0,0,,Tier 3
+B-26021,49,21,1,Clothing,Stole,2/17/2025,Anita,Kerala ,Thiruvananthapuram,2025-02,Q1,2025,Under ₹200,42.86,0,0,0,,Tier 3
+B-26021,21,-12,3,Clothing,Hankerchief,2/17/2025,Anita,Kerala ,Thiruvananthapuram,2025-02,Q1,2025,Under ₹200,-57.14,1,0,0,,Tier 3
+B-26022,1824,-1303,8,Electronics,Phones,2/18/2025,Shrichand,Punjab,Chandigarh,2025-02,Q1,2025,Above ₹1k,-71.44,1,0,1,Poor product description,Tier 2
+B-26023,1117,447,10,Furniture,Bookcases,2/19/2025,Mukesh,Haryana,Chandigarh,2025-02,Q1,2025,Above ₹1k,40.02,0,0,0,,Tier 2
+B-26023,29,0,3,Furniture,Furnishings,2/19/2025,Mukesh,Haryana,Chandigarh,2025-02,Q1,2025,Under ₹200,0,0,0,0,,Tier 2
+B-26023,66,22,3,Clothing,Stole,2/19/2025,Mukesh,Haryana,Chandigarh,2025-02,Q1,2025,Under ₹200,33.33,0,0,0,,Tier 2
+B-26023,59,21,2,Clothing,Stole,2/19/2025,Mukesh,Haryana,Chandigarh,2025-02,Q1,2025,Under ₹200,35.59,0,0,1,Poor product description,Tier 2
+B-26024,168,18,6,Clothing,Stole,2/19/2025,Vandana,Himachal Pradesh,Simla,2025-02,Q1,2025,Under ₹200,10.71,0,0,0,,Tier 3
+B-26025,155,5,3,Clothing,Stole,2/19/2025,Bhavna,Sikkim,Gangtok,2025-02,Q1,2025,Under ₹200,3.23,0,0,1,Late delivery,Tier 3
+B-26025,32,1,2,Clothing,Stole,2/19/2025,Bhavna,Sikkim,Gangtok,2025-02,Q1,2025,Under ₹200,3.12,0,0,0,,Tier 3
+B-26025,41,19,5,Clothing,Hankerchief,2/19/2025,Bhavna,Sikkim,Gangtok,2025-02,Q1,2025,Under ₹200,46.34,0,0,1,Wrong size,Tier 3
+B-26026,255,76,9,Clothing,Hankerchief,2/19/2025,Kanak,Goa,Goa,2025-02,Q1,2025,₹200–500,29.8,0,0,0,,Tier 3
+B-26026,25,2,3,Clothing,Kurti,2/19/2025,Kanak,Goa,Goa,2025-02,Q1,2025,Under ₹200,8,0,0,0,,Tier 3
+B-26027,54,8,4,Clothing,T-Shirt,2/20/2025,Sagar,Nagaland,Kohima,2025-02,Q1,2025,Under ₹200,14.81,0,0,0,,Tier 3
+B-26028,77,36,2,Clothing,Shirt,2/20/2025,Manju,Andhra Pradesh,Hyderabad,2025-02,Q1,2025,Under ₹200,46.75,0,0,1,Wrong size,Tier 1
+B-26028,115,0,1,Electronics,Accessories,2/20/2025,Manju,Andhra Pradesh,Hyderabad,2025-02,Q1,2025,Under ₹200,0,0,0,1,Defective product,Tier 1
+B-26028,1272,547,2,Electronics,Phones,2/20/2025,Manju,Andhra Pradesh,Hyderabad,2025-02,Q1,2025,Above ₹1k,43,0,0,0,,Tier 1
+B-26029,21,10,1,Clothing,T-Shirt,2/20/2025,Ramesh,Gujarat,Ahmedabad,2025-02,Q1,2025,Under ₹200,47.62,0,0,0,,Tier 1
+B-26030,92,5,6,Clothing,Hankerchief,2/21/2025,Sarita,Maharashtra,Pune,2025-02,Q1,2025,Under ₹200,5.43,0,0,0,,Tier 1
+B-26030,11,5,1,Clothing,Skirt,2/21/2025,Sarita,Maharashtra,Pune,2025-02,Q1,2025,Under ₹200,45.45,0,0,0,,Tier 1
+B-26030,221,35,4,Electronics,Accessories,2/21/2025,Sarita,Maharashtra,Pune,2025-02,Q1,2025,₹200–500,15.84,0,0,0,,Tier 1
+B-26030,50,25,5,Clothing,Stole,2/21/2025,Sarita,Maharashtra,Pune,2025-02,Q1,2025,Under ₹200,50,0,0,0,,Tier 1
+B-26030,89,36,3,Clothing,Shirt,2/21/2025,Sarita,Maharashtra,Pune,2025-02,Q1,2025,Under ₹200,40.45,0,0,0,,Tier 1
+B-26030,291,93,2,Electronics,Printers,2/21/2025,Sarita,Maharashtra,Pune,2025-02,Q1,2025,₹200–500,31.96,0,0,1,Damaged in transit,Tier 1
+B-26031,67,9,4,Clothing,Leggings,2/22/2025,Deepak,Madhya Pradesh,Bhopal,2025-02,Q1,2025,Under ₹200,13.43,0,0,0,,Tier 2
+B-26032,47,15,5,Clothing,Saree,2/22/2025,Monisha,Rajasthan,Jaipur,2025-02,Q1,2025,Under ₹200,31.91,0,0,1,Poor product description,Tier 2
+B-26033,774,170,3,Electronics,Accessories,2/22/2025,Atharv,West Bengal,Kolkata,2025-02,Q1,2025,₹500–1k,21.96,0,0,0,,Tier 1
+B-26033,143,32,1,Furniture,Bookcases,2/22/2025,Atharv,West Bengal,Kolkata,2025-02,Q1,2025,Under ₹200,22.38,0,0,0,,Tier 1
+B-26033,111,35,5,Clothing,Shirt,2/22/2025,Atharv,West Bengal,Kolkata,2025-02,Q1,2025,Under ₹200,31.53,0,0,1,Wrong size,Tier 1
+B-26034,425,183,5,Electronics,Accessories,2/23/2025,Vini,Karnataka,Bangalore,2025-02,Q1,2025,₹200–500,43.06,0,0,0,,Tier 1
+B-26035,291,119,11,Clothing,Saree,2/23/2025,Pinky,Jammu and Kashmir,Kashmir,2025-02,Q1,2025,₹200–500,40.89,0,0,0,,Tier 3
+B-26035,520,151,3,Electronics,Phones,2/23/2025,Pinky,Jammu and Kashmir,Kashmir,2025-02,Q1,2025,₹500–1k,29.04,0,0,0,,Tier 3
+B-26035,369,15,3,Electronics,Electronic Games,2/23/2025,Pinky,Jammu and Kashmir,Kashmir,2025-02,Q1,2025,₹200–500,4.07,0,0,0,,Tier 3
+B-26036,341,44,7,Furniture,Furnishings,2/23/2025,Bhishm,Maharashtra,Mumbai,2025-02,Q1,2025,₹200–500,12.9,0,0,1,Damaged in transit,Tier 1
+B-26037,171,68,7,Clothing,Stole,2/23/2025,Hitika,Madhya Pradesh,Indore,2025-02,Q1,2025,Under ₹200,39.77,0,0,0,,Tier 2
+B-26038,41,19,2,Clothing,T-Shirt,2/24/2025,Pooja,Bihar,Patna,2025-02,Q1,2025,Under ₹200,46.34,0,0,0,,Tier 2
+B-26038,130,61,3,Clothing,Shirt,2/24/2025,Pooja,Bihar,Patna,2025-02,Q1,2025,Under ₹200,46.92,0,0,1,Changed mind,Tier 2
+B-26038,52,14,2,Clothing,Stole,2/24/2025,Pooja,Bihar,Patna,2025-02,Q1,2025,Under ₹200,26.92,0,0,0,,Tier 2
+B-26038,30,6,1,Clothing,T-Shirt,2/24/2025,Pooja,Bihar,Patna,2025-02,Q1,2025,Under ₹200,20,0,0,1,Changed mind,Tier 2
+B-26039,83,34,5,Clothing,Shirt,2/25/2025,Hemant,Kerala ,Thiruvananthapuram,2025-02,Q1,2025,Under ₹200,40.96,0,0,1,Damaged in transit,Tier 3
+B-26040,38,9,2,Clothing,Stole,2/26/2025,Sahil,Punjab,Chandigarh,2025-02,Q1,2025,Under ₹200,23.68,0,0,0,,Tier 2
+B-26040,113,24,4,Clothing,Hankerchief,2/26/2025,Sahil,Punjab,Chandigarh,2025-02,Q1,2025,Under ₹200,21.24,0,0,1,Wrong size,Tier 2
+B-26040,833,93,3,Clothing,Trousers,2/26/2025,Sahil,Punjab,Chandigarh,2025-02,Q1,2025,₹500–1k,11.16,0,0,0,,Tier 2
+B-26041,176,-28,5,Furniture,Furnishings,2/27/2025,Ritu,Haryana,Chandigarh,2025-02,Q1,2025,Under ₹200,-15.91,1,0,0,,Tier 2
+B-26042,36,15,3,Clothing,Stole,2/28/2025,Manish,Himachal Pradesh,Simla,2025-02,Q1,2025,Under ₹200,41.67,0,0,0,,Tier 3
+B-26043,185,48,4,Clothing,Stole,3/1/2025,Amit,Sikkim,Gangtok,2025-03,Q1,2025,Under ₹200,25.95,0,0,1,Changed mind,Tier 3
+B-26043,62,28,5,Clothing,Hankerchief,3/1/2025,Amit,Sikkim,Gangtok,2025-03,Q1,2025,Under ₹200,45.16,0,0,1,Defective product,Tier 3
+B-26043,79,5,6,Clothing,Hankerchief,3/1/2025,Amit,Sikkim,Gangtok,2025-03,Q1,2025,Under ₹200,6.33,0,0,1,Changed mind,Tier 3
+B-26043,30,12,3,Clothing,Skirt,3/1/2025,Amit,Sikkim,Gangtok,2025-03,Q1,2025,Under ₹200,40,0,0,0,,Tier 3
+B-26043,122,50,7,Clothing,Stole,3/1/2025,Amit,Sikkim,Gangtok,2025-03,Q1,2025,Under ₹200,40.98,0,0,0,,Tier 3
+B-26044,28,10,3,Clothing,Skirt,3/2/2025,Sanjay,Goa,Goa,2025-03,Q1,2025,Under ₹200,35.71,0,0,1,Poor product description,Tier 3
+B-26045,302,75,6,Furniture,Furnishings,3/3/2025,Nidhi,Nagaland,Kohima,2025-03,Q1,2025,₹200–500,24.83,0,0,0,,Tier 3
+B-26045,376,0,7,Clothing,Stole,3/3/2025,Nidhi,Nagaland,Kohima,2025-03,Q1,2025,₹200–500,0,0,0,1,Changed mind,Tier 3
+B-26045,179,77,1,Clothing,Saree,3/3/2025,Nidhi,Nagaland,Kohima,2025-03,Q1,2025,Under ₹200,43.02,0,0,0,,Tier 3
+B-26045,27,5,1,Clothing,Stole,3/3/2025,Nidhi,Nagaland,Kohima,2025-03,Q1,2025,Under ₹200,18.52,0,0,0,,Tier 3
+B-26046,32,3,8,Clothing,Hankerchief,3/4/2025,Nishi,Maharashtra,Mumbai,2025-03,Q1,2025,Under ₹200,9.38,0,0,0,,Tier 1
+B-26047,55,12,5,Clothing,Skirt,3/4/2025,Ashmi,Madhya Pradesh,Indore,2025-03,Q1,2025,Under ₹200,21.82,0,0,0,,Tier 2
+B-26048,163,81,2,Electronics,Accessories,3/4/2025,Parth,Maharashtra,Pune,2025-03,Q1,2025,Under ₹200,49.69,0,0,0,,Tier 1
+B-26048,401,13,6,Furniture,Chairs,3/4/2025,Parth,Maharashtra,Pune,2025-03,Q1,2025,₹200–500,3.24,0,0,0,,Tier 1
+B-26048,1461,202,5,Furniture,Tables,3/4/2025,Parth,Maharashtra,Pune,2025-03,Q1,2025,Above ₹1k,13.83,0,0,0,,Tier 1
+B-26048,1104,209,4,Clothing,Trousers,3/4/2025,Parth,Maharashtra,Pune,2025-03,Q1,2025,Above ₹1k,18.93,0,0,1,Poor product description,Tier 1
+B-26049,100,28,2,Clothing,Hankerchief,3/5/2025,Lisha,Madhya Pradesh,Bhopal,2025-03,Q1,2025,Under ₹200,28,0,0,0,,Tier 2
+B-26050,325,32,7,Clothing,T-Shirt,3/6/2025,Paridhi,Rajasthan,Jaipur,2025-03,Q1,2025,₹200–500,9.85,0,0,0,,Tier 2
+B-26050,169,55,4,Clothing,Saree,3/6/2025,Paridhi,Rajasthan,Jaipur,2025-03,Q1,2025,Under ₹200,32.54,0,0,0,,Tier 2
+B-26050,487,143,4,Electronics,Phones,3/6/2025,Paridhi,Rajasthan,Jaipur,2025-03,Q1,2025,₹200–500,29.36,0,0,0,,Tier 2
+B-26050,166,27,2,Electronics,Accessories,3/6/2025,Paridhi,Rajasthan,Jaipur,2025-03,Q1,2025,Under ₹200,16.27,0,0,0,,Tier 2
+B-26050,79,32,3,Clothing,Saree,3/6/2025,Paridhi,Rajasthan,Jaipur,2025-03,Q1,2025,Under ₹200,40.51,0,0,0,,Tier 2
+B-26050,32,6,3,Clothing,Shirt,3/6/2025,Paridhi,Rajasthan,Jaipur,2025-03,Q1,2025,Under ₹200,18.75,0,0,0,,Tier 2
+B-26050,38,9,2,Clothing,Stole,3/6/2025,Paridhi,Rajasthan,Jaipur,2025-03,Q1,2025,Under ₹200,23.68,0,0,1,Wrong size,Tier 2
+B-26050,284,44,6,Clothing,Hankerchief,3/6/2025,Paridhi,Rajasthan,Jaipur,2025-03,Q1,2025,₹200–500,15.49,0,0,1,Defective product,Tier 2
+B-26050,382,92,2,Electronics,Printers,3/6/2025,Paridhi,Rajasthan,Jaipur,2025-03,Q1,2025,₹200–500,24.08,0,0,0,,Tier 2
+B-26051,184,85,6,Clothing,T-Shirt,3/7/2025,Parishi,West Bengal,Kolkata,2025-03,Q1,2025,Under ₹200,46.2,0,0,1,Received wrong item,Tier 1
+B-26051,676,195,5,Furniture,Bookcases,3/7/2025,Parishi,West Bengal,Kolkata,2025-03,Q1,2025,₹500–1k,28.85,0,0,0,,Tier 1
+B-26051,669,74,5,Furniture,Bookcases,3/7/2025,Parishi,West Bengal,Kolkata,2025-03,Q1,2025,₹500–1k,11.06,0,0,0,,Tier 1
+B-26051,80,22,3,Clothing,Stole,3/7/2025,Parishi,West Bengal,Kolkata,2025-03,Q1,2025,Under ₹200,27.5,0,0,0,,Tier 1
+B-26051,216,50,4,Clothing,Stole,3/7/2025,Parishi,West Bengal,Kolkata,2025-03,Q1,2025,₹200–500,23.15,0,0,0,,Tier 1
+B-26051,85,24,10,Clothing,Hankerchief,3/7/2025,Parishi,West Bengal,Kolkata,2025-03,Q1,2025,Under ₹200,28.24,0,0,1,Late delivery,Tier 1
+B-26051,382,119,2,Clothing,Saree,3/7/2025,Parishi,West Bengal,Kolkata,2025-03,Q1,2025,₹200–500,31.15,0,0,0,,Tier 1
+B-26051,490,88,2,Electronics,Accessories,3/7/2025,Parishi,West Bengal,Kolkata,2025-03,Q1,2025,₹200–500,17.96,0,0,0,,Tier 1
+B-26051,1337,147,7,Electronics,Printers,3/7/2025,Parishi,West Bengal,Kolkata,2025-03,Q1,2025,Above ₹1k,10.99,0,0,0,,Tier 1
+B-26051,600,102,5,Electronics,Electronic Games,3/7/2025,Parishi,West Bengal,Kolkata,2025-03,Q1,2025,₹500–1k,17,0,0,0,,Tier 1
+B-26052,78,28,6,Clothing,Kurti,3/8/2025,Ajay,Karnataka,Bangalore,2025-03,Q1,2025,Under ₹200,35.9,0,0,0,,Tier 1
+B-26052,101,16,4,Clothing,T-Shirt,3/8/2025,Ajay,Karnataka,Bangalore,2025-03,Q1,2025,Under ₹200,15.84,0,0,1,Wrong size,Tier 1
+B-26052,145,0,3,Clothing,Saree,3/8/2025,Ajay,Karnataka,Bangalore,2025-03,Q1,2025,Under ₹200,0,0,0,0,,Tier 1
+B-26052,148,23,4,Clothing,Kurti,3/8/2025,Ajay,Karnataka,Bangalore,2025-03,Q1,2025,Under ₹200,15.54,0,0,0,,Tier 1
+B-26052,15,1,1,Clothing,Shirt,3/8/2025,Ajay,Karnataka,Bangalore,2025-03,Q1,2025,Under ₹200,6.67,0,0,0,,Tier 1
+B-26052,25,7,2,Clothing,Stole,3/8/2025,Ajay,Karnataka,Bangalore,2025-03,Q1,2025,Under ₹200,28,0,0,1,Wrong size,Tier 1
+B-26052,774,170,3,Electronics,Accessories,3/8/2025,Ajay,Karnataka,Bangalore,2025-03,Q1,2025,₹500–1k,21.96,0,0,0,,Tier 1
+B-26053,17,1,2,Clothing,Skirt,3/9/2025,Kirti,Jammu and Kashmir,Kashmir,2025-03,Q1,2025,Under ₹200,5.88,0,0,1,Wrong size,Tier 3
+B-26053,246,61,2,Furniture,Bookcases,3/9/2025,Kirti,Jammu and Kashmir,Kashmir,2025-03,Q1,2025,₹200–500,24.8,0,0,1,Damaged in transit,Tier 3
+B-26053,425,208,7,Clothing,Saree,3/9/2025,Kirti,Jammu and Kashmir,Kashmir,2025-03,Q1,2025,₹200–500,48.94,0,0,1,Changed mind,Tier 3
+B-26053,93,31,3,Electronics,Accessories,3/9/2025,Kirti,Jammu and Kashmir,Kashmir,2025-03,Q1,2025,Under ₹200,33.33,0,0,0,,Tier 3
+B-26053,594,89,3,Furniture,Bookcases,3/9/2025,Kirti,Jammu and Kashmir,Kashmir,2025-03,Q1,2025,₹500–1k,14.98,0,0,0,,Tier 3
+B-26053,85,2,6,Clothing,Stole,3/9/2025,Kirti,Jammu and Kashmir,Kashmir,2025-03,Q1,2025,Under ₹200,2.35,0,0,0,,Tier 3
+B-26053,27,6,3,Clothing,Skirt,3/9/2025,Kirti,Jammu and Kashmir,Kashmir,2025-03,Q1,2025,Under ₹200,22.22,0,0,0,,Tier 3
+B-26053,120,1,1,Furniture,Chairs,3/9/2025,Kirti,Jammu and Kashmir,Kashmir,2025-03,Q1,2025,Under ₹200,0.83,0,0,0,,Tier 3
+B-26053,162,55,3,Clothing,Stole,3/9/2025,Kirti,Jammu and Kashmir,Kashmir,2025-03,Q1,2025,Under ₹200,33.95,0,0,0,,Tier 3
+B-26054,246,98,5,Clothing,Hankerchief,3/10/2025,Mayank,Maharashtra,Mumbai,2025-03,Q1,2025,₹200–500,39.84,0,0,0,,Tier 1
+B-26054,88,20,2,Clothing,Saree,3/10/2025,Mayank,Maharashtra,Mumbai,2025-03,Q1,2025,Under ₹200,22.73,0,0,0,,Tier 1
+B-26054,88,19,2,Clothing,Shirt,3/10/2025,Mayank,Maharashtra,Mumbai,2025-03,Q1,2025,Under ₹200,21.59,0,0,1,Wrong size,Tier 1
+B-26054,139,21,3,Electronics,Accessories,3/10/2025,Mayank,Maharashtra,Mumbai,2025-03,Q1,2025,Under ₹200,15.11,0,0,0,,Tier 1
+B-26054,139,36,3,Clothing,Stole,3/10/2025,Mayank,Maharashtra,Mumbai,2025-03,Q1,2025,Under ₹200,25.9,0,0,0,,Tier 1
+B-26054,138,11,5,Clothing,Stole,3/10/2025,Mayank,Maharashtra,Mumbai,2025-03,Q1,2025,Under ₹200,7.97,0,0,0,,Tier 1
+B-26054,156,23,3,Clothing,Stole,3/10/2025,Mayank,Maharashtra,Mumbai,2025-03,Q1,2025,Under ₹200,14.74,0,0,0,,Tier 1
+B-26054,559,174,2,Electronics,Electronic Games,3/10/2025,Mayank,Maharashtra,Mumbai,2025-03,Q1,2025,₹500–1k,31.13,0,0,0,,Tier 1
+B-26055,227,48,5,Clothing,Stole,3/10/2025,Yaanvi,Madhya Pradesh,Indore,2025-03,Q1,2025,₹200–500,21.15,0,0,0,,Tier 2
+B-26055,5729,64,14,Furniture,Chairs,3/10/2025,Yaanvi,Madhya Pradesh,Indore,2025-03,Q1,2025,Above ₹1k,1.12,0,0,0,,Tier 2
+B-26055,94,27,2,Clothing,T-Shirt,3/10/2025,Yaanvi,Madhya Pradesh,Indore,2025-03,Q1,2025,Under ₹200,28.72,0,0,0,,Tier 2
+B-26055,213,4,14,Clothing,Shirt,3/10/2025,Yaanvi,Madhya Pradesh,Indore,2025-03,Q1,2025,₹200–500,1.88,0,0,1,Defective product,Tier 2
+B-26055,250,-12,2,Electronics,Printers,3/10/2025,Yaanvi,Madhya Pradesh,Indore,2025-03,Q1,2025,₹200–500,-4.8,1,0,0,,Tier 2
+B-26055,43,11,1,Clothing,Saree,3/10/2025,Yaanvi,Madhya Pradesh,Indore,2025-03,Q1,2025,Under ₹200,25.58,0,0,0,,Tier 2
+B-26055,1218,420,8,Furniture,Bookcases,3/10/2025,Yaanvi,Madhya Pradesh,Indore,2025-03,Q1,2025,Above ₹1k,34.48,0,0,0,,Tier 2
+B-26055,671,114,9,Electronics,Phones,3/10/2025,Yaanvi,Madhya Pradesh,Indore,2025-03,Q1,2025,₹500–1k,16.99,0,0,0,,Tier 2
+B-26055,57,7,2,Clothing,Shirt,3/10/2025,Yaanvi,Madhya Pradesh,Indore,2025-03,Q1,2025,Under ₹200,12.28,0,0,0,,Tier 2
+B-26056,70,24,3,Clothing,Stole,3/10/2025,Sonal,Bihar,Patna,2025-03,Q1,2025,Under ₹200,34.29,0,0,0,,Tier 2
+B-26056,47,20,7,Clothing,Hankerchief,3/10/2025,Sonal,Bihar,Patna,2025-03,Q1,2025,Under ₹200,42.55,0,0,1,Changed mind,Tier 2
+B-26056,33,9,2,Clothing,Hankerchief,3/10/2025,Sonal,Bihar,Patna,2025-03,Q1,2025,Under ₹200,27.27,0,0,0,,Tier 2
+B-26056,424,161,2,Clothing,Saree,3/10/2025,Sonal,Bihar,Patna,2025-03,Q1,2025,₹200–500,37.97,0,0,0,,Tier 2
+B-26056,391,90,6,Electronics,Phones,3/10/2025,Sonal,Bihar,Patna,2025-03,Q1,2025,₹200–500,23.02,0,0,1,Damaged in transit,Tier 2
+B-26056,15,6,2,Clothing,Hankerchief,3/10/2025,Sonal,Bihar,Patna,2025-03,Q1,2025,Under ₹200,40,0,0,1,Defective product,Tier 2
+B-26056,101,11,2,Clothing,Hankerchief,3/10/2025,Sonal,Bihar,Patna,2025-03,Q1,2025,Under ₹200,10.89,0,0,0,,Tier 2
+B-26056,31,9,2,Clothing,Hankerchief,3/10/2025,Sonal,Bihar,Patna,2025-03,Q1,2025,Under ₹200,29.03,0,0,1,Poor product description,Tier 2
+B-26056,220,40,2,Electronics,Accessories,3/10/2025,Sonal,Bihar,Patna,2025-03,Q1,2025,₹200–500,18.18,0,0,0,,Tier 2
+B-26056,213,-145,3,Furniture,Bookcases,3/10/2025,Sonal,Bihar,Patna,2025-03,Q1,2025,₹200–500,-68.08,1,0,0,,Tier 2
+B-26056,19,-18,4,Clothing,Kurti,3/10/2025,Sonal,Bihar,Patna,2025-03,Q1,2025,Under ₹200,-94.74,1,0,1,Defective product,Tier 2
+B-26056,206,18,4,Clothing,Hankerchief,3/10/2025,Sonal,Bihar,Patna,2025-03,Q1,2025,₹200–500,8.74,0,0,0,,Tier 2
+B-26057,736,346,5,Electronics,Printers,3/10/2025,Sharda,Kerala ,Thiruvananthapuram,2025-03,Q1,2025,₹500–1k,47.01,0,0,0,,Tier 3
+B-26057,54,8,4,Clothing,T-Shirt,3/10/2025,Sharda,Kerala ,Thiruvananthapuram,2025-03,Q1,2025,Under ₹200,14.81,0,0,0,,Tier 3
+B-26057,659,-37,2,Furniture,Bookcases,3/10/2025,Sharda,Kerala ,Thiruvananthapuram,2025-03,Q1,2025,₹500–1k,-5.61,1,0,0,,Tier 3
+B-26057,224,87,3,Clothing,Trousers,3/10/2025,Sharda,Kerala ,Thiruvananthapuram,2025-03,Q1,2025,₹200–500,38.84,0,0,0,,Tier 3
+B-26058,212,97,7,Clothing,Hankerchief,3/11/2025,Aditya,Punjab,Chandigarh,2025-03,Q1,2025,₹200–500,45.75,0,0,1,Wrong size,Tier 2
+B-26059,20,6,1,Clothing,T-Shirt,3/12/2025,Rachna,Haryana,Chandigarh,2025-03,Q1,2025,Under ₹200,30,0,0,0,,Tier 2
+B-26060,382,68,3,Clothing,Saree,3/13/2025,Chirag,Maharashtra,Mumbai,2025-03,Q1,2025,₹200–500,17.8,0,0,0,,Tier 1
+B-26061,508,203,2,Electronics,Accessories,3/14/2025,Anurag,Madhya Pradesh,Indore,2025-03,Q1,2025,₹500–1k,39.96,0,0,0,,Tier 2
+B-26061,965,-68,3,Electronics,Printers,3/14/2025,Anurag,Madhya Pradesh,Indore,2025-03,Q1,2025,₹500–1k,-7.05,1,0,0,,Tier 2
+B-26061,206,12,1,Electronics,Printers,3/14/2025,Anurag,Madhya Pradesh,Indore,2025-03,Q1,2025,₹200–500,5.83,0,0,0,,Tier 2
+B-26061,642,180,5,Clothing,Saree,3/14/2025,Anurag,Madhya Pradesh,Indore,2025-03,Q1,2025,₹500–1k,28.04,0,0,0,,Tier 2
+B-26061,109,52,2,Clothing,Stole,3/14/2025,Anurag,Madhya Pradesh,Indore,2025-03,Q1,2025,Under ₹200,47.71,0,0,1,Poor product description,Tier 2
+B-26061,27,8,2,Clothing,T-Shirt,3/14/2025,Anurag,Madhya Pradesh,Indore,2025-03,Q1,2025,Under ₹200,29.63,0,0,0,,Tier 2
+B-26062,44,-40,3,Clothing,Stole,3/15/2025,Tushina,Goa,Goa,2025-03,Q1,2025,Under ₹200,-90.91,1,0,0,,Tier 3
+B-26062,50,-17,2,Clothing,Stole,3/15/2025,Tushina,Goa,Goa,2025-03,Q1,2025,Under ₹200,-34,1,0,1,Poor product description,Tier 3
+B-26062,13,-2,1,Clothing,Stole,3/15/2025,Tushina,Goa,Goa,2025-03,Q1,2025,Under ₹200,-15.38,1,0,1,Damaged in transit,Tier 3
+B-26063,241,-77,4,Electronics,Electronic Games,3/15/2025,Farah,Nagaland,Kohima,2025-03,Q1,2025,₹200–500,-31.95,1,0,1,Changed mind,Tier 3
+B-26064,75,2,5,Clothing,Leggings,3/16/2025,Ankita,Maharashtra,Mumbai,2025-03,Q1,2025,Under ₹200,2.67,0,0,0,,Tier 1
+B-26064,61,3,4,Clothing,Hankerchief,3/16/2025,Ankita,Maharashtra,Mumbai,2025-03,Q1,2025,Under ₹200,4.92,0,0,0,,Tier 1
+B-26064,122,38,6,Clothing,T-Shirt,3/16/2025,Ankita,Maharashtra,Mumbai,2025-03,Q1,2025,Under ₹200,31.15,0,0,0,,Tier 1
+B-26064,22,0,2,Clothing,Saree,3/16/2025,Ankita,Maharashtra,Mumbai,2025-03,Q1,2025,Under ₹200,0,0,0,0,,Tier 1
+B-26065,146,19,5,Clothing,Stole,3/16/2025,Nida,Madhya Pradesh,Indore,2025-03,Q1,2025,Under ₹200,13.01,0,0,1,Changed mind,Tier 2
+B-26066,86,22,2,Clothing,Saree,3/16/2025,Priyanka,Maharashtra,Pune,2025-03,Q1,2025,Under ₹200,25.58,0,0,0,,Tier 1
+B-26067,618,27,4,Furniture,Bookcases,3/16/2025,Tulika,Madhya Pradesh,Bhopal,2025-03,Q1,2025,₹500–1k,4.37,0,0,0,,Tier 2
+B-26067,53,2,4,Clothing,Hankerchief,3/16/2025,Tulika,Madhya Pradesh,Bhopal,2025-03,Q1,2025,Under ₹200,3.77,0,0,1,Wrong size,Tier 2
+B-26067,1120,199,6,Clothing,Saree,3/16/2025,Tulika,Madhya Pradesh,Bhopal,2025-03,Q1,2025,Above ₹1k,17.77,0,0,1,Defective product,Tier 2
+B-26067,1137,-14,7,Electronics,Printers,3/16/2025,Tulika,Madhya Pradesh,Bhopal,2025-03,Q1,2025,Above ₹1k,-1.23,1,0,1,Wrong size,Tier 2
+B-26067,67,2,4,Clothing,T-Shirt,3/16/2025,Tulika,Madhya Pradesh,Bhopal,2025-03,Q1,2025,Under ₹200,2.99,0,0,0,,Tier 2
+B-26068,193,33,5,Electronics,Accessories,3/16/2025,Shefali,Rajasthan,Jaipur,2025-03,Q1,2025,Under ₹200,17.1,0,0,0,,Tier 2
+B-26069,55,18,2,Clothing,Kurti,3/17/2025,Sanskriti,West Bengal,Kolkata,2025-03,Q1,2025,Under ₹200,32.73,0,0,0,,Tier 1
+B-26070,54,12,4,Clothing,Shirt,3/18/2025,Shruti,Karnataka,Bangalore,2025-03,Q1,2025,Under ₹200,22.22,0,0,0,,Tier 1
+B-26070,582,262,5,Furniture,Furnishings,3/18/2025,Shruti,Karnataka,Bangalore,2025-03,Q1,2025,₹500–1k,45.02,0,0,0,,Tier 1
+B-26070,75,29,1,Clothing,Trousers,3/18/2025,Shruti,Karnataka,Bangalore,2025-03,Q1,2025,Under ₹200,38.67,0,0,0,,Tier 1
+B-26070,14,7,2,Clothing,Hankerchief,3/18/2025,Shruti,Karnataka,Bangalore,2025-03,Q1,2025,Under ₹200,50,0,0,0,,Tier 1
+B-26071,21,4,3,Clothing,Hankerchief,3/19/2025,Subhashree,Jammu and Kashmir,Kashmir,2025-03,Q1,2025,Under ₹200,19.05,0,0,1,Wrong size,Tier 3
+B-26072,313,44,3,Electronics,Electronic Games,3/20/2025,Sweta,Maharashtra,Mumbai,2025-03,Q1,2025,₹200–500,14.06,0,0,1,Damaged in transit,Tier 1
+B-26073,37,17,3,Clothing,Hankerchief,3/21/2025,Pournamasi,Madhya Pradesh,Indore,2025-03,Q1,2025,Under ₹200,45.95,0,0,1,Received wrong item,Tier 2
+B-26073,290,110,9,Clothing,Stole,3/21/2025,Pournamasi,Madhya Pradesh,Indore,2025-03,Q1,2025,₹200–500,37.93,0,0,1,Wrong size,Tier 2
+B-26073,122,11,4,Clothing,Hankerchief,3/21/2025,Pournamasi,Madhya Pradesh,Indore,2025-03,Q1,2025,Under ₹200,9.02,0,0,0,,Tier 2
+B-26073,29,9,3,Clothing,Saree,3/21/2025,Pournamasi,Madhya Pradesh,Indore,2025-03,Q1,2025,Under ₹200,31.03,0,0,0,,Tier 2
+B-26073,1514,742,4,Electronics,Printers,3/21/2025,Pournamasi,Madhya Pradesh,Indore,2025-03,Q1,2025,Above ₹1k,49.01,0,0,1,Poor product description,Tier 2
+B-26074,57,21,4,Clothing,Leggings,3/21/2025,Bharat,Gujarat,Ahmedabad,2025-03,Q1,2025,Under ₹200,36.84,0,0,1,Changed mind,Tier 1
+B-26075,34,12,2,Clothing,Stole,3/21/2025,Pearl,Maharashtra,Pune,2025-03,Q1,2025,Under ₹200,35.29,0,0,0,,Tier 1
+B-26076,91,22,2,Clothing,Stole,3/21/2025,Jahan,Madhya Pradesh,Bhopal,2025-03,Q1,2025,Under ₹200,24.18,0,0,0,,Tier 2
+B-26076,133,46,5,Clothing,Shirt,3/21/2025,Jahan,Madhya Pradesh,Bhopal,2025-03,Q1,2025,Under ₹200,34.59,0,0,0,,Tier 2
+B-26076,60,13,2,Clothing,T-Shirt,3/21/2025,Jahan,Madhya Pradesh,Bhopal,2025-03,Q1,2025,Under ₹200,21.67,0,0,0,,Tier 2
+B-26076,19,4,2,Clothing,Saree,3/21/2025,Jahan,Madhya Pradesh,Bhopal,2025-03,Q1,2025,Under ₹200,21.05,0,0,1,Wrong size,Tier 2
+B-26076,450,190,4,Furniture,Bookcases,3/21/2025,Jahan,Madhya Pradesh,Bhopal,2025-03,Q1,2025,₹200–500,42.22,0,0,0,,Tier 2
+B-26077,62,11,7,Clothing,Hankerchief,3/22/2025,Divsha,Rajasthan,Jaipur,2025-03,Q1,2025,Under ₹200,17.74,0,0,0,,Tier 2
+B-26078,17,8,2,Clothing,Skirt,3/22/2025,Kasheen,West Bengal,Kolkata,2025-03,Q1,2025,Under ₹200,47.06,0,0,0,,Tier 1
+B-26078,44,20,2,Clothing,T-Shirt,3/22/2025,Kasheen,West Bengal,Kolkata,2025-03,Q1,2025,Under ₹200,45.45,0,0,1,Poor product description,Tier 1
+B-26078,557,111,2,Electronics,Electronic Games,3/22/2025,Kasheen,West Bengal,Kolkata,2025-03,Q1,2025,₹500–1k,19.93,0,0,0,,Tier 1
+B-26078,137,63,3,Clothing,Stole,3/22/2025,Kasheen,West Bengal,Kolkata,2025-03,Q1,2025,Under ₹200,45.99,0,0,0,,Tier 1
+B-26079,18,3,2,Clothing,Hankerchief,3/22/2025,Hazel,Karnataka,Bangalore,2025-03,Q1,2025,Under ₹200,16.67,0,0,0,,Tier 1
+B-26080,109,35,6,Clothing,T-Shirt,3/22/2025,Sonakshi,Jammu and Kashmir,Kashmir,2025-03,Q1,2025,Under ₹200,32.11,0,0,0,,Tier 3
+B-26081,359,-338,5,Furniture,Bookcases,3/22/2025,Aarushi,Tamil Nadu,Chennai,2025-03,Q1,2025,₹200–500,-94.15,1,0,0,,Tier 1
+B-26081,93,-84,3,Clothing,Saree,3/22/2025,Aarushi,Tamil Nadu,Chennai,2025-03,Q1,2025,Under ₹200,-90.32,1,0,0,,Tier 1
+B-26081,169,0,3,Electronics,Accessories,3/22/2025,Aarushi,Tamil Nadu,Chennai,2025-03,Q1,2025,Under ₹200,0,0,0,0,,Tier 1
+B-26081,79,33,4,Clothing,Stole,3/22/2025,Aarushi,Tamil Nadu,Chennai,2025-03,Q1,2025,Under ₹200,41.77,0,0,1,Poor product description,Tier 1
+B-26081,24,11,3,Clothing,Hankerchief,3/22/2025,Aarushi,Tamil Nadu,Chennai,2025-03,Q1,2025,Under ₹200,45.83,0,0,1,Poor product description,Tier 1
+B-26081,637,50,5,Clothing,Saree,3/22/2025,Aarushi,Tamil Nadu,Chennai,2025-03,Q1,2025,₹500–1k,7.85,0,0,0,,Tier 1
+B-26082,95,5,2,Clothing,Stole,3/23/2025,Jitesh,Uttar Pradesh,Lucknow,2025-03,Q1,2025,Under ₹200,5.26,0,0,0,,Tier 2
+B-26083,43,8,3,Clothing,Leggings,3/24/2025,Yogesh,Bihar,Patna,2025-03,Q1,2025,Under ₹200,18.6,0,0,1,Wrong size,Tier 2
+B-26083,145,16,3,Clothing,T-Shirt,3/24/2025,Yogesh,Bihar,Patna,2025-03,Q1,2025,Under ₹200,11.03,0,0,0,,Tier 2
+B-26083,34,3,3,Clothing,Saree,3/24/2025,Yogesh,Bihar,Patna,2025-03,Q1,2025,Under ₹200,8.82,0,0,0,,Tier 2
+B-26083,143,6,2,Electronics,Accessories,3/24/2025,Yogesh,Bihar,Patna,2025-03,Q1,2025,Under ₹200,4.2,0,0,1,Defective product,Tier 2
+B-26083,45,17,1,Electronics,Accessories,3/24/2025,Yogesh,Bihar,Patna,2025-03,Q1,2025,Under ₹200,37.78,0,0,0,,Tier 2
+B-26084,209,-63,4,Electronics,Electronic Games,3/25/2025,Anita,Kerala ,Thiruvananthapuram,2025-03,Q1,2025,₹200–500,-30.14,1,0,0,,Tier 3
+B-26085,86,22,2,Clothing,Saree,3/26/2025,Shrichand,Punjab,Chandigarh,2025-03,Q1,2025,Under ₹200,25.58,0,0,0,,Tier 2
+B-26085,1487,624,3,Clothing,Trousers,3/26/2025,Shrichand,Punjab,Chandigarh,2025-03,Q1,2025,Above ₹1k,41.96,0,0,1,Changed mind,Tier 2
+B-26085,40,17,2,Clothing,Stole,3/26/2025,Shrichand,Punjab,Chandigarh,2025-03,Q1,2025,Under ₹200,42.5,0,0,0,,Tier 2
+B-26085,132,-10,3,Clothing,Saree,3/26/2025,Shrichand,Punjab,Chandigarh,2025-03,Q1,2025,Under ₹200,-7.58,1,0,0,,Tier 2
+B-26086,43,17,2,Clothing,T-Shirt,3/26/2025,Mukesh,Haryana,Chandigarh,2025-03,Q1,2025,Under ₹200,39.53,0,0,0,,Tier 2
+B-26086,762,101,6,Electronics,Printers,3/26/2025,Mukesh,Haryana,Chandigarh,2025-03,Q1,2025,₹500–1k,13.25,0,0,0,,Tier 2
+B-26086,25,2,2,Clothing,Hankerchief,3/26/2025,Mukesh,Haryana,Chandigarh,2025-03,Q1,2025,Under ₹200,8,0,0,0,,Tier 2
+B-26087,119,56,7,Clothing,Saree,3/26/2025,Vandana,Himachal Pradesh,Simla,2025-03,Q1,2025,Under ₹200,47.06,0,0,0,,Tier 3
+B-26087,46,13,3,Clothing,Hankerchief,3/26/2025,Vandana,Himachal Pradesh,Simla,2025-03,Q1,2025,Under ₹200,28.26,0,0,0,,Tier 3
+B-26087,311,40,1,Electronics,Electronic Games,3/26/2025,Vandana,Himachal Pradesh,Simla,2025-03,Q1,2025,₹200–500,12.86,0,0,0,,Tier 3
+B-26087,40,10,2,Clothing,Stole,3/26/2025,Vandana,Himachal Pradesh,Simla,2025-03,Q1,2025,Under ₹200,25,0,0,1,Poor product description,Tier 3
+B-26087,180,0,8,Clothing,Stole,3/26/2025,Vandana,Himachal Pradesh,Simla,2025-03,Q1,2025,Under ₹200,0,0,0,0,,Tier 3
+B-26088,11,5,2,Clothing,Hankerchief,3/26/2025,Bhavna,Sikkim,Gangtok,2025-03,Q1,2025,Under ₹200,45.45,0,0,0,,Tier 3
+B-26089,59,24,6,Clothing,Kurti,3/26/2025,Kanak,Goa,Goa,2025-03,Q1,2025,Under ₹200,40.68,0,0,0,,Tier 3
+B-26089,27,4,1,Clothing,Hankerchief,3/26/2025,Kanak,Goa,Goa,2025-03,Q1,2025,Under ₹200,14.81,0,0,1,Wrong size,Tier 3
+B-26089,139,14,3,Clothing,Kurti,3/26/2025,Kanak,Goa,Goa,2025-03,Q1,2025,Under ₹200,10.07,0,0,0,,Tier 3
+B-26090,80,22,3,Clothing,Stole,3/27/2025,Sagar,Nagaland,Kohima,2025-03,Q1,2025,Under ₹200,27.5,0,0,0,,Tier 3
+B-26091,158,69,3,Clothing,Stole,3/27/2025,Manju,Andhra Pradesh,Hyderabad,2025-03,Q1,2025,Under ₹200,43.67,0,0,0,,Tier 1
+B-26091,29,10,4,Clothing,Hankerchief,3/27/2025,Manju,Andhra Pradesh,Hyderabad,2025-03,Q1,2025,Under ₹200,34.48,0,0,1,Changed mind,Tier 1
+B-26091,59,10,4,Clothing,Leggings,3/27/2025,Manju,Andhra Pradesh,Hyderabad,2025-03,Q1,2025,Under ₹200,16.95,0,0,0,,Tier 1
+B-26092,97,14,2,Clothing,T-Shirt,3/27/2025,Ramesh,Gujarat,Ahmedabad,2025-03,Q1,2025,Under ₹200,14.43,0,0,0,,Tier 1
+B-26093,33,-1,1,Clothing,Saree,3/27/2025,Sarita,Maharashtra,Pune,2025-03,Q1,2025,Under ₹200,-3.03,1,0,1,Wrong size,Tier 1
+B-26093,2847,712,8,Electronics,Printers,3/27/2025,Sarita,Maharashtra,Pune,2025-03,Q1,2025,Above ₹1k,25.01,0,0,0,,Tier 1
+B-26093,852,51,5,Furniture,Bookcases,3/27/2025,Sarita,Maharashtra,Pune,2025-03,Q1,2025,₹500–1k,5.99,0,0,0,,Tier 1
+B-26093,492,187,2,Electronics,Accessories,3/27/2025,Sarita,Maharashtra,Pune,2025-03,Q1,2025,₹200–500,38.01,0,0,0,,Tier 1
+B-26093,81,41,5,Clothing,Leggings,3/27/2025,Sarita,Maharashtra,Pune,2025-03,Q1,2025,Under ₹200,50.62,0,0,0,,Tier 1
+B-26093,49,5,4,Clothing,Hankerchief,3/27/2025,Sarita,Maharashtra,Pune,2025-03,Q1,2025,Under ₹200,10.2,0,0,0,,Tier 1
+B-26093,148,25,3,Clothing,Saree,3/27/2025,Sarita,Maharashtra,Pune,2025-03,Q1,2025,Under ₹200,16.89,0,0,0,,Tier 1
+B-26094,152,50,6,Clothing,Stole,3/27/2025,Deepak,Madhya Pradesh,Bhopal,2025-03,Q1,2025,Under ₹200,32.89,0,0,0,,Tier 2
+B-26095,6,1,1,Clothing,Kurti,3/28/2025,Monisha,Rajasthan,Jaipur,2025-03,Q1,2025,Under ₹200,16.67,0,0,0,,Tier 2
+B-26096,45,9,3,Clothing,Leggings,3/28/2025,Atharv,West Bengal,Kolkata,2025-03,Q1,2025,Under ₹200,20,0,0,0,,Tier 1
+B-26096,103,46,2,Clothing,Saree,3/28/2025,Atharv,West Bengal,Kolkata,2025-03,Q1,2025,Under ₹200,44.66,0,0,0,,Tier 1
+B-26096,140,56,4,Clothing,Shirt,3/28/2025,Atharv,West Bengal,Kolkata,2025-03,Q1,2025,Under ₹200,40,0,0,0,,Tier 1
+B-26096,88,11,3,Electronics,Accessories,3/28/2025,Atharv,West Bengal,Kolkata,2025-03,Q1,2025,Under ₹200,12.5,0,0,0,,Tier 1
+B-26096,451,25,3,Electronics,Phones,3/28/2025,Atharv,West Bengal,Kolkata,2025-03,Q1,2025,₹200–500,5.54,0,0,0,,Tier 1
+B-26096,264,-26,3,Clothing,Trousers,3/28/2025,Atharv,West Bengal,Kolkata,2025-03,Q1,2025,₹200–500,-9.85,1,0,0,,Tier 1
+B-26097,97,12,2,Clothing,Hankerchief,3/28/2025,Vini,Karnataka,Bangalore,2025-03,Q1,2025,Under ₹200,12.37,0,0,0,,Tier 1
+B-26097,14,5,1,Clothing,Hankerchief,3/28/2025,Vini,Karnataka,Bangalore,2025-03,Q1,2025,Under ₹200,35.71,0,0,1,Poor product description,Tier 1
+B-26097,19,8,2,Clothing,Hankerchief,3/28/2025,Vini,Karnataka,Bangalore,2025-03,Q1,2025,Under ₹200,42.11,0,0,0,,Tier 1
+B-26097,39,18,2,Clothing,Leggings,3/28/2025,Vini,Karnataka,Bangalore,2025-03,Q1,2025,Under ₹200,46.15,0,0,1,Wrong size,Tier 1
+B-26097,185,-26,6,Furniture,Chairs,3/28/2025,Vini,Karnataka,Bangalore,2025-03,Q1,2025,Under ₹200,-14.05,1,0,0,,Tier 1
+B-26097,663,-212,5,Electronics,Printers,3/28/2025,Vini,Karnataka,Bangalore,2025-03,Q1,2025,₹500–1k,-31.98,1,0,0,,Tier 1
+B-26097,671,-309,5,Electronics,Electronic Games,3/28/2025,Vini,Karnataka,Bangalore,2025-03,Q1,2025,₹500–1k,-46.05,1,0,0,,Tier 1
+B-26098,82,8,3,Electronics,Accessories,3/29/2025,Pinky,Jammu and Kashmir,Kashmir,2025-03,Q1,2025,Under ₹200,9.76,0,0,0,,Tier 3
+B-26098,497,179,3,Furniture,Chairs,3/29/2025,Pinky,Jammu and Kashmir,Kashmir,2025-03,Q1,2025,₹200–500,36.02,0,0,0,,Tier 3
+B-26098,96,48,5,Clothing,Leggings,3/29/2025,Pinky,Jammu and Kashmir,Kashmir,2025-03,Q1,2025,Under ₹200,50,0,0,0,,Tier 3
+B-26098,409,86,3,Clothing,Saree,3/29/2025,Pinky,Jammu and Kashmir,Kashmir,2025-03,Q1,2025,₹200–500,21.03,0,0,1,Late delivery,Tier 3
+B-26098,59,15,2,Clothing,T-Shirt,3/29/2025,Pinky,Jammu and Kashmir,Kashmir,2025-03,Q1,2025,Under ₹200,25.42,0,0,0,,Tier 3
+B-26098,46,14,5,Clothing,Skirt,3/29/2025,Pinky,Jammu and Kashmir,Kashmir,2025-03,Q1,2025,Under ₹200,30.43,0,0,1,Wrong size,Tier 3
+B-26099,9,3,1,Clothing,Skirt,3/30/2025,Bhishm,Maharashtra,Mumbai,2025-03,Q1,2025,Under ₹200,33.33,0,0,1,Wrong size,Tier 1
+B-26099,207,37,4,Clothing,Hankerchief,3/30/2025,Bhishm,Maharashtra,Mumbai,2025-03,Q1,2025,₹200–500,17.87,0,0,0,,Tier 1
+B-26099,835,267,5,Electronics,Phones,3/30/2025,Bhishm,Maharashtra,Mumbai,2025-03,Q1,2025,₹500–1k,31.98,0,0,0,,Tier 1
+B-26099,2366,552,5,Clothing,Trousers,3/30/2025,Bhishm,Maharashtra,Mumbai,2025-03,Q1,2025,Above ₹1k,23.33,0,0,0,,Tier 1
+B-26100,828,230,2,Furniture,Chairs,3/31/2025,Hitika,Madhya Pradesh,Indore,2025-03,Q1,2025,₹500–1k,27.78,0,0,0,,Tier 2
+B-26100,34,10,2,Clothing,T-Shirt,3/31/2025,Hitika,Madhya Pradesh,Indore,2025-03,Q1,2025,Under ₹200,29.41,0,0,0,,Tier 2
+B-26100,72,16,2,Clothing,Shirt,3/31/2025,Hitika,Madhya Pradesh,Indore,2025-03,Q1,2025,Under ₹200,22.22,0,0,0,,Tier 2
